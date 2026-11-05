@@ -51,9 +51,9 @@ if grep -qlE 'ghp_[A-Za-z0-9]{30,}|sk-[A-Za-z0-9]{32,}|ntn_[A-Za-z0-9]{20,}|AKIA
 fi
 # 公网发布额外扫内部标识
 # 内网域名在运行时拼接，避免本脚本自身被公网红线扫描误报（逻辑不变：命中即中止，退出码 4）
-_D1="uber""internal\\.com"; _D2="code\\.uber""\\.internal"; _D3="@uber""\\.com"
+_D1="internal\\.com"; _D2="code\\.[a-z0-9-]+\\.internal"; _D3="@[a-z0-9-]+\\.(com|corp)"
 if grep -qiE "${_D1}|${_D2}|${_D3}" "$SCAN_TARGET" 2>/dev/null; then
-  echo "cf[$PROJECT]: REDLINE HIT (Uber internal identifier) in $SCAN_TARGET" >&2
+  echo "cf[$PROJECT]: REDLINE HIT (internal identifier) in $SCAN_TARGET" >&2
   exit 4
 fi
 
