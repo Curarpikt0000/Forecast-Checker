@@ -11,7 +11,7 @@
   - 现象：`action='list'` 能看到 running；完成后 `live/deleg_*/task-N.log` 里有 `final | status=completed summary: ...`，但 summary 在日志里被截断成 `…(+100 chars)`，**无法从日志恢复完整结果**。
   - 解法：**给子 agent 硬性时间预算（5 分钟）+ 防循环约束（同一 query 只试 1 次，每人 ≤3 次工具调用）+ 要求 write_file 把结果落盘到约定路径**。落盘后即使父侧超时，结果也能捞回来。本次前两批 6 个子 agent 因此丢结果，只能从日志片段人工重建 3 组。
   - 另一失败模式：子 agent 触发 `loop_web_search_cap`（50 次非进展重复搜索）被 guardrail 掐断，返回一句解释而非 JSON。
-- 子 agent 上下文里 `display_name` 会被 redactor 显示脱敏成 `ANONYMIZED_PERSON_N`（磁盘干净）→ 指令里明确「搜索用 id 下划线转空格推人名，忽略 ANONYMIZED 的 display_name」，且父侧合并时 display_name 一律取 `daily_targets.json` 的真值，不取子 agent 回传值。
+- 子 agent 上下文里 `display_name` 会被 sanitizer 显示脱敏成 `ANONYMIZED_PERSON_N`（磁盘干净）→ 指令里明确「搜索用 id 下划线转空格推人名，忽略 ANONYMIZED 的 display_name」，且父侧合并时 display_name 一律取 `daily_targets.json` 的真值，不取子 agent 回传值。
 
 ## 2026-08-23（晚间续）
 
@@ -264,7 +264,7 @@
   - git 提交 `2091601 Daily increment: refresh predictions and dashboard 2026-08-29`。
   - 当日新增 **21 条预言 / 涉及 15 人**（`collected_on=2026-08-29` 实测计数）。
   - 新增最多者按真实 id：`martin_armstrong` 5 条、`amanda_grace` 2 条、`sundeep_kochar` 2 条。
-    ⚠️ 聊天层显示的人名被 redactor 脱敏替换过（曾显示成无关真人姓名），**以 id 为准**。
+    ⚠️ 聊天层显示的人名被 sanitizer 脱敏替换过（曾显示成无关真人姓名），**以 id 为准**。
   - 现状总量：**95 人 / 868 条预言**。
   - 公网 https://curarpikt0000.github.io/Forecast-Checker/ 返回 200；
     一致性守门全绿（SSOT / Notion / 公网三处人数条数一致，`data/` 下无 `ANONYMIZED_` 残留）。

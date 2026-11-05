@@ -427,7 +427,7 @@ Notion 页面正文的约定：每人页面 = 全部预言，**最新 12 条在�
 | 08-24 | 新增脚本绕过红线扫描 | git add 清单与扫描清单各写一份 → 两处必须同步 |
 | 08-24 | `verify_notion.py` 硬编码父页 id 且被公网追踪 | 改读配置 + `git rm --cached` |
 | 08-24 | 子 agent 超时吞掉全部成果 | 任务书必须要求增量落盘 |
-| 09-19 | 公网 404，误判「仓库 private」 | 实为账号被 flagged；排除过代理/证书/Uber 内网拦截（对照 6 个其他账号全 200） |
+| 09-19 | 公网 404，误判「仓库 private」 | 实为账号被 flagged；排除过代理/证书/公司内网拦截（对照 6 个其他账号全 200） |
 | 10-31 | 匿名访问恢复 200 | 原因未知；同日发现 8 月旧文件的 git 历史含内部标识，见 §13-2 |
 | 09-21 | CF 站建好了但没接进 publish.sh，线上停在旧快照 | 换通道的完成定义 = 下一次日更之后新地址也变 |
 | 09-21 | 发布脚本在内部仓库也被忽略（rsync 同步了公网 `.gitignore`） | 内部端对这类文件要 `git add -f` |
@@ -449,7 +449,7 @@ Notion 页面正文的约定：每人页面 = 全部预言，**最新 12 条在�
 
 1. 先跑 `python3 scripts/export_targets_from_notion.py` 生成 data/daily_targets.json。**人名权威源 = Notion DB 的「姓名」字段**(Chao 2026-08-22 指定),只收「状态=在世」者,含 id/display_name/person_type/official_url/existing_summaries。用 read_file 读它。
    - 该脚本若因姓名含 ANONYMIZED_ 占位符而非零退出,**立即停止当日采集并报告**——绝不用被脱敏的人名去搜索,须先在 Notion 把该人姓名改回真名。
-   - 旧脚本 export_active_targets.py 读本地文件,已废弃不再使用(本地人名有被 redactor 污染的风险)。
+   - 旧脚本 export_active_targets.py 读本地文件,已废弃不再使用(本地人名有被 sanitizer 污染的风险)。
 
 2. 用 delegate_task 并行(每批最多3个子agent,每个agent处理若干人)搜集这些人【过去约7天】的新公开预言。
 
