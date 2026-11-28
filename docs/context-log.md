@@ -1565,3 +1565,32 @@
 ### 待办
 - 等 Chao 回复三项选择后，产出 HANDOVER.md 刷新、SETUP.md、ops/cron-jobs.json、ops/hermes-scripts/、self-skill/、scripts/handover_selfcheck.sh，并在 /tmp 模拟纯 pull 接手自检。
 - 是否抽查 armstrongeconomics.com 近两周文章与库对账：待 Chao 答复。
+
+## 2026-11-28（续）
+
+### 决策
+- 新增 2 位视频来源人物，同时写入【新旧两个 Notion 库】：Silvia Suryodaya（德国吠陀占星师兼灵媒，
+  视频字幕音译为「西爾維婭-索約達克」）、Darryl Anka（巴夏 Bashar 传导者）。
+- 视频里另被引用的 Baba Vanga / Plai Navaracha / Rudy Baldwin 库里已有，不重复建。
+
+### 事实配置
+- 来源视频：https://youtu.be/yGGCkTQ4t2A ｜ Edward文鳴 ｜ 2026-11-21 ｜ 33.4 分钟 ｜ zh-Hant 字幕已存 scratch
+- 新库行数：104（102 灌库 + 2 新人，另归档 10 条重复行）
+- 旧库行数：105（103 + 2 新人）
+- 新库 database_id：42547eb5-fd3c-81f3-bc24-f9ec4d05da2c
+- 旧库 database_id：3c047eb5-fd3c-8181-b3fc-db5ade59e3b8
+- GitHub：github.com/Curarpikt0000/Forecast-Checker-2 private，首次 commit e24974d，干净历史（rm -rf .git 重建）
+- SSOT：104 人 / 2078 条
+
+### 进展
+- 补齐公网仓库缺失的 batch_daily.json 缺口：用 SSOT 反推生成 data/batch_ssot_recovered.json 挂进 _MERGE_APPEND，
+  merge 重建首次与上游 SSOT 完全对齐（原为 2065→608 被防回退拦下）
+- 流水线全绿：merge → p4 → p5 → ratings → build，index.html 11.3MB
+- 视频 2 人 13 条预言入库（Silvia 11 条 2027 五阶段 + Darryl 2 条巴夏接触）
+- Notion 重复行已归档清理（add_person_to_notion 的查重受 page_size=100 分页限制）
+
+### 待办
+- backfill 2026-11-01~11-28 其余 89 位在世者的新预言（未开始，需脚本化/cron 化，不能在对话里跑）
+- 建 cron：日增 13:20 / 归档 06:15 / 上下文压缩 02:00
+- 公网入口方案待定（GitHub Pages 账号 404 老问题，Cloudflare 无 token）
+- scripts/add_person_to_notion.py 的查重分页 bug 待修

@@ -9,6 +9,7 @@
 用法： python3 scripts/add_person_to_notion.py <person_id> [<person_id> ...]
 铁律：token 只从 .env 读，绝不硬编码、绝不打印。
 """
+import fcntl
 import json
 import os
 import sys
@@ -151,6 +152,15 @@ def build(s):
 
 
 def main(ids):
+    # 并发保护：2026-11-28 两个灌库进程同时跑，各自用同一份「现有行」快照，
+    # 造成 10 条同名重复行（事后 archive 清理）。加独占锁，第二个进程直接退出。
+    _lock = open(os.path.join(ROOT, "scripts", ".notion_write.lock"), "w")
+    try:
+        fcntl.flock(_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        sys.exit("另一个 add_person_to_notion 进程正在写 Notion（scripts/.notion_write.lock 被占），"
+                 "本次退出以避免重复建行；等前一个跑完再试。")
+
     data = json.load(open(os.path.join(ROOT, "data", "backfill_full.json")))
     people = {p["id"]: p for p in data["people"]}
     rows = query_all()
