@@ -1594,3 +1594,46 @@
 - 建 cron：日增 13:20 / 归档 06:15 / 上下文压缩 02:00
 - 公网入口方案待定（GitHub Pages 账号 404 老问题，Cloudflare 无 token）
 - scripts/add_person_to_notion.py 的查重分页 bug 待修
+
+## 2026-11-28（续 2）
+
+> 覆盖窗口 2026-11-28 09:04 → 2026-11-29 02:05（本 job 首次运行）。当日全部工作发生在同一个
+> telegram 会话「复制 GitHub forecast checker 项目到对话」（04:56→20:02，391 条消息）。
+
+### 决策
+- 【用户指令 · 方向反转，19:58】Chao：「我们没必要去新建一个新的 repo，用原来的 repo 就可以了。把新增加的那些 DB 都删掉，所有内容都 merge 到原来我们那个 focus checker 唯一的 repo 里面，Notion DB 也不需要」。
+  据此回滚：合并回 `Curarpikt0000/Forecast-Checker`，删掉新建的 Notion 子页/新库，3 个 cron 全部改指原 repo 原库。
+- 删除前先核对：新库 104 行没有一行是旧库不存在的 → 零数据损失，之后才 archive 子页 / 把新库置 `in_trash`。
+- 公网入口改走 GitHub Pages（原 repo 转 public 后建 Pages）；9 月那次匿名访问 404（账号风控）已消失，不必再切 Cloudflare。
+- 用户 10:47 要求采集「Sylvia 最近几周说了什么」；同日 Silvia Suryodaya 以 11-25 视频入库 5 条（见进展）。
+
+### 事实配置
+- 原 repo：`~/hermesagent/Forecast-Checker`，HEAD `fc0d270`，与本地 origin/main 一致；数据 **104 人 / 2125 条**。
+- `data/notion_ids.json`：`database_id` = `3c047eb5-fd3c-8181-b3fc-db5ade59e3b8`（原库）；新库 `42547eb5-fd3c-81f3-bc24-f9ec4d05da2c` 仅记为 `deprecated_new_db` 供溯源，不再写入。
+- 本地 `index.html` 11,768,663 B，md5 `4441c877473c9ed47f34daaeffa1ceb4`；会话记录线上 md5 与之一致。
+- 三个 cron（workdir 均为 `~/hermesagent/Forecast-Checker`，prompt 内已无 `Forecast-Checker-2` 残留，本次读 jobs.json 实测）：
+  - `d52b5772ca65` 每日增量 `20 13 * * *`，deliver=origin，last run 2026-11-28 13:22 ok
+  - `80a945351288` 11 月缺口回填 `every 120m`，6 轮跑完后 `enabled=false`，last run 11-28 21:26 ok
+  - `cc58f813f15c` 上下文归档 `5 2 * * *`，deliver=local（本条目即其首次运行产出）
+- `data/.backfill_idx` = 26（下轮从 Harold (Hal) Puthoff 起取 20 人）；`data/daily_targets.json` 有未提交改动。
+- repo-2 `Curarpikt0000/Forecast-Checker-2`（private）最后推送 2026-11-28T10:23:46Z（= 19:23 JST），本地 `~/hermesagent/Forecast-Checker-2` 目录仍在。
+
+### 进展
+- 11 月缺口回填 6 轮全部跑完：11:10 / 13:14 / 15:18 / 17:20 / 19:23 / 21:26，SSOT 2078 → **2125 条（+47）**，人数保持 104。
+  逐轮 +5（Silvia 11-25 视频：《December 2026: 4 Huge Revelations》取 5 条）/ +12 / +11 / +8 / +11 / +0；
+  末轮 20 人多为遥视研究者与教学型，11 月无可追溯发表日的预言，按铁律交空。
+- 每日增量 13:22 新增 4 条 = Vigilant Citizen 对《经济学人》2027 年刊封面的解读（AI 网络攻击、法国投票箱为本轮真正新题材），按库口径判 unclear、不强判。
+- 迁回原 repo 后 merge 首次报**数据回退 2125 → 2121**：缺的正是这 4 条——cron 只写进 SSOT、没写进任何 batch 源文件，merge 重建即丢；补进 `data/batch_nov_backfill.json` 后回到 2125。
+- 本次实测验收：`gh api repos/Curarpikt0000/Forecast-Checker/pages` → `status=built`，URL `https://curarpikt0000.github.io/Forecast-Checker/`；`notion_ids.json` 已指回原库；三个 cron 无 `Forecast-Checker-2` 残留。
+
+### 教训
+- **写 SSOT 不写源文件 = 静默丢数据**。merge 只认 batch 源文件，采集 job 若直接改 `backfill_full.json` 或只写 SSOT，下一次 merge 就静默回退（本次丢 4 条，全靠防回退门禁 2125→2121 报错才暴露）。
+- 名册「在世」状态会过期：Larry Dossey（2026-08-25 逝世）、Russell Targ（2026-11-16 逝世），Notion 仍标在世，已连续两轮白跑。
+- `export_targets` 里 Elizabeth April 出现两条（一条 id 回退为姓名）→ 疑 SSOT 同一人双记录。
+- 换 repo 后 cron 的 workdir/prompt 要逐字核：`Forecast-Checker-2` 这种后缀差异不会被任何校验拦下，只能靠读回比对。
+
+### 待办
+- 待 Chao 拍板：① `Forecast-Checker-2`（GitHub private repo + 本地目录）是否删除；② 是否在采集 cron prompt 加「写 SSOT 必须同时写 batch 源文件」硬约束；③ Larry Dossey / Russell Targ 是否改「已故」；④ `forecast-checker.pages.dev` 停用还是留作备份。
+- 核对 SSOT 是否真有两条 Elizabeth April（重复位会让卡片与评分重复计入）。
+- `d52b5772ca65` 当日 13:22 那次仍跑在 repo-2（remote `9a5fa83`）；**11-29 13:20 是改 workdir/prompt 后首次真实运行**，需验收末行 `OK … 人 104 <N>` 且 remote 指向原 repo。
+- 工作区遗留未提交：`data/daily_targets.json`(M)、`data/.backfill_idx`(??)，由 21:26 回填轮产生。
