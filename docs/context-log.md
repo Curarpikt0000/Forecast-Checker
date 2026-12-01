@@ -1660,3 +1660,30 @@
 ### 待办
 - 剩余 14 位在世者顺延至下一轮（idx 40 起）。
 - Notion 侧 Elizabeth April 双记录 + 37 人条数漂移仍待 Chao 拍板处理方式。
+
+## 2026-12-01
+
+> 窗口 = 2026-11-30 02:05 → 2026-12-01 02:05 JST。⚠️ **11/30 期本 cron failed**（`~/.hermes/cron/output/cc58f813f15c/2026-11-30_04-26-12.md` 首行 `(FAILED)`，`RuntimeError: Operation interrupted: waiting for model response (2181.7s elapsed)`，02:31 → 04:26）→ 11/30 无独立分区，本条一并补记 11/30 的日增运行。
+
+### 决策
+- 无用户决策、无纠正、无规则变更（窗口内非 cron 会话 3 个，全部为 YouTube/杂志与 COMEX 事务，本项目专有串在非 cron 会话命中 **0**）。
+- 11/30 日增沿用既有采集纪律：20 人全试、无实质新内容即跳过，不硬凑；Pancholi 未给确切目标时间则 `target_date` 留空、不强判。
+
+### 事实配置
+- 轮转游标 `data/.rotation_idx` 现 = **60**，但**未提交**（HEAD 内为 40，`git status` 显示 `M data/.rotation_idx`）→ 与 11/28 的 `data/.backfill_idx` 同类：日增 job 写游标但不 commit。
+- `gh api repos/Curarpikt0000/Forecast-Checker-2` → **404 Not Found**，本地 `~/hermesagent/Forecast-Checker-2` 目录亦已不存在 → 11/28 待办① 事实闭合：双 repo 收尾完成，只剩主 repo。
+- 主 repo：`gh api .../Forecast-Checker/pages` → `status=built`，`https://curarpikt0000.github.io/Forecast-Checker/`；`git remote` 仅 `origin` 指主 repo。
+- SSOT `data/backfill_full.json` = **104 人 / 2139 条**；其中 `elizabeth_april` **只有一条** → 11/29 记的「双记录」在 Notion 侧，SSOT 本身干净。
+- `data/batch_daily.json` 为**累积式**（非每日覆盖）：现存 9 人 = 11/28 1 + 11/29 6 + 11/30 2。
+
+### 进展
+- 11/30 13:20 每日增量正常跑完（commit `9c6d06e chore: daily forecast update 2026-11-30`，13:22:29）：轮转 idx 40→60（第 41–60 位在世者，20 人全试），**2 人产出 3 条**，其余 18 人无可追溯新内容跳过。
+  - 周映君 `zhou_yingjun` 2 条（2027 丁未羊年台湾国运「一定大好」；2026 年剩余月份仍有一波震动、性质为淘汰投机者），`date=2026-11`、collected 2026-11-30。
+  - Andrew Pancholi `andrewpancholi` 1 条（36 年地缘政治周期指向航空与金融市场动荡，类比 1990／1991 海湾剧本），`target_date` 空。
+- SSOT 2136 → **2139 条（+3）**，人数保持 104。本次新条目**已写入源文件** `batch_daily.json`，不是只写 SSOT —— 11/28 那条「写 SSOT 不写源文件会静默丢数据」的教训本次被遵守（merge 后未回退）。
+- 发布核验：公网 `index.html` md5 `a68063b…` 与本地一致（首轮命中 CDN 旧版，用 `?cb=` 绕缓存后比对）。
+
+### 待办
+- 下一轮从 idx **60** 起（96 位在世者中剩 36 位）。
+- 未提交改动：`data/.rotation_idx`（40→60），留待 12/01 13:20 日增 job 一并提交。
+- 11/28 登记的四项待办**本期均未处理**（窗口内无用户事务）：① Notion 行数 105 vs SSOT 104（Elizabeth April 未匹配 display_name + 37/39 人条数不同步），继续只记录、不跑 `sync_notion_full.py`；② 采集 cron prompt 是否加「写 SSOT 必须同时写 batch 源文件」硬约束；③ Larry Dossey / Russell Targ 是否改「已故」；④ `forecast-checker.pages.dev` 停用还是留作备份。
