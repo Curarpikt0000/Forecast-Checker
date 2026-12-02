@@ -3,7 +3,7 @@
  "_generated_by": "scripts/merge_backfill.py",
  "_last_updated": "2026-12-02",
  "_total_people": 104,
- "_total_predictions": 2189,
+ "_total_predictions": 2197,
  "_topic_domains": [
   "金融经济",
   "地缘军事",
@@ -5502,6 +5502,19 @@
      "verified": "pending"
     },
     {
+     "summary": "汉密尔顿-帕克 2027 年预测：美国面临弹劾尝试与经济不稳、与伊朗中国的军事紧张升级、加州地震；英国工党政府垮台、法拉奇出任首相、房价下跌房贷上升",
+     "detail": "他 10 月录制的 2027 年世界预测被整理成专题页、11 月 3 日上线，按地区分块。美国部分：政治动荡与弹劾尝试、经济不稳、与伊朗及中国的军事紧张升级，另有股市崩盘、极端天气与加州地震，并预告 2028 年出现更大的政治危机。英国部分：工党政府垮台、法拉奇成为首相、英国衰退、房价下跌与房贷成本上升、骚乱、移民争议、网络攻击与全国性停电。欧洲部分：经济困难、大规模抗议、勒庞与 AfD 的走向，以及欧元区金融危机的可能。他也留了正面一侧——AI、医学与核聚变的突破。（2026-11-03 psychics.co.uk 专题页发布，录制于 2026-10）",
+     "date": "2026-11",
+     "target_date": "2027",
+     "domain": "社会政治",
+     "source_url": "https://psychics.co.uk/articles/psychic-predictions-2027/",
+     "quote": "克雷格探讨了政治动荡、弹劾尝试、经济不稳以及涉及伊朗、中国等大国的军事紧张升级的可能性",
+     "quote_en": "Craig explores the possibility of political upheaval, impeachment attempts, economic instability and increasing military tensions involving Iran, China and other international powers.",
+     "collected_on": "2026-12-02",
+     "target_year": 2027,
+     "verified": "pending"
+    },
+    {
      "summary": "修正旧预判：查尔斯的统治不在2026年结束而在2027年春结束，并预言12月25日圣诞致辞会暗示「逐步卸下职责、为退位铺垫」",
      "detail": "2026 年 11 月 27 日的 YouTube 视频里他公开承认 2026 年的旧预言落空——原判「2026 年会看到查尔斯国王统治的终结（可能经由死亡或权力移交）」，尤其指向 2026 年春天。他的新解释是：这件事「或许本就该发生在 2027 年春天」，并强调「我不是说查尔斯会死，但我确实感到他的统治很快就会走到尽头」。对眼下更具体的预测是：在 12 月 25 日电视播出的国王圣诞致辞中，查尔斯会「暗示从王室职责中后退，并可能为最终退位铺路」。英媒 Unilad 于 2026 年 12 月 1 日报道该更新，并回顾他早在 2023 年 5 月加冕时就说过其王位时间会「非常短」，这一说法早于 2024 年公开的患癌消息。",
      "date": "2026-11",
@@ -5535,12 +5548,12 @@
    "hit_rate": 0.5,
    "rating": 3,
    "judged": 2,
-   "pending": 69,
-   "total_predictions": 71,
+   "pending": 70,
+   "total_predictions": 72,
    "wilson_lb": 0.0945,
    "rating_provisional": true,
    "rating_pct": 0.2778,
-   "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 69 条未到期或待判定·样本不足，暂定分"
+   "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 70 条未到期或待判定·样本不足，暂定分"
   },
   {
    "id": "mhoni_vidente",
@@ -7027,6 +7040,19 @@
      "verified": "pending"
     },
     {
+     "summary": "梅里曼：12月4日火星在处女刑天王再来一轮波动，12月9–12日金星刑冥王＋土星海王转顺＋木星在狮子转逆是又一强力反转区，利率债券与谷物能源最可能变盘",
+     "detail": "11 月 27 日发布的 MMA 免费周报（REVIEW by Raymond Merriman，覆盖 11 月 30 日当周）给出两个前瞻窗口：12 月 4 日火星（触发器）在变动星座处女与天王（越界式突破）形成渐盈刑，波动性会再来一轮。更关键的是 12 月 9–12 日：金星（信用）刑冥王（债务），随后土星与海王在火象牡羊转顺、木星在火象狮子转逆——他称之为又一个金融市场的强力反转区，利率相关市场（外汇、国债）与谷物、能源最可能出现价格方向变化。他也说明季末通常有节日行情、股指可能同向上行，但对循环研究而言关键只是「价格是否在这些日期前后反转」。背景判断：成本还会上行，美联储可能小幅续升但不足以抵消关税与 AI 需求。（2026-11-27 发布）",
+     "date": "2026-11",
+     "target_date": "2026-12-12",
+     "domain": "金融市场",
+     "source_url": "https://www.mmacycles.com/free-weekly-forecast/mma-free-weekly-column-for-the-week-beginning-november-30-2026",
+     "quote": "除本周（12月4日）火星在变动星座处女与双子之间刑天王外，我们还必须盯住 12月9–12日：届时金星（信用）刑冥王（债务），随后土星与海王在火象牡羊转顺、木星在火象狮子转逆。这又是一个金融市场的强力反转区。",
+     "quote_en": "Aside from Mars square Uranus this week (December 4) in changeable, mutable signs (Virgo and Gemini), we must also keep our eye on December 9-12. This is when Venus (credit) will square Pluto (debt), followed by Saturn and Neptune turning direct in the fire sign Aries while Jupiter turns retrograde in the fire sign Leo. This is yet another powerful reversal zone for financial markets.",
+     "collected_on": "2026-12-02",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
      "summary": "11月20日周报：上周是「全球性追加保证金」式抛售，Anthropic IPO 触发AI获利了结，金银同遭杀跌、流动性问题开始沸腾",
      "detail": "MMA 免费周报（2026-11-20，本期由 Gianni Di Poce 执笔）把上周行情定义为「一场全球范围的追加保证金」：美股科技板块领跌，纳斯达克年内转负、标普500与道指双双进入调整区；欧洲 DAX 与 AEX 跌幅最重，日经跌超 9%、韩国 KOSPI 近 8%、澳洲 All Ordinaries 跌 4%，只有印度 Nifty 50 收涨。贵金属同被杀跌，加密货币逼近夏季低点，原油下跌后于周末企稳，美元对欧元续强、对日元走弱，美债获避险买盘。文中引 CNBC 指出「被大肆炒作的 Anthropic IPO 让投资者对 AI 行情获利了结而非重振」；并把当下集体焦虑类比 2020 年疫情崩盘前夕的水星逆行（当年水星逆行于双鱼与水瓶），判断「流动性问题开始沸腾」。同文记录标普与纳指已于 10 月 6 日、即金星转逆后第三天创出历史高点。",
      "date": "2026-11",
@@ -7059,12 +7085,12 @@
    "hit_rate": 0.5,
    "rating": 3,
    "judged": 2,
-   "pending": 61,
-   "total_predictions": 63,
+   "pending": 62,
+   "total_predictions": 64,
    "wilson_lb": 0.0945,
    "rating_provisional": true,
    "rating_pct": 0.2778,
-   "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 61 条未到期或待判定·样本不足，暂定分"
+   "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 62 条未到期或待判定·样本不足，暂定分"
   },
   {
    "id": "sundeep_kochar",
@@ -7720,6 +7746,19 @@
      "verified": "pending"
     },
     {
+     "summary": "科查尔 11月20日日运：白羊需把原创点子与执行成果分开、重谈职责分工；水瓶的职业对话会暴露「好点子早有人做过」，先调研再投入",
+     "detail": "11 月 20 日他在 Zee News 的每日星座专栏里逐宫给了可操作建议。白羊的重点是「项目归属」争议：把原创想法与已完成的工作分开，核对书面贡献记录、如实承认他人劳动，并在下一阶段开始前谈清职责划分。水瓶则是「一次专业对话会发现你的好点子已经以别的形式存在」——他建议先调研既有做法、找出真正不同的部分再改提案，免得把大量时间花在做重复的事上。双子宜向招聘从业者打听市场到底缺什么技能，再用现有工作成果证明；处女适合把账单与订阅改成自动提醒，但要保留人工核对。（2026-11-20 Zee News 刊出）",
+     "date": "2026-11",
+     "target_date": "2026-11-20",
+     "domain": "灵性个人",
+     "source_url": "https://english.zeenews.com/astrology/article-horoscope-today-november-20-2026-by-astrologer-sundeep-kochar-aquarius-a-conversation-could-reveal-a-promising-idea-3162487",
+     "quote": "水瓶：一次专业对话可能让你发现，一个很有前景的点子已经以另一种形式存在。先研究已有的工作，找出真正不同的部分、再改进你的提案，免得把大量时间花在做重复的事情上",
+     "quote_en": "Aquarius: A professional conversation could reveal that a promising idea already exists in another form. Research the existing work, identify what remains genuinely different and refine your proposal before investing substantial time in developing something unnecessarily duplicative.",
+     "collected_on": "2026-12-02",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
      "summary": "12月1日每日运势：白羊须先理清优先次序再谈新机会，金牛别过早承诺共同开支，双子说话要选词、水瓶别一个人扛下全场",
      "detail": "Zee News 于 2026 年 12 月 1 日刊出由他撰写的每日星座运势。白羊：一件拖延的任务需要先处理，别急着往前冲，先整理优先次序、把一项职业上的期待讲清楚，用更干净平静的状态开启 12 月。金牛：一场关于共同支出的务实对话可能暴露值得重新考虑的安排，语气要慷慨但坚定，今天的小调整可保整个 12 月的舒适。水瓶：团体项目受益于你串起不寻常点子的能力，把更安静的声音请进讨论、别一人扛下全场，一个意外的建议可能成为某件值得做的事的起点。双鱼：想象力强，但具体截止日期同样要顾，先把创意记下来再回实务，别人的温和确认能让你相信自己的判断。每座末尾附一句行动提示（如「谨慎行动」「自觉消费」「协作」），属日常运势而非国运级预测。",
      "date": "2026-12-01",
@@ -7739,12 +7778,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 58,
-   "total_predictions": 58,
+   "pending": 59,
+   "total_predictions": 59,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（58 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（59 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "nir_ben_artzi_israel",
@@ -8332,6 +8371,19 @@
      "verified": "pending"
     },
     {
+     "summary": "本·阿尔齐 11月14日视频：不久之后你们将无法飞往美国——未给时间表与原因，属其惯用的封闭/审判式警告",
+     "detail": "11 月 14 日他在官方 Instagram（@tairneri）发布的一段视频里，字幕原话是「再过不久，你们就不能飞美国了」。整条只有这一句：没有时间表，没有解释原因，也没说清是签证、航班还是外交层面——属于他惯用的「封闭/审判」式警告，把赴美旅行当作即将被收走的自由。该帖当日获 157 个赞、73 条评论，评论数在当月他发布的帖子里偏高，说明这类「与美国脱钩」的说法在其信众中反响较大。此条是 11 月他在社交平台上可直接核对原话的预言式表述。（2026-11-14 Instagram 视频）",
+     "date": "2026-11",
+     "target_date": "",
+     "domain": "社会政治",
+     "source_url": "https://www.instagram.com/reel/DfvB1lpgcCL",
+     "quote": "再过不久，你们就不能飞往美国了",
+     "quote_en": "עוד מעט, לא תוכלו, לטוס לארה\"ב",
+     "collected_on": "2026-12-02",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
      "summary": "大选后组阁僵局中他断言内塔尼亚胡会继续当总理，称其「是这个时代的使者、受造物主保护」，所有案件均已垮台",
      "detail": "以色列媒体 Srugim 于 2026 年 11 月 5 日刊出报道：在 11 月 3 日大选结果出炉、组阁陷入僵局之际，拉比尼尔·本·阿尔齐在其官方频道发布的视频中公开为内塔尼亚胡辩护，称针对他的「最严重的抹黑与嫉妒」一无所获、「他双手干净」，所有案件都已垮台、证人反而自行改口，反对派与左翼因此「受到创伤」。他最明确的一句判断是：「他是这个时代的使者，蒙造物主保护，会继续担任以色列总理，因为神为此刻选择了他」，同时补一句「他不是弥赛亚也不是先知」。文中还称内塔尼亚胡对伊朗核设施、叙利亚真主党与哈马斯的处置是「巨大的功绩」，并称对他的政治与司法追击只会适得其反。",
      "date": "2026-11",
@@ -8350,12 +8402,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 52,
-   "total_predictions": 52,
+   "pending": 53,
+   "total_predictions": 53,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（52 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（53 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "jimena_la_torre_argentina",
@@ -8912,6 +8964,19 @@
      "verified": "pending"
     },
     {
+     "summary": "拉·托雷 11月18日运程：月亮过双鱼，主轴是内省与情感修复——诚实表达、设立健康边界，把关系里的共识落成能长期执行的约定",
+     "detail": "她为 11 月 18 日排的日运把能量来源定在「月亮过双鱼」：注意力从物质面拉回亲密关系、共情与被搁置的旧情绪。她强调这一天与强调钱财事务的日子不同，重点全在情感面与「关系里能不能达成可持续的约定」；方法是先诚实示人、以理解之心沟通，再谈边界——哪些可以、哪些不行，并明确避开控制对方与理想化对方这两个极端。她提示这种能量适合修复紧张关系、为伴侣与家庭订下能落地执行的共识。（2026-11-18 La Gaceta 刊出）",
+     "date": "2026-11",
+     "target_date": "2026-11-18",
+     "domain": "灵性个人",
+     "source_url": "https://www.lagaceta.com.ar/nota/1163044/sociedad/horoscopo-hoy-predicciones-jimena-torre-para-amor-vinculos-este-18-noviembre.html",
+     "quote": "这一过境的关键在于以真实面目示人、以理解之心行事，避免落入控制或理想化他人的诱惑",
+     "quote_en": "La clave de este tránsito reside en mostrarse con autenticidad y actuar con comprensión, evitando caer en la tentación de controlar o idealizar a los demás.",
+     "collected_on": "2026-12-02",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
      "summary": "发布2026年12月十二星座月运（Para Ti 12月1日刊）：12月宜收尾旧账、享受关系并规划2027，白羊成为「信仰的钥匙」",
      "detail": "阿根廷《Para Ti》杂志 2026 年 12 月 1 日（第 2832 期）刊出她的十二月月运，开篇定调：12 月用于完成未了事项、享受人际关系并开始为下一年做规划，部分星座会有旅行与财务上的好消息，另一些则以巩固爱情、打开新门为主线。逐座内容举例：白羊——非常适合把没结清的事全部收掉并拟定新计划，你会享受自己讲原则、讲策略的一面，并将承担「把他人带到 2027 的信仰」的角色；金牛——成功带来一份额外奖励，与原先卡住的司法事项相关，是收成极好的一个月，家庭/子女计划顺利，另外会安排一次旅行；双子——安排一趟工作与玩乐结合的旅行，经济收成很好、多项好处到手，司法结果会给他一个家庭计划撑腰，该项目明年走向不错。",
      "date": "2026-12",
@@ -8930,12 +8995,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 49,
-   "total_predictions": 49,
+   "pending": 50,
+   "total_predictions": 50,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（49 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（50 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "harry_dent",
@@ -9463,6 +9528,19 @@
      "collected_on": "2026-12-02",
      "target_year": 2027,
      "verified": "pending"
+    },
+    {
+     "summary": "登特 11月23日：史上最大泡沫已经见顶，未来六个月是验证窗口——先退到最安全资产，若崩盘启动就避险两三年；黄金回落到1000美元后再奔向1万美元",
+     "detail": "在 11 月 23 日录制、11 月 25 日上线的 WTFinance 访谈里，他重申「无可争议的是：这是史上最长、最大、最糟的泡沫，它一定会破」。时间表给得很具体：接下来六个月先退到场外、持有最安全资产，观察崩盘是否启动；若启动，就要避险两到三年，之后才轮到「一生一次的低风险买点」。他还给了价位想象——黄金若回到 1000 美元，再在下一轮由印度驱动的繁荣里冲向 1 万美元。对英伟达财报后的这波反弹，他的定性是「别信这波反弹」：那是泡沫顶部的假动作，不是新趋势的起点。（2026-11-23 录制 / 11-25 发布）",
+     "date": "2026-11",
+     "target_date": "2027-05",
+     "domain": "金融市场",
+     "source_url": "https://www.youtube.com/watch?v=H87LvRwcG60",
+     "quote": "这是史上最长、最大、最凶的泡沫，它一定会破……最安全的做法是离开这个市场、待在最安全的资产里，先看接下来六个月崩盘是否启动",
+     "quote_en": "This has been the longest, biggest, baddest, greatest bubble in history. And it will burst. The safest thing to do is get out of the way of this thing and be in the safest investments, just for the next six months until we see if this crash is starting or not.",
+     "collected_on": "2026-12-02",
+     "target_year": 2027,
+     "verified": "pending"
     }
    ],
    "hit": 0,
@@ -9470,12 +9548,12 @@
    "hit_rate": 0.0,
    "rating": 1,
    "judged": 6,
-   "pending": 39,
-   "total_predictions": 45,
+   "pending": 40,
+   "total_predictions": 46,
    "wilson_lb": 0.0,
    "rating_provisional": false,
    "rating_pct": 0.8889,
-   "rating_tooltip": "已判定 6 条：命中 0 / 落空 6，命中率 0%，全库排名前 89%；另有 39 条未到期或待判定"
+   "rating_tooltip": "已判定 6 条：命中 0 / 落空 6，命中率 0%，全库排名前 89%；另有 40 条未到期或待判定"
   },
   {
    "id": "terry_nazon",
@@ -9960,6 +10038,19 @@
      "verified": "pending"
     },
     {
+     "summary": "娜宗 12月月运（11月18日更新）：11月30日水星走出逆行阴影、12月4日金星第三次回到天蝎并刑月交点、火星在处女刑天王，12月5日火星刑冥王须防电器事故与群体性传染",
+     "detail": "她在 2026 年 12 月月运（页面标注 2026-11-18 更新）里把重点压在几个重复过境上：11 月 30 日水星在天蝎 20° 走出逆行阴影，信息、合同与商业往来重新提速；12 月 4 日金星第三次进入天蝎（失势位）被她定为关系与金钱的分岔点，同日水星在天蝎 24° 刑月交点对应「思路与沟通方式改变、重要消息到来」，火星在处女刑天王则对应突发反应甚至小事故。12 月 5 日火星与冥王不成相位，她提示小心摔落物与用电安全，并称疾病会在大型群体中快速传播、盗窃团伙可能趁机作案。（2026-11-18 更新 / 适用 2026-12）",
+     "date": "2026-11",
+     "target_date": "2026-12",
+     "domain": "灵性个人",
+     "source_url": "https://www.terrynazon.com/monthly_aquarius.html",
+     "quote": "12月4日金星第三次回到天蝎（失势位）……12月5日火星在处女与冥王不成相位……疾病会在大型群体中快速传播",
+     "quote_en": "Dec.04 Venus re-enters Scorpio (Detriment) 3rd time. Dec.05 Mars in Virgo inconjuncts Pluto in Aquarius at 3 degrees... Illness spreads quickly through large groups.",
+     "collected_on": "2026-12-02",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
      "summary": "11月23–30日周运：股市因英伟达重新起用黄仁勋而反弹，且「未来还会出现同类剧烈波动，构成交易机会」",
      "detail": "她官网每周星座页（射手座周运，周期标注 Nov. 23–Nov. 30, 2026）开篇写道：感恩节这周「股市正在回升，因为英伟达重新起用了水瓶座的黄仁勋（Jensen Huang）」，并预测「未来我们还会遇到类似的市场剧烈波动，这会带来交易机会」。星象部分逐日展开：11 月 23 日射手座太阳与逆行于白羊座 1° 的海王星三分相，利于放大梦想或获得启发；11 月 24 日双子座 2° 满月（旺相、超级月亮），她特别点出这是「连续五个 2° 满月中的第二个」，每次满月与冥王、海王、天王三颗外行星的连接方式各不相同，并建议读者查自己的出生盘有无 2° 落点。页面同时把所有星座的周运一并更新到同一周窗口。",
      "date": "2026-11",
@@ -9979,12 +10070,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 44,
-   "total_predictions": 44,
+   "pending": 45,
+   "total_predictions": 45,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（44 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（45 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "jiang_xueqin",
@@ -10493,6 +10584,19 @@
      "collected_on": "2026-12-02",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "江学勤：现代系统天生脆弱，靠冗余、韧性与专业主义维持；老龄化＋金融化＋官僚化让人麻木，结果是最差的人上位、把黄仁勋这类远见者排挤出去",
+     "detail": "在《地缘战略更新 #11：Things Fall Apart（黄仁勋辞职、FAA 停摆、银行宕机）》里，他把当月的连环系统故障归为同一类现象：现代复杂系统天生脆弱，必须靠冗余、可延展性和专业精神才能维持运转。他给出的三条抽水管道是老龄化危机、经济金融化与官僚化——三者叠加让人日益麻木、不再维护系统；在这种结构里，能升到顶层的往往是最差的人，而真正有远见的创造者（他以黄仁勋为例）反而被排挤掉。整集是结构性衰败的诊断而非某日某事的短期预言。（2026-11-17 播客《Predictive History》发布）",
+     "date": "2026-11",
+     "target_date": "",
+     "domain": "社会政治",
+     "source_url": "https://podcasters.spotify.com/pod/show/pine-fir56/episodes/Geo-Strategy-Update-11-Things-Fall-Apart-Huang-Resigns--FAA-Shutdown--Bank-Outages-e3shu2n",
+     "quote": "现代系统天生脆弱，需要冗余、延展性与专业主义来维持……如今只有最差的人能升到顶层，把黄仁勋这样有才华的远见者排挤掉",
+     "quote_en": "Modern systems are inherently fragile, and require redundancy, ductility, and professionalism to maintain. Because of the aging crisis, financialization, and bureaucratization, people are becoming more apathetic. Only the worst people rise to the top now, shunning talented visionaries such as Jensen Huang.",
+     "collected_on": "2026-12-02",
+     "target_year": 2026,
+     "verified": "pending"
     }
    ],
    "hit": 0,
@@ -10500,12 +10604,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 42,
-   "total_predictions": 42,
+   "pending": 43,
+   "total_predictions": 43,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（42 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（43 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "ben_goertzel",
