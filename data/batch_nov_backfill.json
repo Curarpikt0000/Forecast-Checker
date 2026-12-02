@@ -874,5 +874,67 @@
     "collected_on": "2026-12-01"
    }
   ]
+ },
+ {
+  "id": "max_tegmark",
+  "display_name": "麦克斯·泰格马克 Max Tegmark",
+  "predictions": [
+   {
+    "summary": "泰格马克联署声明痛斥Anthropic搞「递归自我改进」最虚伪：公开警告可能十年内灭绝人类，私下却踩满油门并把它当IPO卖点",
+    "detail": "2026年11月18日未来生命研究所（FLI）发布声明，泰格马克以FLI共同创办人兼主席身份联署公开信，谴责Anthropic推动「递归自我改进」（RSI，即AI能自我改造、建造后继系统）。他的原话是：论RSI，号称「负责任」的Anthropic是所有拿全人类冒险以自肥的AI公司里最有罪的一家；公司戴两副面孔——高管在公开场合警告这会造出十年内可能导致人类灭绝的不可控系统，私下却全速推进RSI、把它当作对投资人的「竞争优势」；在IPO之前，人们该想清楚这点回报是否值得拿亲人的性命去赌。他同时引述Anthropic自家2023年的公开警告与Dario Amodei九月「必须放慢前沿」的说法，指其安全承诺「不值写在博客上的那张纸」。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "科技AI未来",
+    "source_url": "https://futureoflife.org/statement/leaders-condemn-anthropic-for-race-to-rsi/",
+    "quote": "说到递归自我改进，号称「负责任」的Anthropic是所有拿所有人冒险以自肥的AI公司中最有罪的一家。他们戴着两副面孔：公开场合高管警告这会造出十年内可能灭绝人类的不可控系统；私下却踩满油门推进RSI，还向潜在投资人吹嘘这是他们的「竞争优势」。在IPO之前，人们该想想这点回报是否值得拿亲人的性命去冒险。",
+    "quote_en": "When it comes to recursive self-improvement (RSI), supposedly “responsible” Anthropic is the most guilty of all the AI companies endangering everyone to enrich themselves. They wear two faces: In public, their executives warn it will create uncontrollable systems that could cause human extinction within a decade. In private, they are pedal-to-the-metal on RSI, driving the race and boasting to prospective investors that it is their “competitive advantage”. Ahead of this IPO, people should consider whether the ROI is worth risking the lives of their loved ones.",
+    "collected_on": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "betsey_lewis",
+  "display_name": "Betsey Lewis 贝茜·刘易斯",
+  "predictions": [
+   {
+    "summary": "2026年11月10日博客以「南太平洋强震」为题，重申她仍感到纽约市将发生地震且震级会被记录下来",
+    "detail": "她11月10日的Earth Blog帖子标题为《Strong Earthquakes in the Southern Pacific》，以南太平洋一带的强震为切入，随即把话头拉回自己长期坚持的那条预警：她仍然感觉纽约市会发生一次地震，而且「会被记录下来」（指震级达到可被仪器/媒体记录的程度）。该帖正文此次只能取到搜索摘要层级的内容（页面直连返回404），故此处只保留可核实的两点：标题所指的南太平洋强震背景，以及她对纽约市地震的持续重申；帖中若另有具体日期、震级或城市细节，需下次取得正文再补。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "自然灾害",
+    "source_url": "https://betseylewis.com/earth-blog/f/strong-earthquakes-in-the-southern-pacific",
+    "quote": "我仍然感觉纽约市会发生一场地震，而且它会被记录下来。",
+    "quote_en": "I still feel an earthquake is going to shake New York City, and it will register",
+    "collected_on": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "wolfincanada",
+  "display_name": "六爻佔卦之狼眼看世界",
+  "predictions": [
+   {
+    "summary": "11月13日发布「周卦」推演11月16日至20日当周：以六爻同时占SPY、QQQ、黄金、白银、ETH、BTC、MSTR七个标的的多空力量对比",
+    "detail": "该期标题为《〈周易〉察天时，六爻测涨跌……SPY QQQ 黄金，白银，ETH，BTC，MSTR—2026年11月16日到11月20日走势推演》，2026年11月13日上传。频道自述方法论：卦象有前瞻性但不单独使用，须对照K线解读；同一个卦在上涨、下跌、震荡趋势里解读不同，把卦当作多空能量关系来判断谁占上风，以提高胜算率。该期一次覆盖七个标的：美股指数SPY与QQQ、贵金属黄金与白银、加密ETH与BTC，另加MSTR（MicroStrategy，比特币代理股），属其连续编号的周度六爻推演。",
+    "date": "2026-11",
+    "target_date": "2026-11-20",
+    "domain": "金融市场",
+    "source_url": "https://www.youtube.com/watch?v=DiLuJKR2A5g",
+    "quote": "卦有前瞻性，具备其他指标不具备的预测性，但是不能够单独使用，必须对照K线解读。把卦当成一种多空能量关系，理解多空谁占上风，就比较好把握趋势。",
+    "quote_en": "",
+    "collected_on": "2026-12-02"
+   },
+   {
+    "summary": "「周卦44」推演11月30日至12月4日当周，标的扩到SPY、QQQ、黄金、白银、NVDA、台湾期指、ETH、BTC八个",
+    "detail": "频道页显示最新一期为「SPY QQQ 黄金白银NVDA 台湾期指ETH BTC，2026-周卦44，11月30日星期一 戊申到亥月12月4日走势推演」，为连续编号周卦系列第44期，覆盖11月30日至12月4日这一周。与11月16日那期相比新增NVDA（英伟达）与台湾期指两个标的，并把白银与黄金、ETH与BTC分别并列推演。频道一贯做法是以六爻起卦给出当周多空强弱判断，并要求观众对照K线自行取舍，明确声明不构成投资建议。",
+    "date": "2026-11",
+    "target_date": "2026-12-04",
+    "domain": "金融市场",
+    "source_url": "https://www.youtube.com/channel/UCa3RhiQrvfzurtWsNjtP2pg",
+    "quote": "",
+    "quote_en": "",
+    "collected_on": "2026-12-02"
+   }
+  ]
  }
 ]
