@@ -1687,3 +1687,21 @@
 - 下一轮从 idx **60** 起（96 位在世者中剩 36 位）。
 - 未提交改动：`data/.rotation_idx`（40→60），留待 12/01 13:20 日增 job 一并提交。
 - 11/28 登记的四项待办**本期均未处理**（窗口内无用户事务）：① Notion 行数 105 vs SSOT 104（Elizabeth April 未匹配 display_name + 37/39 人条数不同步），继续只记录、不跑 `sync_notion_full.py`；② 采集 cron prompt 是否加「写 SSOT 必须同时写 batch 源文件」硬约束；③ Larry Dossey / Russell Targ 是否改「已故」；④ `forecast-checker.pages.dev` 停用还是留作备份。
+
+## 2026-12-02
+
+### 决策
+- 11 月缺口回填三轮：轮转游标 `data/.backfill_idx` 实为 **81**（任务书写的 71 是二轮中途快照），本轮按实际游标取第 81–90 位（10 人），跑完写回 **91**。遵循「单轮 ≤10 人」以避免模型响应超时（二轮曾 3 次中断）。
+- 每人最多 2 搜 + 2 读；`stephan_schwartz` 与 `kushal_kumar` 本期**交空**（Schwartz 站点三连 fetch 失败；Kumar 11 月无可核对新稿），不臆造。
+
+### 事实配置
+- SSOT 2139 → **2197 条 / 104 人**（本轮 +8）。源文件 = `data/batch_nov_backfill.json`（39→41 条记录，新增记录 `terry_nazon`），已在 `_MERGE_APPEND` 白名单内 → merge 后 8 条全部留存（逐条按 summary 精确比对确认 19/19 在 SSOT）。
+- 发布 commit `434fc1a`；公网 index.html md5 `b8da86f9…` 与本地一致（首轮命中 CDN 旧版 9,945,829B，等 75s 后复验为 10,006,749B 一致）。
+
+### 进展
+- 本轮 8 人产出 8 条：jiang_xueqin（系统脆性论，#11 11-17）、jimena_la_torre_argentina（11-18 双鱼月日运）、harry_dent（11-23 WTFinance：泡沫已见顶＋六个月观察窗）、terry_nazon（12 月月运，页面 11-18 更新）、craig_hamilton_parker（2027 年预测，11-03 上线、录制于 10 月已注明）、nir_ben_artzi_israel（11-14「不久不能飞美国」）、sundeep_kochar（11-20 Zee News 日运）、raymondamerriman（11-27 周报：12/4 与 12/9–12 双反转窗）。
+- 教训复用：Merriman 11-23 当周周报 REVIEW 由 Gianni Di Poce 执笔 → 改用 11-27 那期（REVIEW by Raymond Merriman 本人），避免把他人文章记在他名下。
+
+### 待办
+- 下一轮从 idx **91** 起（95 位在世者中剩 4 人：mhoni_vidente / amanda_grace / primate_ayodele / martin_armstrong），跑完即 11 月缺口全扫完。
+- `data/.backfill_idx` 仍属日增 job 写游标不 commit 的既有模式（本次 81→91 未提交）。
