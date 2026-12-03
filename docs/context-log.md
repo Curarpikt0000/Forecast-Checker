@@ -1705,3 +1705,42 @@
 ### 待办
 - 下一轮从 idx **91** 起（95 位在世者中剩 4 人：mhoni_vidente / amanda_grace / primate_ayodele / martin_armstrong），跑完即 11 月缺口全扫完。
 - `data/.backfill_idx` 仍属日增 job 写游标不 commit 的既有模式（本次 81→91 未提交）。
+
+## 2026-12-03
+
+### 决策
+- 用户 20:47 问「今天cron没有跑？」→ 查明 **12/03 13:20 日增确实触发了但被硬中断**（`RuntimeError: Operation interrupted: waiting for model response (1164.3s)`，日志真因 `run_agent: Interrupt requested (hard): session turn lease lost`），零产出（`collected_on` 无 12-03）；当场手动补跑。
+  - 根因定性：**不是模型/网络** —— 直连 DeepSeek API 实测 0.6 秒响应；中断集中在 950–1170 秒同一区间，且 12/02 三次、12/03 一次，属租约丢失族。
+- 用户 20:52 质疑 Dent「黄金 1000 美元」：「dent说了黄金会到1000美元一盎司？」→ 核实后确认**他确实说了，但句式是假设而非断言**；已向用户提议改写库内 summary 并补 `quote_en`，**用户未答复**（下一句转向 Amanda Grace 的「泄漏」）。改库不得直接动 SSOT，要改 batch 源文件。
+
+### 事实配置
+- 日增采集口径已改：`data/.rotation_idx` 每轮步进 **+10 人**（原 20 人），prompt 加「★防中断硬规则」（2112 → 2594 字符）。⚠️ 播报模板仍写「共 20 人」，未同步。
+- `data/.rotation_idx` = **45**（12/03 轮转第 26–45 位，次日从第 46 位接）。
+- `data/.backfill_idx` 12/03 各轮推进至 **38**（22:01 轮处理第 31–37 位）。
+- SSOT 12/03 全天净增 **+2**：12/02 22:01 `aefe3ff` 为 2227 条，12/03 仅一次提交 `34f174f`（22:01）为 2229 条；其余各轮回填未产生提交。
+
+### 进展
+- **12/03 日增补跑（20:47 触发）**：轮转第 26–45 位共 20 人全部过一遍，**零条通过准入**，SSOT 保持 2227 条，投递确认 `delivered`。逐类原因：Harari 那篇 Economist 长访谈正文标明**录制于 8 月 20 日**；Puthoff 的 Disclosure Forum 面板是 6 月 28 日；Judy Hevenly 12 月运势／景宏资讯黄金奇门／Schiff 11-19 推文／Aujula 2026 异象**库内已有**；Farsight 两个新 Spotlight（"It Begins" / "The Great Unravelling"）正文在付费墙内，按「无实质信息不收」跳过、没拿标题编 detail；景宏资讯、丙午易说天下两个 YouTube 频道最新一期仍是 11 月内容。
+- 该轮把「整轮零新增属常态 + 各家正确取源方式 + 必核发表日」写进了 `forecast-checker-operations` skill。
+- **11月缺口回填 22:01 轮**：第 31–37 位，新增 **2 条（1 人 Tyler Henry**：11/22 猫讯息·意识符号论、11/24 感恩节纪念帖），跳过 4 人（Rick Keefe / Krippner / Faggin / Aujula 无 11 月可核实内容），累计 49 人 / 116 条，游标 → 38，发布 `34f174f`，一致性检查无阻断。
+- **Dent「1000 美元」核实过程**（用户质问后回一手源，未拿 summary 复述当答复）：库内该条 `quote_en` 只截了「泡沫」半句、没有黄金价位 → YouTube 字幕接口 429 → `yt-dlp` 下 44MB 音频 → `whisper` 转录 → 在 **47:42** 逐字定位到 Dent 本人原话（非主持人复述）："imagine buying gold when it's back down at a thousand dollars and heading towards 10,000 in the next Indian driven bull"。语境是「一生一次的买点」设想。同逻辑 9 月给的是 1400（金价自 5600 回撤 68%），两个月后加码到 1000；且他 2014 年就在喊 700，属**长期单向看空**，命中率不能按「新预测」算。
+- **Amanda Grace「THE LEAK WAS REAL」核实**：她的「泄漏」不是文件泄露，而是自述「2025-12-29 领受的话现在对上时间」，原话核心为 "I the Lord see the dangerous deals—a deal that makes a path to impeachment…"（取自 elijahlist 转载的预言原文 + 她的 X）。取证路径：前 18 分钟已转录（只有祷告与数字命理、无 "leak"），后半段**直播存档音频 403** → 改用搜索索引字幕片段 + elijahlist 全文。判定口径提醒：Massie 提出弹劾条款确实发生，但原话是「首长被移除（removed）」未发生 → **按严格口径应判 unclear，不是 hit**。
+
+### 待办
+- **Dent 2026-11 那条要改库**：现 summary 为「黄金回落到1000美元后再奔向1万美元」——把 `imagine` 假设句写成了陈述；`quote_en` 缺黄金原话。拟改为「设想中的买点：金价回到 1000 美元时买入，下一轮印度驱动繁荣看 1 万美元」并补原话。**等用户答复**；落点是对应 batch 源文件，不是 `backfill_full.json`。
+- 日增 job 播报模板「共 20 人」与实际每轮 10 人不一致，待改。
+- `data/.rotation_idx` / `.backfill_idx` 仍是「写游标但不 commit」的既有模式，留待日增 job 一并提交。
+
+## 2026-12-04
+
+### 进展
+- **00:01 回填轮**（游标 38→47，5 人：丙午易说天下 / 周映君 / Matt Fraser / Abhigya Anand / Nigel Gaisie）：新增 **0 条**；merge 前后均 2229 条（无孤儿数据），`publish2.sh` 全链路 OK，发布 `b7aa41b`；线上 md5 首轮命中 CDN 旧版、等待后复验 MATCH。
+  - 跳过原因：丙午易说天下频道页两次抓取均无视频列表；周映君 11 月内容（11/28 台中翻盘、六都命中）与已有条目重复；Abhigya 11 月星座运程视频发布日为 10/27（超窗口）；Nigel Gaisie 11 月仅聚会直播；Matt Fraser 11 月帖与已有 summary 同义。
+- **02:02 回填轮**（第 47–51 位）：新增 **1 条（1 人）**；跳过 4 人（Venki 节目发布于 7/22、Puthoff 上榜资料为 8 月、Maria Shaw 无 11 月内容日期、Salomé 仅 4 月与 7 月稿）；累计扫过 **52 人 / 117 条**，SSOT → **104 人 / 2230 条**，发布 `08b3368`。
+
+### 事实配置
+- 收盘状态：SSOT **104 人 / 2230 条**；`data/.backfill_idx` = **52**、`data/.rotation_idx` = **45**；`data/batch_nov_backfill.json` = 49 人 / 117 条（已扫 52 人）；工作树干净，本地 HEAD = origin/main = `08b3368`。
+
+### 待办
+- 11 月缺口回填剩第 52 位之后（95 位在世者中已扫 52 人）。
+- 承接 12/03 未办：Dent 措辞修正（等用户拍板）、日增播报模板 20→10 人。

@@ -1594,5 +1594,22 @@
     "date_status": "verified"
    }
   ]
+ },
+ {
+  "id": "uri_geller",
+  "display_name": "尤里·盖勒 Uri Geller",
+  "predictions": [
+   {
+    "summary": "11月17日全球断网传言前三天，他先问「如果明天一切都停止运作你会怎么办」，当日自称预感成真",
+    "detail": "他在11月17日当天发帖，称网络上正疯传当天将发生全球大停电、大规模网络攻击甚至「数字末日」，随即反问「我预告了吗？」，并指出就在三天前他刚问过追随者「如果明天一切都停止运作，你会怎么办？」，当天又追问粉丝有没有遇到任何「古怪的事」、有没有东西突然不能用。更早那条帖里他写道「我们整个文明可能在几小时内崩塌……我们自以为先进，是否其实比以往任何时候都更脆弱」，配的标签是 FAA、网络安全、外星人。他并未给出自己独立推算的新日期，而是把当日流传的传言与自己几天前的铺垫绑定，自认定为预感者，并请粉丝回馈异常事件作为佐证。（2026-11-17 X / Instagram @theurigeller 原帖）",
+    "date": "2026-11",
+    "target_date": "2026-11-17",
+    "domain": "科技AI未来",
+    "source_url": "https://x.com/theurigeller/status/2122629607442534742",
+    "quote": "如果明天一切都停止运作，你会怎么办？",
+    "quote_en": "WHAT WOULD YOU DO IF EVERYTHING STOPPED WORKING TOMORROW?!",
+    "collected_on": "2026-12-04"
+   }
+  ]
  }
 ]
