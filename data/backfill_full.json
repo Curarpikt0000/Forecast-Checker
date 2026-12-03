@@ -1,9 +1,9 @@
 {
  "_comment": "【自动生成，勿手工编辑】本文件由 scripts/merge_backfill.py 从 data/ 下的源文件按白名单重建。新增数据必须建源文件并挂进脚本白名单（_NEW_PEOPLE_FILES 或 batch 列表），直接编辑本文件会在下次运行时被静默覆盖。真实可追溯每条锚source_url, 绝不编造。",
  "_generated_by": "scripts/merge_backfill.py",
- "_last_updated": "2026-12-02",
+ "_last_updated": "2026-12-03",
  "_total_people": 104,
- "_total_predictions": 2227,
+ "_total_predictions": 2229,
  "_topic_domains": [
   "金融经济",
   "地缘军事",
@@ -24745,6 +24745,129 @@
    "rating_tooltip": "未评级（10 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
+   "id": "tyler_henry",
+   "display_name": "Tyler Henry",
+   "person_type": "灵媒通灵",
+   "region": "美国",
+   "alive": true,
+   "official_url": "https://tylerhenrymedium.com/",
+   "primary_domains": [
+    "灵性个人"
+   ],
+   "predictions": [
+    {
+     "summary": "在Netflix节目录制中预言Ricki Lake会因火灾或水患遭财产损失(2024-10录制,2025-01洛杉矶山火后马里布住宅被毁获证实)",
+     "date": "2025",
+     "domain": "灵性个人",
+     "source_url": "https://decider.com/2025/01/13/ricki-lake-netflix-medium-tyler-henry-predicted-home-burn-wildfires/",
+     "collected_on": "2026-08-18",
+     "detail": "据 Decider 2025年1月13日报道，Ricki Lake 在 Instagram 上写道：“The great @tylerhenrymedium called it! Less than three months ago, on Oct 15th, 2024 Ross and I were on Tyler's show and guys, he SAW the fire”，节目为 Netflix 每周直播脱口秀《Live From The Other Side With Tyler Henry》，每周二 6/5c 播出，她与丈夫一同录制。片段中 Henry 说：“I'm trying to articulate this without it sounding concerning — I think this may have already happened, if there was a loss of material objects from a fire and water”，并称看到“a house fire, or something along those lines, a fire risk”，还预言会有“water seepage into a place it shouldn't”损坏她的物品。数日前 Lake 发文称马里布住宅“It's all gone”，那是三年前她结婚的地方。此次洛杉矶山火据估计波及全县多达 10,000 处建筑，以 Pacific Palisades 和 Eaton 灾情最重。",
+     "target_year": 2025,
+     "verified": "hit"
+    },
+    {
+     "summary": "巡演页宣称「逝去的亲人从未真正离开」",
+     "date": "2026-06",
+     "domain": "科学意识",
+     "source_url": "https://www.thetylerhenrymedium.com/tour",
+     "detail": "其官方网站2026年巡演页（页面标注更新至2026年6月29日）公布「An Evening of Hope and Healing」全美巡演行程,自2026年6月27日罗德岛站起,排至12月19日加州Cache Creek站。页面以他本人名义提出核心主张:现场解读会给观众「证据、希望与理解」,即「我们逝去的亲人从未真正离开我们」。这是他在过去一年持续对外发布的关于死后意识存续的公开断言,并以每场巡演的现场解读作为其宣称的验证方式。",
+     "collected_on": "2026-08-22",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "复盘火灾预言:承认当时未看懂讯息完整语境",
+     "date": "2026-08",
+     "domain": "灵性个人",
+     "source_url": "https://www.foxnews.com/entertainment/hollywood-medium-tyler-henry-reveals-ominous-predictions-proved-accurate",
+     "detail": "在接受Fox News Digital采访、复盘他对那位美国前脱口秀女主持人「火与水」的预警时,他给出关于自身能力边界的判断:「那是一个例子,说明作为灵媒,讯息传来时我并没有真正理解它的完整语境。」他说自己当时因对方过去已发生过火灾、且见面后不久家中水管爆裂淹水,便认定「预言已经应验」,结果山火随后才发生。他据此提出更一般的看法:这类经验说明人只能聚焦于自己能控制的部分,并祈求分辨两者的能力。报导刊于其「Hope and Healing」巡演期间,该采访页面在2026年仍为其官方巡演宣传所引用。",
+     "collected_on": "2026-08-22",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "【2026-07-24重新发布的读心片段】向NBA球星Rick Fox预言『未来8个月内会有人过世』，随后被证实指向其重病父亲",
+     "detail": "E! 官方频道《Hollywood Medium with Tyler Henry》于2026年7月24日重新发布这段读心。片中亨利对 Rick Fox 说：『我要讲接下来的8个月……未来8个月内可能会有人过世』，并描述『会有一场离世、家人需要围拢过来、有些事没能化解』。Fox 当场确认其父亲重病、已难以言语沟通，并存在未解的父子心结；亨利建议他趁父亲在世把话说完。依据为亨利自称的通灵直觉影像。出处形态：E! 读心节目片段，2026年7月24日以『预言NBA球星Rick Fox之父将离世』为题重新上架 YouTube。",
+     "date": "2026-07-24",
+     "domain": "灵性个人",
+     "source_url": "https://www.youtube.com/watch?v=rm--d6TBaCo",
+     "collected_on": "2026-08-24",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "【2026-06-08重新发布的读心片段】对Maria Menounos的生育提问给出『事业优先、生子要看3到5年时间框架』的判断",
+     "detail": "E! 频道于2026年6月8日以『Will Maria Menounos Have Children?』为题重新上架这段读心。Menounos 询问能否怀上孩子，亨利回答：现阶段他看到并强调的是『事业、事业、事业』；对已冷冻胚胎、计划当年植入的做法他表示支持，但补充『若谈到出结果，我们大致是在3到5年这个时间框架』。Menounos 与丈夫随后自述取卵数少、双方身体都需要调养，认为3到5年的说法与医生建议吻合。依据为亨利自称的通灵影像与家族亡者讯息。出处形态：E! 读心节目片段（YouTube）。",
+     "date": "2026-06-08",
+     "domain": "灵性个人",
+     "source_url": "https://www.youtube.com/watch?v=koiiE7pLiAY",
+     "collected_on": "2026-08-24",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "2026年2月经媒体披露的通灵陈述：称已故Carolyn Bessette-Kennedy透过其传话，视好友Carole Radziwill为『我的姐妹』",
+     "detail": "Parade 于2026年2月25日报道亨利为《纽约娇妻》前成员 Carole Radziwill 所做的读心。亨利手握 Radziwill 递来的戒指后称：『有一位在很年轻时就悲剧离世的人，她体内的生命力非常强烈……她走进房间时所有人都会看她。』Radziwill 确认这指向1999年空难罹难的挚友 Carolyn Bessette-Kennedy——那枚戒指正是1998年圣诞节 Bessette 送的礼物。亨利最后说：『我必须说清楚，她把你当姐妹看；她过来时说的是「我的姐妹」。』依据为亨利自称的通灵与握持遗物感应。出处形态：媒体报道＋节目视频片段。",
+     "date": "2026-02-25",
+     "domain": "灵性个人",
+     "source_url": "https://parade.com/news/carolyn-bessette-kennedy-connects-rhony-star-psychic-reading",
+     "collected_on": "2026-08-24",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "断言UFO/UAP并非外星球来客而是「跨维度」存在，并预告未来想用遥视做失踪人口项目",
+     "date": "2026-09-22",
+     "domain": "科学意识",
+     "source_url": "https://www.youtube.com/watch?v=rmBiRQHFTdg",
+     "collected_on": "2026-09-24",
+     "detail": "2026年9月22日播客《Trying Not to Die》新一集访谈中，Tyler Henry 明确表态自己是「跨维度理论（interdimensional theory）」的坚定支持者：他判断所谓外星人「不一定是外星球来的，而是能像人类穿越陆地那样穿越维度」，并推荐访谈斯坦福的 Gary Nolan 博士以佐证。他同时描述被一位「知情人士」展示的影像——海中升起的紫色光体靠岸，岸上目击者全部跪倒并短暂瘫痪。他还坦承自己与历史上的诺查丹玛斯型预言者不同，只在「人际层面」接收讯息，不做世界级大事预测；但预告未来希望推动用遥视（remote viewing）协助寻找失踪人口的项目，称曾亲眼见一位遥视者隔数千英里复制出他手中图像。",
+     "target_date": "",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "11月22日发读心片段：解读时一只猫的讯息传来，由此展开关于意识、沟通以及「我们用符号在两边寻找意义」的论述",
+     "detail": "2026年11月22日，Tyler Henry 在其 Instagram 账号 @tylerhenrymedium 发布一段读心片段，称日前在解读时「一只猫传来讯息」，并把这件事引申为一个关于意识、沟通与象征符号的话题——他说这让人看到我们在两个世界之间寻找意义时所依赖的符号机制。帖子没有点名该猫对应的逝者身份，也没有给出具体人物、地点或可核对的事件与时间，属于通灵解读中的象征性辨识片段。其手法延续「以逝者生前生活细节（此处为宠物）建立辨识度，再让委托人确认」的取证式通灵路径，用以支撑「意识可跨死亡延续」的核心主张。因为不含任何公开可验证的预测目标，本条只能作为其通灵方法论的样本收录，不进入应验判定。",
+     "date": "2026-11-22",
+     "target_date": "",
+     "domain": "灵性个人",
+     "source_url": "https://www.instagram.com/tylerhenrymedium/",
+     "quote_en": "A cat came through during a reading the other day and what unfolded was a fascinating insight into the implications of consciousness, communication, and the symbols we use to find meaning in both.",
+     "collected_on": "2026-12-03",
+     "date_status": "verified",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "感恩节前发帖：纪念逝去亲人的方式没有唯一标准，有人延续旧传统、有人另创新方式、也有人需要暂时离开节日聚会，并称解读显示「他们理解我们选择记住他们的方式」",
+     "detail": "2026年11月24日，Tyler Henry 在感恩节前发文，围绕节日期间如何面对逝去的亲人展开。他写道：纪念所爱与所失之人的方式没有唯一解——有人会延续旧传统，有人会创造新的方式，也有人需要暂时完全离开节日庆祝；并称一段解读恰好优美地提醒了这件事：逝去的亲人理解我们选择记住他们的方式。这条内容仍是通灵框架下的安抚性表述，而非对未来的预测，没有涉及任何具体人物、事件、数字或时间点，也不构成可检验的预言。它可以说明其内容策略：在大众情绪节点（感恩节、追思季）用共情话语维持受众黏性，并为付费虚拟集体解读导流——同月19日的帖子即在宣传当晚的会员制线上集体解读。",
+     "date": "2026-11-24",
+     "target_date": "",
+     "domain": "灵性个人",
+     "source_url": "https://www.instagram.com/tylerhenrymedium/",
+     "quote_en": "As we head into this Thanksgiving week, remember there's no one way to honor the people we love and miss. Some of us will celebrate old traditions, some will create new ones, and some may need to step away from the festivities altogether. As this reading so beautifully reminds us, our loved ones understand the ways we choose to remember them.",
+     "collected_on": "2026-12-03",
+     "date_status": "verified",
+     "target_year": 2026,
+     "verified": "pending"
+    }
+   ],
+   "note": "好莱坞灵媒,主做名人/个人命运读数非世事预测",
+   "bio": "'好莱坞灵媒', Netflix明星灵媒",
+   "hit": 1,
+   "miss": 0,
+   "hit_rate": 1.0,
+   "rating": 3,
+   "judged": 1,
+   "pending": 8,
+   "total_predictions": 9,
+   "wilson_lb": 0.2065,
+   "rating_provisional": true,
+   "rating_pct": 0.2778,
+   "rating_tooltip": "已判定 1 条：命中 1 / 落空 0，命中率 100%，全库排名前 28%；另有 8 条未到期或待判定·样本不足，暂定分"
+  },
+  {
    "id": "greenstone_lobo",
    "display_name": "Greenstone Lobo",
    "person_type": "占星预言",
@@ -25960,103 +26083,6 @@
    "rating_provisional": true,
    "rating_pct": null,
    "rating_tooltip": "未评级（7 条预言尚无到期判定）·当前星级仅反映数据量"
-  },
-  {
-   "id": "tyler_henry",
-   "display_name": "Tyler Henry",
-   "person_type": "灵媒通灵",
-   "region": "美国",
-   "alive": true,
-   "official_url": "https://tylerhenrymedium.com/",
-   "primary_domains": [
-    "灵性个人"
-   ],
-   "predictions": [
-    {
-     "summary": "在Netflix节目录制中预言Ricki Lake会因火灾或水患遭财产损失(2024-10录制,2025-01洛杉矶山火后马里布住宅被毁获证实)",
-     "date": "2025",
-     "domain": "灵性个人",
-     "source_url": "https://decider.com/2025/01/13/ricki-lake-netflix-medium-tyler-henry-predicted-home-burn-wildfires/",
-     "collected_on": "2026-08-18",
-     "detail": "据 Decider 2025年1月13日报道，Ricki Lake 在 Instagram 上写道：“The great @tylerhenrymedium called it! Less than three months ago, on Oct 15th, 2024 Ross and I were on Tyler's show and guys, he SAW the fire”，节目为 Netflix 每周直播脱口秀《Live From The Other Side With Tyler Henry》，每周二 6/5c 播出，她与丈夫一同录制。片段中 Henry 说：“I'm trying to articulate this without it sounding concerning — I think this may have already happened, if there was a loss of material objects from a fire and water”，并称看到“a house fire, or something along those lines, a fire risk”，还预言会有“water seepage into a place it shouldn't”损坏她的物品。数日前 Lake 发文称马里布住宅“It's all gone”，那是三年前她结婚的地方。此次洛杉矶山火据估计波及全县多达 10,000 处建筑，以 Pacific Palisades 和 Eaton 灾情最重。",
-     "target_year": 2025,
-     "verified": "hit"
-    },
-    {
-     "summary": "巡演页宣称「逝去的亲人从未真正离开」",
-     "date": "2026-06",
-     "domain": "科学意识",
-     "source_url": "https://www.thetylerhenrymedium.com/tour",
-     "detail": "其官方网站2026年巡演页（页面标注更新至2026年6月29日）公布「An Evening of Hope and Healing」全美巡演行程,自2026年6月27日罗德岛站起,排至12月19日加州Cache Creek站。页面以他本人名义提出核心主张:现场解读会给观众「证据、希望与理解」,即「我们逝去的亲人从未真正离开我们」。这是他在过去一年持续对外发布的关于死后意识存续的公开断言,并以每场巡演的现场解读作为其宣称的验证方式。",
-     "collected_on": "2026-08-22",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "复盘火灾预言:承认当时未看懂讯息完整语境",
-     "date": "2026-08",
-     "domain": "灵性个人",
-     "source_url": "https://www.foxnews.com/entertainment/hollywood-medium-tyler-henry-reveals-ominous-predictions-proved-accurate",
-     "detail": "在接受Fox News Digital采访、复盘他对那位美国前脱口秀女主持人「火与水」的预警时,他给出关于自身能力边界的判断:「那是一个例子,说明作为灵媒,讯息传来时我并没有真正理解它的完整语境。」他说自己当时因对方过去已发生过火灾、且见面后不久家中水管爆裂淹水,便认定「预言已经应验」,结果山火随后才发生。他据此提出更一般的看法:这类经验说明人只能聚焦于自己能控制的部分,并祈求分辨两者的能力。报导刊于其「Hope and Healing」巡演期间,该采访页面在2026年仍为其官方巡演宣传所引用。",
-     "collected_on": "2026-08-22",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "【2026-07-24重新发布的读心片段】向NBA球星Rick Fox预言『未来8个月内会有人过世』，随后被证实指向其重病父亲",
-     "detail": "E! 官方频道《Hollywood Medium with Tyler Henry》于2026年7月24日重新发布这段读心。片中亨利对 Rick Fox 说：『我要讲接下来的8个月……未来8个月内可能会有人过世』，并描述『会有一场离世、家人需要围拢过来、有些事没能化解』。Fox 当场确认其父亲重病、已难以言语沟通，并存在未解的父子心结；亨利建议他趁父亲在世把话说完。依据为亨利自称的通灵直觉影像。出处形态：E! 读心节目片段，2026年7月24日以『预言NBA球星Rick Fox之父将离世』为题重新上架 YouTube。",
-     "date": "2026-07-24",
-     "domain": "灵性个人",
-     "source_url": "https://www.youtube.com/watch?v=rm--d6TBaCo",
-     "collected_on": "2026-08-24",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "【2026-06-08重新发布的读心片段】对Maria Menounos的生育提问给出『事业优先、生子要看3到5年时间框架』的判断",
-     "detail": "E! 频道于2026年6月8日以『Will Maria Menounos Have Children?』为题重新上架这段读心。Menounos 询问能否怀上孩子，亨利回答：现阶段他看到并强调的是『事业、事业、事业』；对已冷冻胚胎、计划当年植入的做法他表示支持，但补充『若谈到出结果，我们大致是在3到5年这个时间框架』。Menounos 与丈夫随后自述取卵数少、双方身体都需要调养，认为3到5年的说法与医生建议吻合。依据为亨利自称的通灵影像与家族亡者讯息。出处形态：E! 读心节目片段（YouTube）。",
-     "date": "2026-06-08",
-     "domain": "灵性个人",
-     "source_url": "https://www.youtube.com/watch?v=koiiE7pLiAY",
-     "collected_on": "2026-08-24",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "2026年2月经媒体披露的通灵陈述：称已故Carolyn Bessette-Kennedy透过其传话，视好友Carole Radziwill为『我的姐妹』",
-     "detail": "Parade 于2026年2月25日报道亨利为《纽约娇妻》前成员 Carole Radziwill 所做的读心。亨利手握 Radziwill 递来的戒指后称：『有一位在很年轻时就悲剧离世的人，她体内的生命力非常强烈……她走进房间时所有人都会看她。』Radziwill 确认这指向1999年空难罹难的挚友 Carolyn Bessette-Kennedy——那枚戒指正是1998年圣诞节 Bessette 送的礼物。亨利最后说：『我必须说清楚，她把你当姐妹看；她过来时说的是「我的姐妹」。』依据为亨利自称的通灵与握持遗物感应。出处形态：媒体报道＋节目视频片段。",
-     "date": "2026-02-25",
-     "domain": "灵性个人",
-     "source_url": "https://parade.com/news/carolyn-bessette-kennedy-connects-rhony-star-psychic-reading",
-     "collected_on": "2026-08-24",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "断言UFO/UAP并非外星球来客而是「跨维度」存在，并预告未来想用遥视做失踪人口项目",
-     "date": "2026-09-22",
-     "domain": "科学意识",
-     "source_url": "https://www.youtube.com/watch?v=rmBiRQHFTdg",
-     "collected_on": "2026-09-24",
-     "detail": "2026年9月22日播客《Trying Not to Die》新一集访谈中，Tyler Henry 明确表态自己是「跨维度理论（interdimensional theory）」的坚定支持者：他判断所谓外星人「不一定是外星球来的，而是能像人类穿越陆地那样穿越维度」，并推荐访谈斯坦福的 Gary Nolan 博士以佐证。他同时描述被一位「知情人士」展示的影像——海中升起的紫色光体靠岸，岸上目击者全部跪倒并短暂瘫痪。他还坦承自己与历史上的诺查丹玛斯型预言者不同，只在「人际层面」接收讯息，不做世界级大事预测；但预告未来希望推动用遥视（remote viewing）协助寻找失踪人口的项目，称曾亲眼见一位遥视者隔数千英里复制出他手中图像。",
-     "target_date": "",
-     "target_year": 2026,
-     "verified": "pending"
-    }
-   ],
-   "note": "好莱坞灵媒,主做名人/个人命运读数非世事预测",
-   "bio": "'好莱坞灵媒', Netflix明星灵媒",
-   "hit": 1,
-   "miss": 0,
-   "hit_rate": 1.0,
-   "rating": 3,
-   "judged": 1,
-   "pending": 6,
-   "total_predictions": 7,
-   "wilson_lb": 0.2065,
-   "rating_provisional": true,
-   "rating_pct": 0.2778,
-   "rating_tooltip": "已判定 1 条：命中 1 / 落空 0，命中率 100%，全库排名前 28%；另有 6 条未到期或待判定·样本不足，暂定分"
   },
   {
    "id": "stanley_krippner",
