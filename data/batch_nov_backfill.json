@@ -2032,5 +2032,33 @@
     "collected_on": "2026-12-04"
    }
   ]
+ },
+ {
+  "id": "joseph_mcmoneagle",
+  "display_name": "Joseph McMoneagle",
+  "predictions": [
+   {
+    "summary": "断言UFO里没有外星人、只有机器：星门时期遥视过数百个UFO，从未在其中见到实体，唯一例外之外全是机器人",
+    "detail": "2026年11月10日做客播客THIRD EYE DROPS（主持Michael Phillip，全长约3小时），他称自己在军方星门计划待了七年半、是当时仅存的遥视员，一生遥视过「数百个、数百个」UFO目标，却「从未在其中看到过任何实体」；他确实看到过可称为alien的东西，但认定那不是外星人，而是机器人——除一个UFO之外，他在UFO里见到的每一个实体都是机器。他并解释项目被关的原因：你能产出本不该知道的信息，就变成了自己国家的威胁，因为一旦能指向某处，就能指向任何地方。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "科学意识",
+    "source_url": "https://exa.ai/library/podcast/0686cbtcgyc/episode/z6k6tfhqfjj",
+    "quote": "我遥视过数百个、数百个UFO，从未在其中看到过实体；我在UFO里见过的每一个实体，除了一个UFO之外，全都是机器人。",
+    "quote_en": "I've targeted hundreds, hundreds of UFOs. Never saw an entity in any of them. Every entity I've ever seen in a UFO, except for one UFO, are all robots.",
+    "collected_on": "2026-12-05"
+   },
+   {
+    "summary": "断言人类并非起源于这颗星球：人们口中的「外星人」其实该谈的是人类自己",
+    "detail": "同一期THIRD EYE DROPS（2026-11-10）。他说因自己一生做过的目标数量极大，加上若干国防部想解开的谜案，最后形成的判断是：我们有理由认为自己原本不属于这颗星球；所以当人们谈「外星人」时，真正该谈的其实是人类自己。这一表述与其长期立场一致——他多次把UFO乘员称作地球的原住民而非星际来客；本条为他在11月节目中对「人类起源」这一命题的再次明确表态，未给出可核验的时间窗或事件标的。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "科学意识",
+    "source_url": "https://exa.ai/library/podcast/0686cbtcgyc/episode/z6k6tfhqfjj",
+    "quote": "我有一种感觉：我们原本并不来自这颗星球。所以当人们谈外星人时，我们该谈的其实是人类自己。",
+    "quote_en": "I have a sense that we're not originally from this planet. So when people talk about aliens, we should be talking about ourselves.",
+    "collected_on": "2026-12-05"
+   }
+  ]
  }
 ]
