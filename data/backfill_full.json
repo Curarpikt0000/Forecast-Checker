@@ -3,7 +3,7 @@
  "_generated_by": "scripts/merge_backfill.py",
  "_last_updated": "2026-12-04",
  "_total_people": 104,
- "_total_predictions": 2277,
+ "_total_predictions": 2278,
  "_topic_domains": [
   "金融经济",
   "地缘军事",
@@ -28112,6 +28112,84 @@
    "rating_tooltip": "未评级（4 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
+   "id": "darryl_anka",
+   "display_name": "Darryl Anka 达里尔·安卡",
+   "person_type": "灵媒通灵",
+   "region": "美国",
+   "alive": true,
+   "years": "",
+   "bio": "美国通灵者，自1983年起持续传导自称来自昴宿星的外星意识「巴夏」（Bashar），是西方通灵圈影响最广的传讯来源之一，长期预言2026-2027年人类将进入与外星文明的公开接触阶段。",
+   "official_url": "https://www.youtube.com/@BasharChanneling",
+   "primary_domains": [
+    "科学意识",
+    "灵性个人"
+   ],
+   "predictions": [
+    {
+     "summary": "巴夏称2026年是「披露年」、飞船目击将激增，2027年迎来与人类公开接触的临界点",
+     "detail": "据外媒对达里尔·安卡传讯的报道与访谈整理：巴夏在2026年2月接受 Wisdom From North 采访时把2026年定义为「披露年」，目的是让人类逐步习惯外星存在的概念，并称同年飞船目击事件会明显增加；到2027年则可能出现人类与外星文明的首次清晰引见，且首批现身的将是与人类基因相连、外貌最接近人类的混血文明，其中可能包括早已生活工作在我们中间的存在。他同时警告人类在接触前正犯下「重大错误」。（据 Edward文鳴 2026-11-21 视频《2027五大預言曝光》转述 Silvia Suryodaya 的灵视）",
+     "date": "2026-11",
+     "target_date": "2027",
+     "domain": "科学意识",
+     "source_url": "https://www.ibtimes.co.uk/alien-messenger-bashar-says-humans-are-making-big-mistakes-ahead-predicted-contact-2027-1788142",
+     "quote": "",
+     "quote_en": "",
+     "collected_on": "2026-11-28",
+     "target_year": 2027,
+     "verified": "pending"
+    },
+    {
+     "summary": "2027年公开接触为「临界点」而非终点，人类振动对齐程度决定接触形态",
+     "detail": "在多个访谈与传讯集锦里，巴夏反复强调2027年是「开放接触的开端」而不是一次性事件：接触的形态由人类集体的振动与对齐程度决定，若集体恐惧被媒体放大，过程会被拉长；反之会以极温和、克制的方式展开。他提出的判断特征是——真正的接触不会是电影式登陆，而是长时间的静默存在，让人有时间适应。这一说法与 Silvia Suryodaya 2026年11月灵视中「飞船停在开阔海面数周、不施压」的描述高度重合。（据 Edward文鳴 2026-11-21 视频《2027五大預言曝光》转述 Silvia Suryodaya 的灵视）",
+     "date": "2026-11",
+     "target_date": "2027",
+     "domain": "科学意识",
+     "source_url": "https://www.goingspiritual.com/article/2027-the-year-everything-changes-what-bashar-says-is-really-coming",
+     "quote": "",
+     "quote_en": "",
+     "collected_on": "2026-11-28",
+     "target_year": 2027,
+     "verified": "pending"
+    },
+    {
+     "summary": "巴夏称人类「刚刚完成一次巨大位移」，变革之风已在吹且方向不可逆；转变需要时间，抵抗增强不等于进展停滞",
+     "detail": "这段出自11月21日「The Winds of Change」现场、11月22日发布的片段。巴夏说「变革之风正在吹」，并称人类「最近经历了一次朝向你们意图方向的巨大位移」，改变需要时间，但方向已经确定。他把「抵抗在改变开始时显得更强」解释为常态，强调这不代表进展停下，而是考验人如何回应，并要求听众为自己偏好的现实做一件具体、落地的事，不执着于特定结果。同场问答涉及51区与J-Rod的说法、扑克牌作为「许可条」的象征、超越金钱的丰盛与债务循环、以及外星接触中「猫头鹰」被用作屏幕记忆。频道注明涉及披露与未来发展的部分属于原场次语境。（2026-11-22 YouTube《Bashar (Nov 24, 2026) :: A Shift Toward Open Contact》）",
+     "date": "2026-11",
+     "target_date": "",
+     "domain": "灵性个人",
+     "source_url": "https://www.youtube.com/watch?v=N7RkuZWYPhM",
+     "quote": "",
+     "quote_en": "These changes will take some time, but the winds are now definitely blowing in a new direction.",
+     "collected_on": "2026-11-28",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "巴夏称这次人类转变不需要以「全球大灾难」为前提；金字塔的知识来自幸存的亚特兰蒂斯与外星传承，古人用石头保存数学与宇宙知识以防周期性灾变抹掉文明",
+     "detail": "出自 2026 年 11 月 7 日播出的访谈《Bashar: Something BIG Is Coming for Humanity…》（Darryl Anka 通灵巴夏）。该集章节中单列「A Transition Without Global Cataclysm（没有全球大灾难的转变）」，即他主张这一次转变不必以全球性灾变作为前提条件；另有「The Claimed Timeline for Open Contact」讨论公开接触的所谓时间表。谈到古代遗迹时，他把金字塔归于埃及人建造，但技术与知识源自幸存的亚特兰蒂斯与外星传承；称古代建造者之所以把数学与宇宙知识刻进石头，是因为周期性灾难会反复抹掉文明，石头是知识的备份。节目提要另称他讲人形访客可能是人类基因近亲、平行现实取代传统时间旅行。",
+     "date": "2026-11",
+     "target_date": "",
+     "domain": "灵性个人",
+     "source_url": "https://share.snipd.com/episode/cf18ec1a-f96e-4c38-889f-b9e5b8f44029",
+     "quote_en": "",
+     "collected_on": "2026-12-04",
+     "target_year": 2026,
+     "verified": "pending"
+    }
+   ],
+   "hit": 0,
+   "miss": 0,
+   "hit_rate": null,
+   "rating": 1,
+   "judged": 0,
+   "pending": 4,
+   "total_predictions": 4,
+   "wilson_lb": 0.0,
+   "rating_provisional": true,
+   "rating_pct": null,
+   "rating_tooltip": "未评级（4 条预言尚无到期判定）·当前星级仅反映数据量"
+  },
+  {
    "id": "mystic_meg",
    "display_name": "Mystic Meg",
    "person_type": "占星预言",
@@ -28357,72 +28435,6 @@
    "rating_provisional": true,
    "rating_pct": 0.2778,
    "rating_tooltip": "已判定 1 条：命中 1 / 落空 0，命中率 100%，全库排名前 28%；另有 2 条未到期或待判定·样本不足，暂定分"
-  },
-  {
-   "id": "darryl_anka",
-   "display_name": "Darryl Anka 达里尔·安卡",
-   "person_type": "灵媒通灵",
-   "region": "美国",
-   "alive": true,
-   "years": "",
-   "bio": "美国通灵者，自1983年起持续传导自称来自昴宿星的外星意识「巴夏」（Bashar），是西方通灵圈影响最广的传讯来源之一，长期预言2026-2027年人类将进入与外星文明的公开接触阶段。",
-   "official_url": "https://www.youtube.com/@BasharChanneling",
-   "primary_domains": [
-    "科学意识",
-    "灵性个人"
-   ],
-   "predictions": [
-    {
-     "summary": "巴夏称2026年是「披露年」、飞船目击将激增，2027年迎来与人类公开接触的临界点",
-     "detail": "据外媒对达里尔·安卡传讯的报道与访谈整理：巴夏在2026年2月接受 Wisdom From North 采访时把2026年定义为「披露年」，目的是让人类逐步习惯外星存在的概念，并称同年飞船目击事件会明显增加；到2027年则可能出现人类与外星文明的首次清晰引见，且首批现身的将是与人类基因相连、外貌最接近人类的混血文明，其中可能包括早已生活工作在我们中间的存在。他同时警告人类在接触前正犯下「重大错误」。（据 Edward文鳴 2026-11-21 视频《2027五大預言曝光》转述 Silvia Suryodaya 的灵视）",
-     "date": "2026-11",
-     "target_date": "2027",
-     "domain": "科学意识",
-     "source_url": "https://www.ibtimes.co.uk/alien-messenger-bashar-says-humans-are-making-big-mistakes-ahead-predicted-contact-2027-1788142",
-     "quote": "",
-     "quote_en": "",
-     "collected_on": "2026-11-28",
-     "target_year": 2027,
-     "verified": "pending"
-    },
-    {
-     "summary": "2027年公开接触为「临界点」而非终点，人类振动对齐程度决定接触形态",
-     "detail": "在多个访谈与传讯集锦里，巴夏反复强调2027年是「开放接触的开端」而不是一次性事件：接触的形态由人类集体的振动与对齐程度决定，若集体恐惧被媒体放大，过程会被拉长；反之会以极温和、克制的方式展开。他提出的判断特征是——真正的接触不会是电影式登陆，而是长时间的静默存在，让人有时间适应。这一说法与 Silvia Suryodaya 2026年11月灵视中「飞船停在开阔海面数周、不施压」的描述高度重合。（据 Edward文鳴 2026-11-21 视频《2027五大預言曝光》转述 Silvia Suryodaya 的灵视）",
-     "date": "2026-11",
-     "target_date": "2027",
-     "domain": "科学意识",
-     "source_url": "https://www.goingspiritual.com/article/2027-the-year-everything-changes-what-bashar-says-is-really-coming",
-     "quote": "",
-     "quote_en": "",
-     "collected_on": "2026-11-28",
-     "target_year": 2027,
-     "verified": "pending"
-    },
-    {
-     "summary": "巴夏称人类「刚刚完成一次巨大位移」，变革之风已在吹且方向不可逆；转变需要时间，抵抗增强不等于进展停滞",
-     "detail": "这段出自11月21日「The Winds of Change」现场、11月22日发布的片段。巴夏说「变革之风正在吹」，并称人类「最近经历了一次朝向你们意图方向的巨大位移」，改变需要时间，但方向已经确定。他把「抵抗在改变开始时显得更强」解释为常态，强调这不代表进展停下，而是考验人如何回应，并要求听众为自己偏好的现实做一件具体、落地的事，不执着于特定结果。同场问答涉及51区与J-Rod的说法、扑克牌作为「许可条」的象征、超越金钱的丰盛与债务循环、以及外星接触中「猫头鹰」被用作屏幕记忆。频道注明涉及披露与未来发展的部分属于原场次语境。（2026-11-22 YouTube《Bashar (Nov 24, 2026) :: A Shift Toward Open Contact》）",
-     "date": "2026-11",
-     "target_date": "",
-     "domain": "灵性个人",
-     "source_url": "https://www.youtube.com/watch?v=N7RkuZWYPhM",
-     "quote": "",
-     "quote_en": "These changes will take some time, but the winds are now definitely blowing in a new direction.",
-     "collected_on": "2026-11-28",
-     "target_year": 2026,
-     "verified": "pending"
-    }
-   ],
-   "hit": 0,
-   "miss": 0,
-   "hit_rate": null,
-   "rating": 1,
-   "judged": 0,
-   "pending": 3,
-   "total_predictions": 3,
-   "wilson_lb": 0.0,
-   "rating_provisional": true,
-   "rating_pct": null,
-   "rating_tooltip": "未评级（3 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "larry_dossey",
