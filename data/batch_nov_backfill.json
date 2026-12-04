@@ -1343,6 +1343,17 @@
     "quote": "双子座满月、太阳与天王星对冲，以及天王星与冥王星之间的强相互作用，在占星上把信息、自由、权威与巨大转变的主题推上台面。",
     "quote_en": "İkizler Dolunayı, Güneş–Uranüs karşıtlığı ve Uranüs–Plüton arasındaki güçlü etkileşim, astrolojik açıdan bilgi, özgürlük, otorite ve büyük dönüşüm temalarını gündeme taşıyor.",
     "collected_on": "2026-12-02"
+   },
+   {
+    "summary": "点名2026年11月18至19日为风险窗口：太阳刑火星与木星，土耳其与全球的信贷债务税务、大额收益承诺与权威冲突集中爆发，警告勿在此时冲动签约或加杠杆",
+    "detail": "她在2026年11月16日发布的16–22 Kasım周运里把这一周的星象骨架定为：11月16日火星与木星在狮子座合相，撞动各宫位；太阳仍在天蝎座，与火木形成四分相，压力集中落在11月18至19日。她对财务相关的表述很具体：这段时间要提防「大额收益承诺」、风险投资、不必要的开支与冲动决定，贷款、债务、税务、遗产、配偶收入与共同投资类议题会被推到台面；工作层面则是对上级、合伙人或家族长辈的权力拉扯。她同时给出转折点：11月22日太阳进入射手座，海内外、教育、法律与远行的新周期启动，各星座的宫位焦点随之整体移位，射手月才适合把新计划真正落地。",
+    "date": "2026-11",
+    "target_date": "2026-11-18",
+    "domain": "金融经济",
+    "source_url": "https://onedio.com/haber/astrodeha-16-22-kasim-2026-haftalik-burc-yorumlari-1395528",
+    "quote": "",
+    "quote_en": "",
+    "collected_on": "2026-12-04"
    }
   ]
  },
@@ -1373,6 +1384,28 @@
     "quote": "我的判断是，近期这波抛售只是一次下探——是我上周指出的那种中等规模扰动波之一——而不是崩盘情景的开场。",
     "quote_en": "my take is that the recent selloff is a dip – one of the moderate waves of disruption I highlighted last week – rather than the opening of the crash scenario.",
     "collected_on": "2026-12-02"
+   },
+   {
+    "summary": "断言AI末日派与大厂正合流推动「AI监管俘获」，最终结局是「在监督下继续推进」，监管权落回前沿实验室、开源与去中心化AGI路线在讨论开始前就被排除",
+    "detail": "2026年11月9日他在Mindplex长文里把这场博弈拆成机制：末日派说大厂在建可能杀死所有人的东西，大厂说这技术必须继续，双方的折中变成「继续，但在监督之下」；而监督需要规则、专家、认证评估者与持照建设者，有资格提供这些的恰恰是前沿实验室本身和与其合作的安全资助方与研究所。于是他称之为监管俘获：一场原本讨论「是否允许前沿实验室继续」的辩论，被改写成「如何把前沿留在它们手里」的谈判，开源开发者、大学实验室、去中心化网络、以及走完全不同架构的AGI团队在讨论开始前就已出局。他以美国金融与医疗两个行业的监管俘获先例作类比，并点名MIRI提出的美中协调条约方案本身存在，但其政治可行性是另一个问题。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "科技AI未来",
+    "source_url": "https://magazine.mindplex.ai/post/will-big-tech-doomers-succeed-at-regulatory-capture-of-agi",
+    "quote": "结果，这些监管的主要功能变成了保护那批公司的寡头地位",
+    "quote_en": "the main function of the regulations turns out to be protecting an oligopoly of those companies.",
+    "collected_on": "2026-12-04"
+   },
+   {
+    "summary": "仿真推演AI基建账单：四类金融麻烦里「AI股30%以上回调」在人类级AGI到来前至少发生一次的概率最高，触发线是装机产能超出营收可支撑的1.4倍；若AGI 2032才到而大厂按2030前押注，代价极高",
+    "detail": "2026年11月17日他在Substack、18日在Mindplex发文，用不确定性营收的小型仿真重做8月的分析。底座数字：四大超大规模厂商2026年资本开支指引约7300亿美元，分析师预期2027年1.2至1.3万亿；据摩根士丹利数据（金融时报报道），2026年前九个月AI相关发债约4660亿美元。他假设人类级AGI落在2028至2035区间，硬件约五年就折旧或过时，因此「方向押对但早两年」依然可能巨额亏损——原话直问：如果HLAGI 2032才来，而大厂已把一切押在2030或更早呢？四类麻烦中，股权回调（AI股跌约30%以上，股东受损但公司不停运、无人违约）最容易在AGI到来前出现，仿真里由装机产能超过营收可支撑的1.4倍或资本开支断裂触发；另有每年8%来自利率、地缘等非AI原因的独立触发概率。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "金融经济",
+    "source_url": "https://bengoertzel.substack.com/p/could-big-tech-crash-the-economy",
+    "quote": "如果人类级AGI 2032年才来，而大厂已把一切押在2030年或更早呢？",
+    "quote_en": "Put simply, what if HLAGI comes in 2032, but Big Tech has bet everything on HLAGI coming in 2030 or sooner?",
+    "collected_on": "2026-12-04"
    }
   ]
  },
