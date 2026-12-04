@@ -1,0 +1,141 @@
+[
+ {
+  "id": "kevin_kelly",
+  "display_name": "Kevin Kelly 凯文·凯利",
+  "predictions": [
+   {
+    "summary": "预言未来社会将从零训练数十亿个大模型，最终每个活着的人都拥有一个按自身人生经验定制的专属AI",
+    "detail": "2026年11月30日博文《Standards vs Differences》提出：目前全社会只从零训练过几百个大模型，未来会训练「数十亿个」；理想状态下每个活着的人都将拥有一个按自身人类经验定制、个人训练的AI，即「每一个独特的人都至少有一个独特的AI」。他指出这轮定制化的大部分训练仍会标准化——依赖最佳实践与通用协议，真正的差异来自个人修改程序、算法与训练数据的那部分。出处形态：个人博客 The Technium 独立短文，无外部引用。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "科技AI未来",
+    "source_url": "https://kk.org/thetechnium/standards-vs-differences/",
+    "quote": "",
+    "quote_en": "So far, as a society, we have trained only a few hundred large AI models from scratch; in the future we'll train billions of them. Ideally, every person alive will eventually have their own AI, custom specified and personally trained on their own human experience",
+    "collected_on": "2026-12-04"
+   },
+   {
+    "summary": "断言AI现阶段最大回报来自「标准化」：谁先定义智能工作的基元、通信协议与信任技术，财富与成功就归谁",
+    "detail": "同一篇11月30日博文把当前阶段判定为「标准化的回报最大」：要让智能体协同、形成群体智能，必须先有统一的通信标准，以及能让智能体互相验证、认证、背书彼此成果的信任技术；他称还缺一套「智能工作的基元」，相当于字母表或20种氨基酸那样的底层单位，并直言财富与成功将倾泻到把这些基元搞清楚的人身上。他强调标准化的长期目的是服务于差异——标准化的智能体是为了让它们能彼此区分。出处形态：个人博客短文。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "科技AI未来",
+    "source_url": "https://kk.org/thetechnium/standards-vs-differences/",
+    "quote": "",
+    "quote_en": "To have swarm intelligence, we need communication standards, and trust technologies so agents can verify, authenticate, and certify each other's work. We need primitives for intelligence work, the equivalent of the letters of the alphabet or the 20 amino acids. Wealth and success will be heaped on those who figure these primitives out.",
+    "collected_on": "2026-12-04"
+   }
+  ]
+ },
+ {
+  "id": "athos_salome",
+  "display_name": "Athos Salomé",
+  "predictions": [
+   {
+    "summary": "预言2027年黑客攻击电网控制系统，整座城市最长断电72小时，造成数十亿英镑经济损失",
+    "detail": "2026年11月24日接受英国 LADbible 专访，列出2027年七条预言，这是第一条：他称「可能发生针对控制电力供应系统的网络攻击」，后果是整座城市陷入黑暗，医院、交通、电信、供水与金融机构同时混乱，停电最长持续72小时，损失以数十亿英镑计。他给出的现实依据是近期已暴露的脆弱性——微软系统故障致美国航班停飞、黑客攻击超市冷柜与血库。他建议公众储备必需品。出处形态：LADbible 记者 Brenna Cooper 的专访稿，逐条列出七项预言并附原话。",
+    "date": "2026-11",
+    "target_date": "2027",
+    "domain": "科技AI未来",
+    "source_url": "https://www.ladbible.com/news/world-news/living-nostradamus-athos-salome-2027-predictions-927026-20261124",
+    "quote": "",
+    "quote_en": "Among the threats to our way of life is the possible cyberattack on systems that control the supply of electricity. Such attacks could plunge entire cities into darkness, causing chaos in hospitals, transport systems, telecommunications, water supply systems and financial institutions.",
+    "collected_on": "2026-12-04"
+   },
+   {
+    "summary": "预言2027年一季度中东或东南亚主权基金将收购科学AI／生物科技公司控股权，实质是夺取专利与国家安全级技术",
+    "detail": "同一篇专访中，他称未来12个月会出现「对全球经济和世界权力结构极为严重的场景」：到2027年第一季度，一家中东或东南亚主权基金会收购科学人工智能或生物技术领域的公司，且「不只是财务投资，而是要控制专利、科学发现以及对收购国有国家安全意义的技术」。他把知识定位为世界上最强大的资源，称技术最先进的国家将能影响市场、政府与地缘版图。出处形态：LADbible 2026-11-24 专访原话。",
+    "date": "2026-11",
+    "target_date": "2027",
+    "domain": "科技AI未来",
+    "source_url": "https://www.ladbible.com/news/world-news/living-nostradamus-athos-salome-2027-predictions-927026-20261124",
+    "quote": "",
+    "quote_en": "By the first quarter of 2027, a sovereign wealth fund from the Middle East or South-East Asia could acquire control of companies in the field of scientific artificial intelligence or biotechnology. This acquisition would not be a mere financial investment, but would seek to control the patents, the scientific discoveries, the technologies that are of national security interest to the acquiring state.",
+    "collected_on": "2026-12-04"
+   },
+   {
+    "summary": "预言2027年AI将完成人类未介入的首个自主发明，可能是新材料或新药，并引发「机器能否署名」的法律争议",
+    "detail": "同上专访，他断言2027年会出现「AI第一个没有人类干预的发明」——可能是发现一种此前未知的新材料或新药。他称之为未来十年最大的挑战之一，并列出随之而来的问题：机器能否被视为发明人、发明的利润归谁、公司能否垄断自己算法创造的发明的独占使用权，称这会给各国政府带来一系列麻烦。出处形态：LADbible 专访，原话分两段引用。",
+    "date": "2026-11",
+    "target_date": "2027",
+    "domain": "科技AI未来",
+    "source_url": "https://www.ladbible.com/news/world-news/living-nostradamus-athos-salome-2027-predictions-927026-20261124",
+    "quote": "",
+    "quote_en": "First of all, can a machine be considered the author of an invention? Who would receive the profits from such an invention? Can a company claim the exclusive use of an invention created by its algorithm?",
+    "collected_on": "2026-12-04"
+   },
+   {
+    "summary": "预言2027年三季度南欧或美国西南部城市开始限水，起因是AI数据中心冷却用水叠加长期干旱与老化管网",
+    "detail": "采访中他把AI与水资源直接挂钩：到2027年第三季度，南欧或美国西南部的城市可能面临严厉的供水限制。他特别澄清这「不是预测降雨不足」，而是长期干旱、老化的供水基础设施与AI大型数据中心冷却用水需求上升三者叠加造成的严重威胁。出处形态：LADbible 2026-11-24 专访。",
+    "date": "2026-11",
+    "target_date": "2027",
+    "domain": "自然灾害",
+    "source_url": "https://www.ladbible.com/news/world-news/living-nostradamus-athos-salome-2027-predictions-927026-20261124",
+    "quote": "",
+    "quote_en": "In the third quarter of 2027, cities in southern Europe or the south-western United States could face severe restrictions on water supplies. This is not a prediction of a lack of rainfall.",
+    "collected_on": "2026-12-04"
+   },
+   {
+    "summary": "预言2027年下半年智利／阿根廷／玻利维亚「锂三角」DLE直接提锂设施满产，威胁传统锂矿数百亿美元投资并迫使合约重谈",
+    "detail": "他把智利、阿根廷西北部与玻利维亚西南部组成的锂三角列为2027年经济战场：下半年一座采用直接提锂（DLE）技术的大型商业设施可能满负荷投产，该技术从卤水提锂更快、更省水。他判断这会威胁传统锂矿已投入的数十亿美元，已签合同必须重谈。这条直接牵涉阿根廷，被 La Nación、Vía País 等阿根廷媒体单独拎出转载。出处形态：LADbible 专访原话，阿根廷媒体二手转述。",
+    "date": "2026-11",
+    "target_date": "2027",
+    "domain": "金融经济",
+    "source_url": "https://www.ladbible.com/news/world-news/living-nostradamus-athos-salome-2027-predictions-927026-20261124",
+    "quote": "",
+    "quote_en": "In the second half of 2027, a large-scale commercial facility using Direct Lithium Extraction (DLE) technology could start operating at full capacity. This new form of mining will threaten billions of dollars in investments already made in the traditional mining of lithium, and the contracts already signed will have to be renegotiated.",
+    "collected_on": "2026-12-04"
+   },
+   {
+    "summary": "预言2027年二／三季度东南亚或撒哈拉以南非洲出现新流行病威胁，非新冠级别但将考验全球卫生系统",
+    "detail": "同篇专访中他警告2027年会出现新的流行病学威胁，地点在东南亚或撒哈拉以南非洲，时间为第二或第三季度。他明确说不太可能与新冠同级，但会造成国际关注并考验各国卫生系统的承载能力。出处形态：LADbible 2026-11-24 专访，英文原文为记者转述其表述。",
+    "date": "2026-11",
+    "target_date": "2027",
+    "domain": "健康疫情",
+    "source_url": "https://www.ladbible.com/news/world-news/living-nostradamus-athos-salome-2027-predictions-927026-20261124",
+    "quote": "",
+    "quote_en": "a new 'epidemiological threat' could crop up in 2027, which he believes will occur in either South-East Asia or sub-Saharan Africa during the second or third quarter of 2027 ... it is likely to 'cause international concern and test the capacity of health systems around the world'",
+    "collected_on": "2026-12-04"
+   }
+  ]
+ },
+ {
+  "id": "andrewpancholi",
+  "display_name": "Andrew Pancholi",
+  "predictions": [
+   {
+    "summary": "警告18年周期与十年周期将在2027年汇合，据此锁定下一轮美股大级别下跌的时点",
+    "detail": "2026年11月30日发布的月度市场更新（与 Land Cycle Investor 的 Catherine Cashmore 对谈）中，他把当前美股波动放进18年周期及其谐波框架：18.6年与36年周期对应地缘政治事件、金融危机与航空业中断；他说明18年周期与十年周期（decennial）在2027年汇合，并据此讨论下一轮主要股市下跌的时点。另指出距全球金融危机已18年，货币压力正在显形。出处形态：fxstreet 署名文章 + Land Cycle Investor 月度更新贴文，均标明为 Market Timing Report 作者本人。",
+    "date": "2026-11",
+    "target_date": "2027",
+    "domain": "金融市场",
+    "source_url": "https://www.fxstreet.com/news/sp-500-is-the-sell-off-over-or-is-there-more-downside-to-come-video-202611302306",
+    "quote": "",
+    "quote_en": "We also discuss the convergence of the 18-year cycle with the decennial cycle in 2027 and the implications for the timing of the next major stock market downturn.",
+    "collected_on": "2026-12-04"
+   },
+   {
+    "summary": "提醒「中期选举后必涨」「尾数7年必涨」两条历史惯性可能让投资者吃亏，因18年／90年／100年周期叠加使2027风险更大",
+    "detail": "同一次更新里他点名两个被市场普遍接受的规律——中期选举后12个月美股历史上多数上涨、以及所谓尾数7的年份，认为在18年、90年与100年周期同时被审视的框架下，这两条习以为常的预期会「让投资者吃亏」。他把标普500上升三角形破位与随后反弹解释为落在自家关键转折日上，并给出若支撑失守后的斐波那契下行目标，强调用时间、价格与市场结构三者共同管风险，而非猜方向。出处形态：fxstreet 视频配文，署名 Andrew Pancholi。",
+    "date": "2026-11",
+    "target_date": "2027",
+    "domain": "金融市场",
+    "source_url": "https://www.fxstreet.com/news/sp-500-is-the-sell-off-over-or-is-there-more-downside-to-come-video-202611302306",
+    "quote": "",
+    "quote_en": "We also look at why conventional expectations surrounding post-midterm election rallies and years ending in seven may catch investors out, particularly when viewed in the context of the 18-year, 90-year and 100-year cycles.",
+    "collected_on": "2026-12-04"
+   },
+   {
+    "summary": "以马多夫庞氏案曝光18周年为由称对2026年12月「特别关注」，预告将写入下一期研究主题",
+    "detail": "同一篇11月30日更新里，他把2026年12月标注为马多夫庞氏骗局曝光／被捕18周年，称正因此对12月「特别感兴趣」，并预告这将成为其后续研究的一个主题，讨论这段历史周期对当下投资者的启示。这是他10月27日《Market Timing Report》地缘预测（欧洲安全、航空中断）之外，金融端新增的时间窗关注点。出处形态：fxstreet 署名文章 + Land Cycle Investor 贴文。",
+    "date": "2026-11",
+    "target_date": "2026-12",
+    "domain": "金融市场",
+    "source_url": "https://www.landcycleinvestor.com/post/andrew-pancholi-december-market-update-the-18-year-cycle-and-the-outlook-for-2027",
+    "quote": "",
+    "quote_en": "The approaching 18-year anniversary of the exposure of Bernie Madoff's Ponzi scheme and why Andrew is watching December with particular interest.",
+    "collected_on": "2026-12-04"
+   }
+  ]
+ }
+]
