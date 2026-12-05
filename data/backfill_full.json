@@ -3,7 +3,7 @@
  "_generated_by": "scripts/merge_backfill.py",
  "_last_updated": "2026-12-05",
  "_total_people": 104,
- "_total_predictions": 2310,
+ "_total_predictions": 2311,
  "_topic_domains": [
   "金融经济",
   "地缘军事",
@@ -28309,6 +28309,83 @@
    "rating_tooltip": "未评级（4 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
+   "id": "paul_h_smith",
+   "display_name": "Paul H. Smith",
+   "person_type": "遥视RV",
+   "region": "美国",
+   "alive": true,
+   "official_url": "https://rviewer.com/",
+   "primary_domains": [
+    "科技AI未来",
+    "地缘军事"
+   ],
+   "predictions": [
+    {
+     "summary": "2025年10月IRVA会前工作坊：把遥视定位为「心灵的武术」",
+     "date": "2025-10-02",
+     "domain": "科技AI未来",
+     "source_url": "https://www.irvaconference.com/2025-speakers/",
+     "detail": "在世人物过去一年的公开主张。国际遥视协会（IRVA）2025年会（新墨西哥州 Cloudcroft）官方讲者页显示，他主讲2025年10月2日的会前工作坊《Remote Viewing: Martial Art for the Mind》。摘要称该课程给出「a fascinating, no-nonsense, fact-based explanation of what remote viewing is and isn't」，展示军方项目的实战结果与普通人受训后的成绩，并现场带领与会者做一次遥视体验。页面同时确认其履历：在军方 Star Gate 遥视项目服务七年，任遥视员、教官、单位保密官与项目史官。",
+     "record_type": "近期发表",
+     "collected_on": "2026-08-21",
+     "target_year": 2025,
+     "verified": "hit",
+     "verdict_reason": "活动确已举办。IRVA 2025 官方讲者页列明 Paul H. Smith 主讲《Remote Viewing: Martial Art for the Mind》，10月2日17:00-19:00于新墨西哥州 Cloudcroft 的 The Lodge，为会前工作坊；售票页显示会议10月2至5日如期举行，《Curious Realm》第201集在会场现地采访。",
+     "verdict_source": "https://www.irvaconference.com/2025-speakers/"
+    },
+    {
+     "summary": "2025年9月4日 Coast to Coast AM 谈遥视与Stargate亲历",
+     "date": "2025-09-04",
+     "domain": "科技AI未来",
+     "source_url": "https://www.iheart.com/podcast/1100-the-best-of-coast-to-coas-18899828/episode/remote-viewing-best-of-coast-292454506/",
+     "detail": "在世人物近一年的电台发言。美国夜间广播节目 Coast to Coast AM 于2025年9月4日播出的遥视专题，节目页文字稿片段中主持人介绍他曾是军方 Stargate 遥视项目成员、参与七年。内容为其对遥视训练与军方项目历史的第一人称叙述，属经验陈述与方法论主张，未见对具体未来事件的日期型预测。",
+     "record_type": "近期发表",
+     "collected_on": "2026-08-21",
+     "target_year": 2025,
+     "verified": "hit",
+     "verdict_reason": "节目确于2025年9月4日播出。Coast to Coast AM 官网当日节目页显示下半场由遥视者、作家 Paul Smith 主讲遥视与 UFO 的关联，并写明他拥有哲学博士学位（意识与超心理学方向）、在军方遥视项目服役七年；iHeart/KFI 的同期节目页同样记录主持人与其讨论军方遥视项目生涯，与条目描述一致。",
+     "verdict_source": "https://www.coasttocoastam.com/show/2025-09-04-show/"
+    },
+    {
+     "summary": "2026年1月11日再上 Coast to Coast AM 专谈Stargate项目",
+     "date": "2026-01-11",
+     "domain": "科技AI未来",
+     "source_url": "https://omny.fm/shows/the-best-of-coast-to-coast-am/stargate-project-remote-viewing-best-of-coast-to-coast-am-1-11-26",
+     "detail": "在世人物2026年的最新公开露面。Coast to Coast AM 精选集2026年1月11日一期，节目说明为客座主持与这位「Remote Viewing Instructor」讨论遥视与 Stargate 项目；节目页音频摘录中他复述当年被招募时的对话情境。内容延续其一贯立场——遥视是可训练的认知技能而非神秘天赋，并以军方项目经历佐证。同样未见指向具体日期事件的预测。",
+     "record_type": "近期发表",
+     "collected_on": "2026-08-21",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "2026年11月9日撰文把当前美伊对峙等同于1979人质危机与1987蚕式导弹行动的旧局，期望「冷静的人」再度出面叫停、而且「很快」",
+     "detail": "他在博客回忆：1979年11月4日德黑兰美国使馆被占后，自己作为驻西德第10特战群情报官被独眼上校 Humphries 告知「你去」，方案是伞降德黑兰一座体育馆再强攻使馆救人；因上级算出伞降只会换来更多伤亡与俘虏而叫停，1980年4月鹰爪行动在沙漠一号以两机相撞失败。1987年 Project 8711 中他与 Lyn Buchanan、Mel Riley、Angela Dellafiora 遥视搜寻失踪的两具蚕式反舰导弹发射车，报告交付后从未收到反馈。他把当前美伊僵局直接与这两段旧事并列，结尾写道当年是冷静的人拦下了伞降计划，「希望这次也一样——而且要快」。文中未给出具体打击窗口或事件时点，只是立场性的预期，非硬预测。",
+     "date": "2026-11",
+     "target_date": "",
+     "domain": "地缘军事",
+     "source_url": "https://rviewer.com/youre-going-said-the-one-eyed-colonel-iran-with-a-touch-of-remote-viewing/",
+     "quote": "当年庆幸有冷静的人出面；希望这次也一样，而且要快",
+     "quote_en": "Cooler heads, fortunately, intervened then. Let's hope that happens now again—and soon.",
+     "collected_on": "2026-12-05",
+     "target_year": 2026,
+     "verified": "pending"
+    }
+   ],
+   "note": "退役陆军少校/Star Gate CRV遥视员(约73岁在世);2026年7月C2C讨论遥视,自陈未来遥视不可靠,无具体2026+预测",
+   "bio": "陆军军官, Stargate遥视员, 著《Reading the Enemy's Mind》",
+   "hit": 2,
+   "miss": 0,
+   "hit_rate": 1.0,
+   "rating": 3,
+   "judged": 2,
+   "pending": 2,
+   "total_predictions": 4,
+   "wilson_lb": 0.3424,
+   "rating_provisional": true,
+   "rating_pct": 0.2778,
+   "rating_tooltip": "已判定 2 条：命中 2 / 落空 0，命中率 100%，全库排名前 28%；另有 2 条未到期或待判定·样本不足，暂定分"
+  },
+  {
    "id": "graham_nicholls",
    "display_name": "Graham Nicholls",
    "person_type": "出体OBE",
@@ -28725,69 +28802,6 @@
    "rating_provisional": true,
    "rating_pct": 0.2778,
    "rating_tooltip": "已判定 1 条：命中 1 / 落空 0，命中率 100%，全库排名前 28%；另有 2 条未到期或待判定·样本不足，暂定分"
-  },
-  {
-   "id": "paul_h_smith",
-   "display_name": "Paul H. Smith",
-   "person_type": "遥视RV",
-   "region": "美国",
-   "alive": true,
-   "official_url": "https://rviewer.com/",
-   "primary_domains": [
-    "科技AI未来"
-   ],
-   "predictions": [
-    {
-     "summary": "2025年10月IRVA会前工作坊：把遥视定位为「心灵的武术」",
-     "date": "2025-10-02",
-     "domain": "科技AI未来",
-     "source_url": "https://www.irvaconference.com/2025-speakers/",
-     "detail": "在世人物过去一年的公开主张。国际遥视协会（IRVA）2025年会（新墨西哥州 Cloudcroft）官方讲者页显示，他主讲2025年10月2日的会前工作坊《Remote Viewing: Martial Art for the Mind》。摘要称该课程给出「a fascinating, no-nonsense, fact-based explanation of what remote viewing is and isn't」，展示军方项目的实战结果与普通人受训后的成绩，并现场带领与会者做一次遥视体验。页面同时确认其履历：在军方 Star Gate 遥视项目服务七年，任遥视员、教官、单位保密官与项目史官。",
-     "record_type": "近期发表",
-     "collected_on": "2026-08-21",
-     "target_year": 2025,
-     "verified": "hit",
-     "verdict_reason": "活动确已举办。IRVA 2025 官方讲者页列明 Paul H. Smith 主讲《Remote Viewing: Martial Art for the Mind》，10月2日17:00-19:00于新墨西哥州 Cloudcroft 的 The Lodge，为会前工作坊；售票页显示会议10月2至5日如期举行，《Curious Realm》第201集在会场现地采访。",
-     "verdict_source": "https://www.irvaconference.com/2025-speakers/"
-    },
-    {
-     "summary": "2025年9月4日 Coast to Coast AM 谈遥视与Stargate亲历",
-     "date": "2025-09-04",
-     "domain": "科技AI未来",
-     "source_url": "https://www.iheart.com/podcast/1100-the-best-of-coast-to-coas-18899828/episode/remote-viewing-best-of-coast-292454506/",
-     "detail": "在世人物近一年的电台发言。美国夜间广播节目 Coast to Coast AM 于2025年9月4日播出的遥视专题，节目页文字稿片段中主持人介绍他曾是军方 Stargate 遥视项目成员、参与七年。内容为其对遥视训练与军方项目历史的第一人称叙述，属经验陈述与方法论主张，未见对具体未来事件的日期型预测。",
-     "record_type": "近期发表",
-     "collected_on": "2026-08-21",
-     "target_year": 2025,
-     "verified": "hit",
-     "verdict_reason": "节目确于2025年9月4日播出。Coast to Coast AM 官网当日节目页显示下半场由遥视者、作家 Paul Smith 主讲遥视与 UFO 的关联，并写明他拥有哲学博士学位（意识与超心理学方向）、在军方遥视项目服役七年；iHeart/KFI 的同期节目页同样记录主持人与其讨论军方遥视项目生涯，与条目描述一致。",
-     "verdict_source": "https://www.coasttocoastam.com/show/2025-09-04-show/"
-    },
-    {
-     "summary": "2026年1月11日再上 Coast to Coast AM 专谈Stargate项目",
-     "date": "2026-01-11",
-     "domain": "科技AI未来",
-     "source_url": "https://omny.fm/shows/the-best-of-coast-to-coast-am/stargate-project-remote-viewing-best-of-coast-to-coast-am-1-11-26",
-     "detail": "在世人物2026年的最新公开露面。Coast to Coast AM 精选集2026年1月11日一期，节目说明为客座主持与这位「Remote Viewing Instructor」讨论遥视与 Stargate 项目；节目页音频摘录中他复述当年被招募时的对话情境。内容延续其一贯立场——遥视是可训练的认知技能而非神秘天赋，并以军方项目经历佐证。同样未见指向具体日期事件的预测。",
-     "record_type": "近期发表",
-     "collected_on": "2026-08-21",
-     "target_year": 2026,
-     "verified": "pending"
-    }
-   ],
-   "note": "退役陆军少校/Star Gate CRV遥视员(约73岁在世);2026年7月C2C讨论遥视,自陈未来遥视不可靠,无具体2026+预测",
-   "bio": "陆军军官, Stargate遥视员, 著《Reading the Enemy's Mind》",
-   "hit": 2,
-   "miss": 0,
-   "hit_rate": 1.0,
-   "rating": 3,
-   "judged": 2,
-   "pending": 1,
-   "total_predictions": 3,
-   "wilson_lb": 0.3424,
-   "rating_provisional": true,
-   "rating_pct": 0.2778,
-   "rating_tooltip": "已判定 2 条：命中 2 / 落空 0，命中率 100%，全库排名前 28%；另有 1 条未到期或待判定·样本不足，暂定分"
   },
   {
    "id": "angela_thompson_smith",
