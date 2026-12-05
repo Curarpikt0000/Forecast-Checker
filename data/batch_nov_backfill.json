@@ -2244,5 +2244,44 @@
     "collected_on": "2026-12-05"
    }
   ]
+ },
+ {
+  "id": "venki_ramakrishnan",
+  "display_name": "Venki Ramakrishnan 文卡·拉玛克里希南",
+  "predictions": [
+   {
+    "summary": "断言WHO与FDA都不把衰老认定为疾病，抗衰界想把衰老改判成病只是为试验与审批找便利",
+    "detail": "2026年11月6日在牛津 Playhouse 做年度 Charles Simonyi 讲座《Why We Die》时，他给出「衰老不是病」的反方论证：糖尿病、癌症、早发阿尔茨海默与心梗都会发生在年轻人身上，也并非每位高龄者都必然得这些病，而衰老是人人必然、无处不在的过程，无法与疾病等同；他并指出 WHO 与 FDA 都不把衰老列为疾病。他承认「衰老是病」一方的论据——癌症、糖尿病、心脏病、神经退行性疾病这四大病最大的风险因子都是年龄，解决衰老就能推迟它们的发生；但他认为业界要求改判，实质是为了方便设计抗衰化合物的试验与审批，现实绕法是改打「衰老相关疾病」适应症，如骨关节炎、纤维化。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "健康疫情",
+    "source_url": "https://media.podcasts.ox.ac.uk/maths/simonyi-lectures/2026-11-06_Simonyi_Lecture_2026.pdf",
+    "quote": "所以这就是反对把衰老视为疾病的论据。而人们想把它当疾病的原因是：若你要测试任何抗衰老化合物，说「衰老就是一种病」会方便得多。",
+    "quote_en": "So I think that's the argument against considering it a disease. And the reason people want to consider a disease is if you want to test any compounds that are going to be anti-aging, then it's convenient to say, well, aging is a disease.",
+    "collected_on": "2026-12-05"
+   },
+   {
+    "summary": "用英国数据反驳「压缩病痛期」愿景：带四种以上疾病生活的年限占寿命比例反而在上升",
+    "detail": "同一场讲座里他引英国统计指出：寿命虽在延长，「同时带四种或以上疾病生活的年数」占人生的比例其实在上升，也就是人们并非健康活到尽头再突然崩落，而是带病期被拉长；他说这一英国统计在全球范围内都得到印证，即人们可能在更差的健康状态中活更多年。他点出该愿景的内在悖论：提出「压缩病痛期」概念的 James Fries 自己引用过《奇妙的单马马车》一诗——全车零件被设计成同速磨损，最后一整辆车同时在农夫身下散架；而「一直健康、到点猝然垮掉」在现实医疗中并不成立。他也承认让老人带病存活本身不算坏事，旧的模式是得了肺炎就很快死去。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "健康疫情",
+    "source_url": "https://media.podcasts.ox.ac.uk/maths/simonyi-lectures/2026-11-06_Simonyi_Lecture_2026.pdf",
+    "quote": "而如果你看英国，同时带四种或以上疾病生活的年数占我们寿命的比例实际上升了，也就是说我们真正在不健康状态下生活的年头变多了。",
+    "quote_en": "And if you look at the UK, the number of years spent with four or more morbidities has actually increased as a fraction of our lives, which means we're actually spending more years unhealthy.",
+    "collected_on": "2026-12-05"
+   },
+   {
+    "summary": "以瑞典对照英国，认为公共卫生与缩小社会经济不平等确实能压缩带病年限，但改善衰老本身不保证做到",
+    "detail": "他把英国与瑞典并列比较：两国总体预期寿命差别不大，但瑞典人「处于不健康状态的寿命占比」是缩短的。他据此认为压缩病痛期并非绝对不可能——公共卫生措施、更小的社会经济不平等、更好的全民健康政策都可能是原因；同一组数据也说明「女性晚年必然更长时间处于不健康」并非普适规律。但他随即限定：这不等于改善衰老本身能缩短带病期，若只是把疾病发作时点往后推，带病期长度可能原样保留；对 110 岁以上超级百岁老人「终生几乎不看病、然后骤然衰退」的现象，他提醒那可能只是统计上的幸存者筛选，需要更多数据才能判断。",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "健康疫情",
+    "source_url": "https://media.podcasts.ox.ac.uk/maths/simonyi-lectures/2026-11-06_Simonyi_Lecture_2026.pdf",
+    "quote": "你在瑞典看到的是，他们一生中处于不健康状态的那部分比例被缩短了。",
+    "quote_en": "What you see in Sweden is that the fraction of lives that they live in poor health has been shortened.",
+    "collected_on": "2026-12-05"
+   }
+  ]
  }
 ]
