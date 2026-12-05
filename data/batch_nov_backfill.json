@@ -2317,5 +2317,50 @@
     "collected_on": "2026-12-05"
    }
   ]
+ },
+ {
+  "id": "robert_prechter",
+  "display_name": "Robert Prechter",
+  "predictions": [
+   {
+    "summary": "旗下《全球市场展望》11月号用三张图表警示：市场正处于一场「隐形熊市」，金融风险上升，唯一机会在部分新兴市场",
+    "detail": "2026年11月6日，艾略特波浪国际（Prechter 创办并任总裁，其长期观点由《艾略特波浪理论家》发布）以编辑部署名文章《A Stealth Bear Market, Rising Risks and a Hidden Opportunity》指出，最新一期《全球市场展望》（Global Market Perspective）里三张图表揭示了三件事：全球股市正在走一场「隐形熊市」——指数表面不显眼、内部结构已在恶化；金融体系风险在上升；而这三张图同时指出的唯一潜在机会，存在于部分新兴市场。文章未公开具体点位与时间，仅引导订阅者按波浪结构跟踪。这是其团队在11月对全球市场风险等级的整体定调，与其长期「社会情绪转向、通缩性崩盘」框架一致。（2026-11-06 elliottwave.com 文章）",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "金融市场",
+    "source_url": "https://www.elliottwave.com/articles/a-stealth-bear-market-rising-risks-and-a-hidden-opportunity/",
+    "quote": "隐形熊市、金融风险上升，以及新兴市场里的一个潜在机会",
+    "quote_en": "A stealth bear market, rising financial risks and a potential opportunity in emerging markets.",
+    "collected_on": "2026-12-05"
+   },
+   {
+    "summary": "11月17日针对黄金创13个月新低发文：趋势跟随者的信号显示这波下跌「可能还没走完」，即在确认见底前仍看进一步下行",
+    "detail": "2026年11月17日，艾略特波浪国际（Prechter 团队）发表《Gold Hits 13-Month Low! What's Next?》，指出黄金现货价持续走低、已创13个月新低，并由分析师布莱恩·惠特默（Brian Whitmer）从波浪结构给出后市展望，核心判断是：趋势跟随者释放的信号表明这轮下跌可能还没有结束。也就是说在金价刚触及13个月低位的时点，团队并未给出「见底反弹」结论，而是保留了进一步下探的可能。文章正文与具体目标价在付费墙内，公开部分仅到「跌势未完成」这一层。（2026-11-17 elliottwave.com 文章）",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "金融市场",
+    "source_url": "https://www.elliottwave.com/articles/gold-hits-13-month-low-whats-next/",
+    "quote": "趋势跟随者正在发出信号：这波下跌可能还没走完。",
+    "quote_en": "EWI Analyst Brian Whitmer examines the coming outlook in gold and how the trend followers are signalling that the move lower may not be done.",
+    "collected_on": "2026-12-05"
+   }
+  ]
+ },
+ {
+  "id": "pavel_globa_russia",
+  "display_name": "Pavel Globa 帕维尔·格洛巴",
+  "predictions": [
+   {
+    "summary": "11月月运：整个11月是许多人「重新审视人生」的月份，旧计划要改、关系要摊牌、财务决策须格外谨慎，年底前先做完结论再谈改变",
+    "detail": "在其《2026年11月星座运势》中，格洛巴把11月定性为「许多人会以全新眼光看待自己生活」的月份：过去看似正确且不可动摇的事情开始被质疑，旧计划需要修订，关系中需要一次坦白对话，财务决定要特别小心。他指出有些星座本月是新机会期，另一些则要为年底前的改变做总结准备；并点名若干被长期恐惧拖住的人会在这个月终于迈出一直没敢迈的那一步。他同时提醒，不是每一个意外都该被当成命运的警告，也不是每一次好运都会自己找上门，真正的改变往往只始于一个简单决定（比如停止乱花钱、跟亲近的人把话说清楚、开口要求加薪）。属于月度运程层面的整体定性，不含具体标的与点位。（2026-11 YouTube《ГОРОСКОП ОТ ПАВЛА ГЛОБЫ НА НОЯБРЬ 2026 ГОДА》）",
+    "date": "2026-11",
+    "target_date": "2026-11",
+    "domain": "灵性个人",
+    "source_url": "https://m.youtube.com/watch?v=rpa4iKrVzbI",
+    "quote": "2026年11月，许多人会以全新的眼光看待自己的生活；旧计划需要修订，关系需要一次坦白对话，财务决定要格外谨慎。",
+    "quote_en": "",
+    "collected_on": "2026-12-05"
+   }
+  ]
  }
 ]
