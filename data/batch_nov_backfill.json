@@ -2283,5 +2283,39 @@
     "collected_on": "2026-12-05"
    }
   ]
+ },
+ {
+  "id": "paul_graham",
+  "display_name": "Paul Graham 保罗·格雷厄姆",
+  "predictions": [
+   {
+    "summary": "断言「和投资人谈话」这件事本身就在伤害创业公司——不是创始人分心去做了别的事，而是时间与注意力被占用，且会直接反映在营收数字上",
+    "detail": "他11月1日发帖举了一家 YC 公司的实例，说大多数投资人根本不知道，仅仅是「和投资人谈话」带来的分心，对创业公司造成多大伤害；他强调这还是一家 YC 公司，募资本来就比中位创业公司容易。有读者追问「花在谈话上的时间到底怎么影响使用率或 MRR」，他11月2日把话说得更死：不是谈的内容有问题（比如劝你改看订阅收入而非使用量），而是谈话本身消耗的时间与注意力就在损害公司，并且会在数字上显现出来。机制解释是：这个阶段的创业公司营收几乎没有自身动量，涨是因为创始人推着它涨，创始人一旦被迫去忙别的，营收就停在那里不动。（2026-11-01、11-02 X 帖原话，经 nitter 镜像读取）",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "金融经济",
+    "source_url": "https://x.com/paulg/status/2117025520336744578",
+    "quote": "光是与投资人谈话所消耗的时间和注意力就在损害公司，而且这会在数字上显现",
+    "quote_en": "the mere time and attention consumed by talking to investors damages the company, and this shows up in the numbers",
+    "collected_on": "2026-12-05"
+   }
+  ]
+ },
+ {
+  "id": "vine_psychic",
+  "display_name": "Vine",
+  "predictions": [
+   {
+    "summary": "2026年11月下旬在 Bluesky 连发警告：被吹捧为「有意识」的 AI 敌不过自然，而故意无视气候警告的跨国企业与亿万富翁游说者家族，逃不过地球变化的清算",
+    "detail": "她在 Bluesky 连发多帖：一帖写道「只有愚蠢的人才以为能跑赢自然界。他们虚张声势、说 AI 有意识，但 AI 在自然面前不值一提。我们等着。」另一帖把矛头指向企业和富豪：「地球变化的清算不会保护那些故意无视所有警告的邪恶企业和亿万富翁游说者家族。凡是直接参与伤害这颗星球的人，都逃不掉自然的怒火。」同期她转发并评论澳洲联邦政府批准新南威尔士史上最大规模煤矿扩建（Hunter Valley Operations，将延续至2045年、逾8亿吨碳排放），以及 2026年11月成为有记录以来首个月均温高出工业化前 2°C 的月份，把这两件事当作「警告被无视」的现实证据，并称更高灵界早已知道这一切。（2026-11 下旬 Bluesky @vinepsychic 原帖）",
+    "date": "2026-11",
+    "target_date": "",
+    "domain": "自然灾害",
+    "source_url": "https://bsky.app/profile/vinepsychic.bsky.social",
+    "quote": "只有愚蠢的人才以为能跑赢自然界。他们虚张声势说有意识的 AI，在自然面前不值一提。我们等着。",
+    "quote_en": "Only the foolish believe they can outrun the natural world. The AI they have falsely talked up as being sentient is no match for nature. We wait...",
+    "collected_on": "2026-12-05"
+   }
+  ]
  }
 ]
