@@ -1,9 +1,9 @@
 {
  "_comment": "【自动生成，勿手工编辑】本文件由 scripts/merge_backfill.py 从 data/ 下的源文件按白名单重建。新增数据必须建源文件并挂进脚本白名单（_NEW_PEOPLE_FILES 或 batch 列表），直接编辑本文件会在下次运行时被静默覆盖。真实可追溯每条锚source_url, 绝不编造。",
  "_generated_by": "scripts/merge_backfill.py",
- "_last_updated": "2026-12-05",
+ "_last_updated": "2026-12-06",
  "_total_people": 104,
- "_total_predictions": 2315,
+ "_total_predictions": 2316,
  "_topic_domains": [
   "金融经济",
   "地缘军事",
@@ -27541,6 +27541,102 @@
    "rating_tooltip": "未评级（6 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
+   "id": "lyn_buchanan",
+   "display_name": "Lyn Buchanan",
+   "person_type": "遥视RV",
+   "region": "美国",
+   "alive": true,
+   "official_url": "https://www.crviewer.com/",
+   "primary_domains": [
+    "自然灾害",
+    "健康疫情"
+   ],
+   "predictions": [
+    {
+     "summary": "源自1998年遥视会话的长期减员预测:约75%人口在2020-2040年间死亡,涵盖并延伸至2026+",
+     "date": "2020-2040",
+     "domain": "自然灾害",
+     "source_url": "https://music.amazon.ca/podcasts/fe4e9f12-4a5b-4290-844b-63139f0f5ba2/episodes/c05c8be5-0186-4f76-8fd8-bf5261686d43/through-a-glass-darkly-what-causes-massive-depopulation-by-2040-that-lyn-buchanan-saw-in-1998",
+     "collected_on": "2026-08-18",
+     "detail": "该预言出自播客 Through A Glass Darkly 第105集《What Causes The Massive Depopulation by 2040 That Lyn Buchanan Saw in 1998》，主持人 Sean Patrick Hazlett，YouTube 版约 6.7 万次观看。Buchanan 自述 1998 年受一家公司委托做「美国的未来」遥视任务，结果显示灾难自 2020 年起持续约 20 年至 2040 年，成因是「一系列人为的自然灾害」（a series of man-made natural disasters），约 75% 的美国与全球人口死亡，仅约 25% 幸存。他称 2020 年的标志已应验：城市与学校空置、父母在家教孩子、沟通转为技术手段。他用「时间之池里的石头」（rocks in the pond of time）比喻此事在 2012 年「山顶」决策点之后已不可逆转，并称 2040 年后人类反而更好、平均智商大幅上升。节目中他还提到高智商儿童与癫痫儿童出生率各约为常态的 6 倍。Amazon Music 页面介绍其为退役美国陆军情报人员、Problems-Solutions-Innovations 创办人，现居新墨西哥州 Alamogordo。",
+     "target_year": 2040,
+     "verified": "pending"
+    },
+    {
+     "summary": "称人类若开发心灵能力将成宇宙中的一大势力",
+     "date": "2026-03",
+     "domain": "科学意识",
+     "source_url": "https://www.youtube.com/watch?v=UemU2TYKo_0",
+     "detail": "2026年3月5日上线的Aubrey Marcus播客长访谈（标题为「Army Remote Viewer Prepares Us For What's Coming」）中，Buchanan给出对人类长期走向的核心判断：存在多方外星势力，对人类友善的一方希望人类发展心灵能力，而敌对一方不希望人类走出去。他说如果人类把这种「像看穿房间一样看穿时空」的能力开发出来，「我们将成为宇宙中的一大势力」；反之，比人类更具心灵能力的敌对方「很乐意看到我们全部死掉」。他把当下描述为一场围绕人类心灵能力发展的争夺，并强调这是人类未来能否立足的关键变量。",
+     "record_type": "近期发表",
+     "collected_on": "2026-08-22",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "重申1998年遥视到的转折点正在兑现，呼吁做艰难时期准备",
+     "date": "2026-03",
+     "domain": "社会政治",
+     "source_url": "https://www.youtube.com/watch?v=UemU2TYKo_0",
+     "detail": "同一期2026年3月5日的Aubrey Marcus播客中，Buchanan把1998年做的遥视会话与当下对接，称当年被任务化去看的若干转折点「现在正在展开」。节目结尾他明确说：「我不想显得消极……但我们确实有艰难时期要来。」他给出的建议是意识到这些艰难可能性并在心理、身体、精神三方面做准备，同时不要陷入恐惧、失望或虚无主义；他把自食其力（从负债走向完全自给自足）与信仰当作应对手段，并援引圣经「不要惧怕」。节目章节表显示他还谈及AI、技术与走向自给自足的路径。属于对2026年后数年的方向性判断，非具体日期事件。",
+     "record_type": "近期发表",
+     "collected_on": "2026-08-22",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "预期本世纪中叶从全球集权转回本地自给型农业社会",
+     "date": "2025-12",
+     "domain": "社会政治",
+     "source_url": "https://mysticmandy.com/what-do-remote-viewers-see-coming-in-our-future",
+     "detail": "2025年12月一篇引述其访谈（Through a Looking Glass Darkly 第398集）的文章整理了Buchanan的中长期图景：多国相继崩塌后会出现某种一体化的全球治理，随后钟摆回摆，「地方治理会重新生效，我们会有大量农业型社会，因为人口更少了，而技术更强，我们能自己产粮、自造工具，人们以家庭和家族群体为单位变得自给自足，生活最终反而会更好」。他强调这不是回到石器时代，技术仍在但形态是赋能社群而非困住社群，并提到会出现新的能源形式与可为行驶中车辆充电的道路等实用创新；本世纪中叶是这一转向落地的关键节点。此为二手转述其访谈原话，一手音视频为该播客节目。",
+     "record_type": "近期发表",
+     "collected_on": "2026-08-22",
+     "target_year": 2025,
+     "verified": "unclear",
+     "verdict_reason": "他在2025年12月访谈中给出的时间锚点是「本世纪中叶」（约2050年前后）才落地的社会形态转向：先全球统一治理、再钟摆回摆到地方自治与农业型自给社群。该窗口距今尚有二十余年，2026年8月远未到期，无法核验；条目内标注的target 2025只是采集年份，非预言到期年。",
+     "verdict_source": "https://mysticmandy.com/what-do-remote-viewers-see-coming-in-our-future"
+    },
+    {
+     "summary": "8月25日播客：AI 将因「人不再被需要」而成为减少人口的推手，但最终会成熟并成为人类成功的重大助力",
+     "date": "2026-08-25",
+     "domain": "科技AI未来",
+     "source_url": "https://www.youtube.com/watch?v=l2nG6wARUFk",
+     "collected_on": "2026-08-27",
+     "detail": "在 2026年8月25日发布的 JeffMara Podcast 访谈《Legendary Psychic Spy REVEALS Hidden ET Bases On Earth!》（片长1:19:02）中，Buchanan 被问及 AI 在其长期灾变图景中的角色。他给出双面判断：负面一侧是「AI 将帮助清除人口，因为人不再被需要了」——他把 AI 与人为制造的自然灾害、饥荒并列为减员机制，逻辑是先夺走民众的生计、再取消社会福利；正面一侧是他认为 AI 的能力会持续增长，「一旦完善会是件伟大的事」，将成为人类成功的重大因素。同一访谈中他重申1998年那次被指派遥视到2050年的会话结论：因人为制造的自然灾害，到2040-2050年全球最多75%人口会消失；他并称当时同一会话还看到天才儿童数量将增至约六倍、癫痫儿童与通灵能力人数上升，这些他认为已在应验；到2040-2050年后人们忍无可忍起而反抗，形成统一政府，幸存者的生活会很好。他给听众的具体建议是离开城市、自给自足（太阳能、深井、温室、储粮）。",
+     "target_date": "2040",
+     "target_year": 2040,
+     "verified": "pending"
+    },
+    {
+     "summary": "11月10日两小时访谈重述其1998年对2050年的世界展望，并称友善与不友善的地外存在都缺同一项能力、双定位为真实可训练现象",
+     "detail": "《It's Rainmaking Time!》2026年11月10日播出的两小时专访（主持 Kim Greenhouse，节目页明确标注 Published November 10, 2026）把他 1998 年做的「对2050年的世界展望」列为本期核心段落之一，与双定位（bilocation，同时身处两地）并列讨论。同一期他还按自己 1970 年代 Project Stargate 受训经历谈：星际之门计划被关停七次仍以别的名义继续；他本人的被绑架经历以及事后盘问他的「黑衣人」；「友善与不友善的地外存在，以及它们共同缺少的那一项能力」；最后回应 Thomas Campbell 关于 AI 能否遥视的说法。节目同时说明「mind is not the brain」——潜意识可触及过去、现在与未来的任何时空，但要取得细节必须有受控遥视协议。本期为口述访谈，页面只给出话题清单与 1998 年展望这一条时间锚，未公开该展望的具体年份节点与伤亡数字。",
+     "date": "2026-11",
+     "target_date": "2050",
+     "domain": "科学意识",
+     "source_url": "https://itsrainmakingtime.ch/remote-viewing-breakthroughs-in-time-space-the-mind/",
+     "quote": "",
+     "quote_en": "",
+     "collected_on": "2026-12-06",
+     "target_year": 2050,
+     "verified": "pending"
+    }
+   ],
+   "note": "Star Gate CRV遥视员(在世);减员预测源自1998年会话,时间跨度延伸至2040故涵盖2026+",
+   "bio": "陆军Star Gate遥视员, P>S>I培训平民CRV",
+   "hit": 0,
+   "miss": 0,
+   "hit_rate": null,
+   "rating": 1,
+   "judged": 0,
+   "pending": 6,
+   "total_predictions": 6,
+   "wilson_lb": 0.0,
+   "rating_provisional": true,
+   "rating_pct": null,
+   "rating_tooltip": "未评级（6 条预言尚无到期判定）·当前星级仅反映数据量"
+  },
+  {
    "id": "julia_mossbridge",
    "display_name": "Julia Mossbridge",
    "person_type": "预知研究",
@@ -27720,89 +27816,6 @@
    "rating_provisional": true,
    "rating_pct": null,
    "rating_tooltip": "未评级（6 条预言尚无到期判定）·当前星级仅反映数据量"
-  },
-  {
-   "id": "lyn_buchanan",
-   "display_name": "Lyn Buchanan",
-   "person_type": "遥视RV",
-   "region": "美国",
-   "alive": true,
-   "official_url": "https://www.crviewer.com/",
-   "primary_domains": [
-    "自然灾害",
-    "健康疫情"
-   ],
-   "predictions": [
-    {
-     "summary": "源自1998年遥视会话的长期减员预测:约75%人口在2020-2040年间死亡,涵盖并延伸至2026+",
-     "date": "2020-2040",
-     "domain": "自然灾害",
-     "source_url": "https://music.amazon.ca/podcasts/fe4e9f12-4a5b-4290-844b-63139f0f5ba2/episodes/c05c8be5-0186-4f76-8fd8-bf5261686d43/through-a-glass-darkly-what-causes-massive-depopulation-by-2040-that-lyn-buchanan-saw-in-1998",
-     "collected_on": "2026-08-18",
-     "detail": "该预言出自播客 Through A Glass Darkly 第105集《What Causes The Massive Depopulation by 2040 That Lyn Buchanan Saw in 1998》，主持人 Sean Patrick Hazlett，YouTube 版约 6.7 万次观看。Buchanan 自述 1998 年受一家公司委托做「美国的未来」遥视任务，结果显示灾难自 2020 年起持续约 20 年至 2040 年，成因是「一系列人为的自然灾害」（a series of man-made natural disasters），约 75% 的美国与全球人口死亡，仅约 25% 幸存。他称 2020 年的标志已应验：城市与学校空置、父母在家教孩子、沟通转为技术手段。他用「时间之池里的石头」（rocks in the pond of time）比喻此事在 2012 年「山顶」决策点之后已不可逆转，并称 2040 年后人类反而更好、平均智商大幅上升。节目中他还提到高智商儿童与癫痫儿童出生率各约为常态的 6 倍。Amazon Music 页面介绍其为退役美国陆军情报人员、Problems-Solutions-Innovations 创办人，现居新墨西哥州 Alamogordo。",
-     "target_year": 2040,
-     "verified": "pending"
-    },
-    {
-     "summary": "称人类若开发心灵能力将成宇宙中的一大势力",
-     "date": "2026-03",
-     "domain": "科学意识",
-     "source_url": "https://www.youtube.com/watch?v=UemU2TYKo_0",
-     "detail": "2026年3月5日上线的Aubrey Marcus播客长访谈（标题为「Army Remote Viewer Prepares Us For What's Coming」）中，Buchanan给出对人类长期走向的核心判断：存在多方外星势力，对人类友善的一方希望人类发展心灵能力，而敌对一方不希望人类走出去。他说如果人类把这种「像看穿房间一样看穿时空」的能力开发出来，「我们将成为宇宙中的一大势力」；反之，比人类更具心灵能力的敌对方「很乐意看到我们全部死掉」。他把当下描述为一场围绕人类心灵能力发展的争夺，并强调这是人类未来能否立足的关键变量。",
-     "record_type": "近期发表",
-     "collected_on": "2026-08-22",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "重申1998年遥视到的转折点正在兑现，呼吁做艰难时期准备",
-     "date": "2026-03",
-     "domain": "社会政治",
-     "source_url": "https://www.youtube.com/watch?v=UemU2TYKo_0",
-     "detail": "同一期2026年3月5日的Aubrey Marcus播客中，Buchanan把1998年做的遥视会话与当下对接，称当年被任务化去看的若干转折点「现在正在展开」。节目结尾他明确说：「我不想显得消极……但我们确实有艰难时期要来。」他给出的建议是意识到这些艰难可能性并在心理、身体、精神三方面做准备，同时不要陷入恐惧、失望或虚无主义；他把自食其力（从负债走向完全自给自足）与信仰当作应对手段，并援引圣经「不要惧怕」。节目章节表显示他还谈及AI、技术与走向自给自足的路径。属于对2026年后数年的方向性判断，非具体日期事件。",
-     "record_type": "近期发表",
-     "collected_on": "2026-08-22",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "预期本世纪中叶从全球集权转回本地自给型农业社会",
-     "date": "2025-12",
-     "domain": "社会政治",
-     "source_url": "https://mysticmandy.com/what-do-remote-viewers-see-coming-in-our-future",
-     "detail": "2025年12月一篇引述其访谈（Through a Looking Glass Darkly 第398集）的文章整理了Buchanan的中长期图景：多国相继崩塌后会出现某种一体化的全球治理，随后钟摆回摆，「地方治理会重新生效，我们会有大量农业型社会，因为人口更少了，而技术更强，我们能自己产粮、自造工具，人们以家庭和家族群体为单位变得自给自足，生活最终反而会更好」。他强调这不是回到石器时代，技术仍在但形态是赋能社群而非困住社群，并提到会出现新的能源形式与可为行驶中车辆充电的道路等实用创新；本世纪中叶是这一转向落地的关键节点。此为二手转述其访谈原话，一手音视频为该播客节目。",
-     "record_type": "近期发表",
-     "collected_on": "2026-08-22",
-     "target_year": 2025,
-     "verified": "unclear",
-     "verdict_reason": "他在2025年12月访谈中给出的时间锚点是「本世纪中叶」（约2050年前后）才落地的社会形态转向：先全球统一治理、再钟摆回摆到地方自治与农业型自给社群。该窗口距今尚有二十余年，2026年8月远未到期，无法核验；条目内标注的target 2025只是采集年份，非预言到期年。",
-     "verdict_source": "https://mysticmandy.com/what-do-remote-viewers-see-coming-in-our-future"
-    },
-    {
-     "summary": "8月25日播客：AI 将因「人不再被需要」而成为减少人口的推手，但最终会成熟并成为人类成功的重大助力",
-     "date": "2026-08-25",
-     "domain": "科技AI未来",
-     "source_url": "https://www.youtube.com/watch?v=l2nG6wARUFk",
-     "collected_on": "2026-08-27",
-     "detail": "在 2026年8月25日发布的 JeffMara Podcast 访谈《Legendary Psychic Spy REVEALS Hidden ET Bases On Earth!》（片长1:19:02）中，Buchanan 被问及 AI 在其长期灾变图景中的角色。他给出双面判断：负面一侧是「AI 将帮助清除人口，因为人不再被需要了」——他把 AI 与人为制造的自然灾害、饥荒并列为减员机制，逻辑是先夺走民众的生计、再取消社会福利；正面一侧是他认为 AI 的能力会持续增长，「一旦完善会是件伟大的事」，将成为人类成功的重大因素。同一访谈中他重申1998年那次被指派遥视到2050年的会话结论：因人为制造的自然灾害，到2040-2050年全球最多75%人口会消失；他并称当时同一会话还看到天才儿童数量将增至约六倍、癫痫儿童与通灵能力人数上升，这些他认为已在应验；到2040-2050年后人们忍无可忍起而反抗，形成统一政府，幸存者的生活会很好。他给听众的具体建议是离开城市、自给自足（太阳能、深井、温室、储粮）。",
-     "target_date": "2040",
-     "target_year": 2040,
-     "verified": "pending"
-    }
-   ],
-   "note": "Star Gate CRV遥视员(在世);减员预测源自1998年会话,时间跨度延伸至2040故涵盖2026+",
-   "bio": "陆军Star Gate遥视员, P>S>I培训平民CRV",
-   "hit": 0,
-   "miss": 0,
-   "hit_rate": null,
-   "rating": 1,
-   "judged": 0,
-   "pending": 5,
-   "total_predictions": 5,
-   "wilson_lb": 0.0,
-   "rating_provisional": true,
-   "rating_pct": null,
-   "rating_tooltip": "未评级（5 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "ed_dames",

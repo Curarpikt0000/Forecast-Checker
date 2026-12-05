@@ -2468,5 +2468,22 @@
     "collected_on": "2026-12-05"
    }
   ]
+ },
+ {
+  "id": "lyn_buchanan",
+  "display_name": "Lyn Buchanan",
+  "predictions": [
+   {
+    "summary": "11月10日两小时访谈重述其1998年对2050年的世界展望，并称友善与不友善的地外存在都缺同一项能力、双定位为真实可训练现象",
+    "detail": "《It's Rainmaking Time!》2026年11月10日播出的两小时专访（主持 Kim Greenhouse，节目页明确标注 Published November 10, 2026）把他 1998 年做的「对2050年的世界展望」列为本期核心段落之一，与双定位（bilocation，同时身处两地）并列讨论。同一期他还按自己 1970 年代 Project Stargate 受训经历谈：星际之门计划被关停七次仍以别的名义继续；他本人的被绑架经历以及事后盘问他的「黑衣人」；「友善与不友善的地外存在，以及它们共同缺少的那一项能力」；最后回应 Thomas Campbell 关于 AI 能否遥视的说法。节目同时说明「mind is not the brain」——潜意识可触及过去、现在与未来的任何时空，但要取得细节必须有受控遥视协议。本期为口述访谈，页面只给出话题清单与 1998 年展望这一条时间锚，未公开该展望的具体年份节点与伤亡数字。",
+    "date": "2026-11",
+    "target_date": "2050",
+    "domain": "科学意识",
+    "source_url": "https://itsrainmakingtime.ch/remote-viewing-breakthroughs-in-time-space-the-mind/",
+    "quote": "",
+    "quote_en": "",
+    "collected_on": "2026-12-06"
+   }
+  ]
  }
 ]
