@@ -1786,3 +1786,42 @@
 - **Russell Targ 名册状态**：去世已有一手讣告，alive 标记是否改「已故」等用户拍板（cron 不动名册状态字段）。
 - 承接 12/03 未办：Dent「黄金 1000 美元」summary 措辞修正 + 补 `quote_en`（等用户拍板）；日增播报模板「共 20 人」仍与实际每轮 10 人不一致。
 - Notion 侧 47 人与 SSOT 条数仍不一致 → 只记录不修，`sync_notion_full.py` 禁跑。
+
+## 2026-12-06
+
+> 窗口 = 2026-12-05 02:05 → 2026-12-06 02:05 JST。本期为纯 cron 运行窗口，无用户事务。
+
+### 决策
+- **无用户决策、无用户纠正**：窗口内非 cron 消息 1,104 条、`role='user'` 72 条；剔掉 `[IMPORTANT: Background process …`（后台进程回执）与 `[CONTEXT COMPACTION …`（上下文交接摘要）后，真实用户输入只有 12-05 09:18 一句「go on」（属 Youtube 管道那个长活会话）。本项目关键词（Forecast-Checker / 预言家 / 预言 / 灵媒 / 遥视 / 出体 / 预言看板 / silvia / bashar / anko / Alma）在非 cron 用户消息上命中 **0**；唯一 1 条 `Forecast-Checker` 命中是另一会话的 compaction 摘要正文，属系统注入噪声。
+- **回填小批次 job `a3e7eb3887b3` 跑满 `Repeat: 40/40` 后自动停**（末轮 12-06 00:02，现 `enabled=False`、`next_run=None`）。上一分区预判的「约 11 轮 / 22 小时后自动停」本期实际发生，回填第二轮未扫完即终止 —— 要续跑须用户手动重开。
+
+### 事实配置
+- SSOT 收盘 **104 人 / 2,316 条**；窗口起点 2,283 条（12-05 分区收盘读数），**+33 条**，全部来自 cron。逐轮相加 2+2+3+3+3+6+2+3+3+1+4+1 = 33，与 `check_totals.py` 实测 `104 2316` 一致。
+- `data/.backfill_idx` = **29**、`data/.rotation_idx` = **65**；工作树干净（`git status --short` 为空）、HEAD = `c25222a`（12-06 00:02）；窗口内 **13 个提交**（12 个回填轮 + 1 个日增轮）。
+- cron 健康：日增 `d52b5772ca65` 12-05 13:23 `ok`（`on_time`，迟到 47.4s），已完成 8 轮，下次 12-06 13:20；回填 `a3e7eb3887b3` 40/40 完成后自动停；归档 `cc58f813f15c` 12-05 02:07 `ok`，本期 running。已停的历史档：`80a945351288`（12/12 完成）、`f20b4fda9df7`（4/4，末轮 12-02 `RuntimeError: Operation interrupted: waiting for model response (0.4s elapsed)`、streak 3）、`03b04e18888a`（3/3 完成）。
+- 名册状态与实际不符（未改字段）：Russell Targ（2026-11-16 逝）、Larry Dossey（2026-08-25 逝）仍被当作「在世」目标轮转，20:02 轮再次报出。
+
+### 进展
+- **11 月回填逐轮**（每轮 5 人；先写 `data/batch_nov_backfill.json` 再 `publish2.sh`）：
+  - 04:02 第 24-28 位 **+2 / 2 人**（Denis Simon 11/24 科技日报谈深圳 APEC 或成新国际秩序标志；Hal Puthoff 11/26 Liberation Times 重提「超地球人」假说）；SSOT 2,285，线上 md5 一致
+  - 06:03 第 29-33 位 **+2**（Tyson、Krippner 各 1）；跳 Lobo（仅 6 月旧稿）、Radin、Keefe（发表日无法确认为 11 月）；2,287
+  - 08:02 第 34-38 位 **+3 / 1 人**（Federico Faggin：11-03 播客、11-16 巴勒莫会议、11-18 意大利专访）；跳 Tyler Henry、Nicolas Aujula（仅 10 月及更早）、景宏资讯（无命中）、Courtney Brown（Farsight 11 月单集在付费墙，只有标题不收）；2,290，release `6afc011`
+  - 10:03 第 41-46 位 **+3 / 3 人**；跳丙午易说天下、周映君（均无 11 月新预测）；2,293
+  - 12:02 第 48-52 位 **+3 / 1 人**（Venki Ramakrishnan，牛津 Simonyi 讲座原文实录）；跳 Puthoff、Pancholi、Maria Shaw、Athos（无 11 月新料，Puthoff 已有 11-26 条）；2,293 → 2,296，push `fe54c8a`，合并无回退
+  - 14:03 第 52-56 位 **+2 / 2 人**（Paul Graham 1、Vine 1）；跳秋润易道、Denny Darko（无 11 月新内容）、Uri Geller（11-17 断网条目已在库）；2,304，线上 md5 `bbb564e0`
+  - 16:01 **+3 / 2 人**（Robert Prechter 2、Pavel Globa 1）；跳 Charles Nenner、易經交易攻守道、小夏易經視角；2,307，push `73fa0ad`
+  - 18:02 第 5-9 位（游标环形回到起步段）**+3 / 2 人**；2,310
+  - 20:02 第 9-13 位 **+1**（Paul H. Smith 11/9 伊朗文末立场）；2,311，线上 md5 已核对
+  - 22:02 第 17-23 位 **+4 / 2 人**（Julia Mossbridge、Ray Kurzweil）；跳 Graham Nicholls、天遁财局、William Buhlman（均无 2026-11 实据）；2,315，push `529c25b`
+  - 12-06 00:02 第 25-29 位 **+1 / 1 人**；2,316（**该轮即 40/40 末轮**）
+- **12-05 13:20 日增**（轮转 55→65，10 人）：**+6 / 2 人**，SSOT 2,302，publish `776f87e`，公网 CDN 90s 后复验 104 卡片 / 2,302 条。
+  - Vlad Ross 5 条（11 月 sociofob 稿：扎波罗热核电站整体交美、新年前黑海停火后分议题推进和平、11 月莫斯科将遭 300 枚导弹、赫格塞斯二次罢免成功下台、新年前美以不打击伊朗）
+  - Inbaal Honigman 1 条（塔罗：《爱情岛》新主持为双人搭档、女主为跨文化国际名人）
+  - 跳过 8 人：Vine、Uri Geller、Peter Turchin（最新 11-28 非预言、11-14/11-22 为旧预测回溯）、Charles Nenner、Robert Prechter、Plai Navaracha（11-11 泰媒那批已全部在库）、Pavel Globa、Jeanne Mayell（11-12 月预言区付费会员可见，公开页无日期 → 按「绝不编造」留空）
+- `check_consistency.py` 仍报 1 项 FAIL：Notion 预言条数 60 人不一致（日增增量不同步 Notion，属预期）；**未运行 `sync_notion_full.py`**。
+
+### 待办
+- **回填 job 已 40/40 自动停、第二轮 95 人未扫完** → 是否重开（或改长期 schedule）等用户拍板。
+- **名册状态**：Russell Targ、Larry Dossey 已故但仍标「在世」，每轮被当在世目标空跑 → 是否改「已故」等用户拍板（cron 不动名册字段）。
+- 承接 12/05 未办：Dent「黄金 1000 美元」summary 措辞修正 + 补 `quote_en`；日增播报模板「共 20 人」与实际每轮 10 人不一致。
+- Notion 侧条数与 SSOT 仍不一致 → 只记录不修，`sync_notion_full.py` 禁跑。
