@@ -1825,3 +1825,42 @@
 - **名册状态**：Russell Targ、Larry Dossey 已故但仍标「在世」，每轮被当在世目标空跑 → 是否改「已故」等用户拍板（cron 不动名册字段）。
 - 承接 12/05 未办：Dent「黄金 1000 美元」summary 措辞修正 + 补 `quote_en`；日增播报模板「共 20 人」与实际每轮 10 人不一致。
 - Notion 侧条数与 SSOT 仍不一致 → 只记录不修，`sync_notion_full.py` 禁跑。
+
+## 2026-12-07
+
+> 窗口 = 2026-12-06 02:05 → 2026-12-07 02:05 JST。本期**有用户事务（2 条）**，均在 telegram 会话「复制 GitHub forecast checker 项目到对话」（`20261128_045744_f95b0012`）；其余为 cron。
+
+### 决策
+- **用户判定 Bo Polny 12 月预测「都不太准」**：12-06 23:09「pony之前预测12月内容都不太准啊最近有啥新的时间点预测没」→ 该轮只做口头复盘（查新时间点 + 找战绩追踪源），**未改库、未改评级、未写 batch**。
+- **用户要求把 YouTube 里提到的「adrew」收进名册**：12-07 00:25 发 `https://youtu.be/n25ZH_HxkMM`，「这个说的adrew是谁，加入我们kollist」→ 确认 adrew = **Andrei Jikh**，按 `person_type=模型预测者` 建档入库。
+- 新增 batch 文件的两处登记纪律本轮回踩实：`data/batch_jikh_202612.json` 既要进 `merge_backfill.py` 的 `_MERGE_APPEND`，也要进下方载入顺序列表，且排在 `batch_daily.json` **之前**（`grep` 校验输出「登记处: 2」）。
+
+### 事实配置
+- SSOT 收盘 **105 人 / 2,329 条**（`check_totals.py` 实测 `105 2329`）；窗口起点 104 人 / 2,316 条 → **+1 人 / +13 条**（12-06 日增 3 条 + Andrei 10 条）。
+- 新人 `andrei_jikh`｜Andrei Jikh 安德烈·吉赫｜美国｜1989-01-04 生于拉斯维加斯｜频道 `@AndreiJikh`（2017 建号，343 万订阅，总播放约 4.9 亿）｜Notion 页 `42e47eb5-fd3c-81f0-915d-f8755fd4ab18`｜10 条预测，主源为其 2026-11-30 视频《The Crash Is The Plan》（`zzKlEGCLXvc`，36:07，167 万观看）。
+- 游标：`data/.rotation_idx` = **71**、`data/.backfill_idx` = **29**；回填 job `a3e7eb3887b3` 仍 `enabled=False`、`repeat 40/40`、`next=None`；日增 `d52b5772ca65` 累计 9 轮、`next=2026-12-07T13:20`、`streak=0`。
+- 窗口内 3 个提交：`8002060`（12-06 13:21 日增）、`49bf160`（rotation idx → 71）、`4c2e3e4`（12-07 00:35 Andrei 入库 + 发布）；工作树干净。
+- 执行读数：日增 12-06 13:20:02 claim → 13:22:57 `completed`（2.9min）；上期归档 12-06 02:05 期 1.1min `completed`。
+- 与 Economy-KOL 名册的关系（本轮回查）：`Economy-KOL-to-Notion/data/kol_registry.json` 内 `jikh` 命中 **0** —— 用户说「kollist」，实际只落 Forecast-Checker 名册。
+
+### 进展
+- **12-06 13:20 日增**（轮转 65→71，取 10 人，实际处理到第 7 位 Betsey Lewis）：**+3 条 / 2 人**，SSOT 2,319，publish `8002060`，公网 md5 与本地一致。
+  - Bo Polny 2 条：12 月初 X 帖把《启示录》18 章「巴比伦倾覆」映射到美元、以光明节 1-2-4-8 序列把整个 12 月划作观察窗（无具体单日）；12-03 视频断言白宫「大混乱」、银行网点/ATM/信用卡「全部黑掉」。
+  - Michele Knight 1 条：12-07 当周以天王星三合冥王星为主轴，12-06 水星入射手、12-09 射手新月合木星、12-10 土星顺行、12-12 海王星顺行、12-13 木星停滞转逆。
+  - 无新内容：Brandon Biggs、Chani Nicholas（第 312 期未上线）、Psychic Nikki、吳昌燁、Betsey Lewis；本轮未到：Max Tegmark、Yudkowsky、狼眼看世界。
+- **23:09–23:16 Polny 复盘（只回答，未入库）**：
+  - 新时间点：**12/4–14**（12-04 X 帖「look to the fall」观察窗）、**12/13**（把「hypnotic November」延长到 12 月 13 日结束）、**整个 12 月**（光明节序列）；叠加 12-03 的「银行/ATM/信用卡全黑」。
+  - 找到专门记录其战绩的第三方追踪号 **`@BoPolnyResults`**：1/29–30（预言 1/30 白银史诗上涨，实际出现史上最大单日跌、近 35%）、7/4、7/11（改格里历/儒略历对照后挪到 7/17、7/24 亦失败）、9/29–30、10/26–27、11/6、11/10、11/13、11/17 连续失败；评语直指「不断把日期往后挪」。
+- **00:25–00:38 Andrei Jikh 建档链路（多步闭环，全部跑完）**：
+  1. `yt-dlp` 确认中文源：闲人老张 12-01《Andrei：美國陽謀 蓄意製造危機引發黃金暴漲》（39:29）→ 判定为对 Andrei Jikh 11-30《The Crash Is The Plan》的翻译解读（逐点对应：United Fidelity Bank 被接管、约 60 亿美元、2026 年第 7 家倒闭行、2024-04 Republic First 以来最大）。
+  2. 转录：中文配音用 whisper `tiny` 识别差（把 Andrei 听成「安軸來」）→ 改读原视频英文转录（380 行）核实论点，**未据机器译文写 detail**。
+  3. 论点主链（他标注来源为 FFTT 的 Luke Gromen）：美元必须对黄金贬值才能让制造业回流 → 不能凭空宣布重估（债主会跑）→ 先制造危机（加息→美元走强→各国抛美债→利率飙升→美联储被迫救助印钞）→ 再重估黄金；并推断现任美联储主席 Kevin Warsh 可能是「被派来制造危机的人」。
+  4. `merge_backfill.py` → SSOT 105 人 / 2,329 条 → `add_person_to_notion.py andrei_jikh` 新建 1 行（Notion 104→105）→ `publish2.sh` 推 `4c2e3e4`（含红线扫描）。
+  5. `check_consistency.py` 首查报 **69 人**预言条数不一致（新增人物后的例行漂移）→ `add_person_to_notion.py --update`（新建 0 / 更新 105）→ 复跑**全绿**（公网 105 卡片 / 2,329 条）。
+
+### 待办
+- **新增人物后必须跑 `add_person_to_notion.py --update`**：本轮实测「新建 1 行」会让 69 人条数漂移，`--update` 全量 PATCH 后才全绿 → 建议把这一步固化进 AGENTS 发布清单，不再靠事后人工发现。
+- **Andrei Jikh 是否也要进 Economy-KOL 的 KOL List**：用户原话「加入我们kollist」，当前只落 Forecast-Checker（`kol_registry.json` 0 命中）→ 等确认是否双写。
+- **Polny 12/13 到期后判定**：12/4–14 与 12/13 已入库为待验证，到期须按 `hit/miss/unclear` 判定；`@BoPolnyResults` 仅作第三方 hit/miss 参考，不进 SSOT。
+- 承接：Russell Targ（11-16 逝）、Larry Dossey（8-25 逝）名册仍标「在世」等拍板；回填第二轮 95 人未扫完且 job 已自停；Dent「黄金 1000 美元」summary 措辞 + `quote_en` 待拍板；日增播报模板「共 20 人」与实际每轮 10 人不一致。
+- Notion 与 SSOT 条数现已一致（全绿），`sync_notion_full.py` 仍禁跑。
