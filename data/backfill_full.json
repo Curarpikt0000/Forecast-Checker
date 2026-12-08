@@ -3,7 +3,7 @@
  "_generated_by": "scripts/merge_backfill.py",
  "_last_updated": "2026-12-08",
  "_total_people": 104,
- "_total_predictions": 2325,
+ "_total_predictions": 2332,
  "_topic_domains": [
   "金融经济",
   "地缘军事",
@@ -5708,6 +5708,19 @@
      "collected_on": "2026-12-01",
      "target_year": 2027,
      "verified": "pending"
+    },
+    {
+     "summary": "汉密尔顿-帕克12月2日把两条旧线索并成「两年窗口」：英国将出现极端社会动荡，AI 也会在两年内开始自作主张、不再听人指令",
+     "detail": "2026年12月2日 LADbible 报道他最新 YouTube 视频（频道约25.2万订阅）中的说法。原话：他称「我的预测是，我们会得到的是极端的社会动荡」——未来两年会出现抵制、抗议与严重的社会失序，根源是公众对政客与主要机构「日益增长的不信任」；他拿欧洲与美国正在发生的事作对照，说人们「觉得自己的声音没有被听见」。同一条视频里他另称两年内 AI 会「有自己的思考方式……会自己做决定，而不是照我们说的做」，并自问「我们会有很多医学进步，但代价是什么」。口径提示：这与他10月8日「英国2027年严重社会动荡」、9月15日「AI 已开始自行思考」是同一条脉络的再表述，本条新增的实质是「两年」这个明确时间窗与AI自主决策的时间绑定。",
+     "date": "2026-12",
+     "target_date": "2028",
+     "domain": "社会政治",
+     "source_url": "https://www.ladbible.com/news/prophet-of-doom-says-uk-will-experience-extreme-social-unrest-816834-20261202",
+     "quote": "我的预测是，我们会得到的是极端的社会动荡。未来两年会出现各种各样的事情，人们会抵制、会抗议，社会上会出现非常严重的失序。",
+     "quote_en": "My prediction is, what we'll get is extreme social unrest. In the next two years, we could see all sorts of things going on and people will be boycotting. They'll be doing protests. They'll be getting very serious social unrest in our societies.",
+     "collected_on": "2026-12-08",
+     "target_year": 2028,
+     "verified": "pending"
     }
    ],
    "official_url": "https://www.youtube.com/channel/UCVGmZRjalLvFeF6AgIWH4sg",
@@ -5717,12 +5730,12 @@
    "hit_rate": 0.5,
    "rating": 3,
    "judged": 2,
-   "pending": 72,
-   "total_predictions": 74,
+   "pending": 73,
+   "total_predictions": 75,
    "wilson_lb": 0.0945,
    "rating_provisional": true,
    "rating_pct": 0.2778,
-   "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 72 条未到期或待判定·样本不足，暂定分"
+   "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 73 条未到期或待判定·样本不足，暂定分"
   },
   {
    "id": "mhoni_vidente",
@@ -7311,6 +7324,19 @@
      "collected_on": "2026-12-01",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "梅里曼12月4日周报：比特币自峰值跌66%并失守6万美元，四年周期底部仍在「2026年11月±3个月」区间内，12月10-11日三星转向是加密能否见底的关键反转窗",
+     "detail": "MMA 免费周报（12月7日当周，正文标注2026-12-04；本期 REVIEW 由 MMA 分析师 Pouyan Zolfagharnia 执笔，Merriman 负责地缘宇宙段）。数据：比特币本周自周内高点下跌32%，周五低见41,848，距2025年10月6日126,272的四年峰值已跌逾66%；他称方法论指向的「重要低点在2026年11月±3个月」，并提示过去三个完整四年周期比特币跌幅约73%–82%，「所以可能还有下跌空间」。判断：12月4-7日是火星刑天王的临界反转日，比特币正是在这个相位下失守6万美元；10-12日木星、土星、海王三星同时转向，是「重要的星象聚集」，要看加密与股市是否在此反转。另有两条：原油在木星/海王转向光球内形成双底，「可能是个很好的买点」；美股两周反弹仍属修正性反弹，土星退行回靠海王带来的「乌云」尚未散去。",
+     "date": "2026-12",
+     "target_date": "2027-02",
+     "domain": "金融市场",
+     "source_url": "https://www.mmacycles.com/free-weekly-forecast/mma-free-weekly-column-for-the-week-beginning-december-7-2026/",
+     "quote": "我们的方法论指向2026年11月±3个月出现重要低点。过去三个完整四年周期里比特币跌幅约73%–82%，所以可能还有进一步下跌空间。",
+     "quote_en": "Our methodology, however, points to an important low in November 2026 +/- 3 months. In the last three completed four-year cycles, Bitcoin has fallen approximately 73%-82%, so there may still be room for further decline.",
+     "collected_on": "2026-12-08",
+     "target_year": 2027,
+     "verified": "pending"
     }
    ],
    "_migrated_from": "Eco-and-Volatility-Checker kol_registry (2026-08-22)",
@@ -7319,12 +7345,12 @@
    "hit_rate": 0.5,
    "rating": 3,
    "judged": 2,
-   "pending": 63,
-   "total_predictions": 65,
+   "pending": 64,
+   "total_predictions": 66,
    "wilson_lb": 0.0945,
    "rating_provisional": true,
    "rating_pct": 0.2778,
-   "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 63 条未到期或待判定·样本不足，暂定分"
+   "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 64 条未到期或待判定·样本不足，暂定分"
   },
   {
    "id": "sundeep_kochar",
@@ -8017,6 +8043,19 @@
      "collected_on": "2026-12-01",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "科查尔12月8日日运：月亮整日过天蝎（第11宫人脉网络），主题是把独自扛的问题交给可信联系人求助，别听朋友给的投机消息",
+     "detail": "他官网 2026年12月8日 06:00 IST 发布的十二月亮星座日运，当日天象栏写明「月亮整日位于天蝎座，即第11宫——友谊、人脉网络与较长期目标」。摩羯条目：现在扛着的问题可以靠人脉解决，「开口问建议，别人通常乐意帮」；今日宜「向可信的联系人请教当前难题」，忌「出于骄傲独自硬扛」；摩羯当天感情因社交活动而愉快、事业上有长辈或朋友推荐，但明写「不要听朋友给的投机性投资建议」。其余星座：白羊宜清掉一件已经不适用的旧物、旧习惯或旧承诺；金牛谈客户与公开事务时靠耐心回复更有效；处女可给爱好一点时间，但别把它变成项目；天蝎靠「存在感」而非说服力，让准备好的东西先说话。属日常运程，无事件型预测。",
+     "date": "2026-12",
+     "target_date": "2026-12-08",
+     "domain": "灵性个人",
+     "source_url": "https://www.sundeepkochar.com/horoscope/capricorn",
+     "quote": "月亮整日行经天蝎座，也就是你主管友谊、人脉网络与较长期目标的第11宫。",
+     "quote_en": "The Moon is in Scorpio, your 11th house of friendships, networks and longer-term goals, throughout the day.",
+     "collected_on": "2026-12-08",
+     "target_year": 2026,
+     "verified": "pending"
     }
    ],
    "bio": "印度名人吠陀占星师, YouTube年度发布预言",
@@ -8025,12 +8064,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 60,
-   "total_predictions": 60,
+   "pending": 61,
+   "total_predictions": 61,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（60 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（61 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "nir_ben_artzi_israel",
@@ -9261,6 +9300,19 @@
      "collected_on": "2026-12-01",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "拉·托雷把12月6-12日定为「2026年最后一次新月」的一周：射手座新月落在12月9日，主题是先断舍离、再定义周期并重启目标",
+     "detail": "2026年12月7日 La Nación 刊出她对12月6-12日这一周的预测（源出她的 YouTube 视频），核心是12月9日的射手座新月，她称之为2026年最后一次新月。跨星座的统一指令是先断舍离：9日之前丢掉不再加分的人事与做法，为随后的成果腾位置。逐日安排：月亮先后过天蝎、摩羯、水瓶，周二（8日）水星已入射手、谷神星在巨蟹逆行，适合复盘2026年的工作、规划来年；周四（10日）土星在牡羊转顺，宜放慢财务决定；周五（11日）转向务实与工作秩序。十二星座各配一张塔罗幸运牌（白羊两张宝剑、金牛宝剑骑士、狮子宝剑A、处女宝剑侍者、天秤宝剑国王、天蝎星星、射手圣杯国王）。内容属年度收尾型运程，无具体事件或数字预测。",
+     "date": "2026-12",
+     "target_date": "2026-12-12",
+     "domain": "灵性个人",
+     "source_url": "https://www.lanacion.com.ar/horoscopo/las-predicciones-de-jimena-la-torre-conoce-tu-horoscopo-para-la-semana-del-6-al-12-de-diciembre-nid06122026/",
+     "quote": "这一周以12月9日的射手座新月为核心——那是2026年的最后一次新月；在9日之前，先丢掉那些已经不再为你加分的东西。",
+     "quote_en": "",
+     "collected_on": "2026-12-08",
+     "target_year": 2026,
+     "verified": "pending"
     }
    ],
    "hit": 0,
@@ -9268,12 +9320,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 52,
-   "total_predictions": 52,
+   "pending": 53,
+   "total_predictions": 53,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（52 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（53 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "harry_dent",
@@ -10348,6 +10400,19 @@
      "collected_on": "2026-12-01",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "娜宗12月1-7日周运定调「收摊周」：第四弦月落处女、金星第三次回天蝎、火星刑天王，并称10-12日土海木三星转向会给每个人一次「叫醒电话」",
+     "detail": "terrynazon.com 每周星座页（Week of Dec. 1-Dec.7）给出的天象：11月30日水星走出逆行阴影、进入新度数；12月1日第四弦月落处女座（主收尾、挑剔、既会修好也会弄坏）；12月4日金星第三次回到天蝎（陷落）、火星在处女刑天王双子；12月5日火星与水瓶冥王不相容相位；12月6日水星入射手（陷落）、7日暗月。总体判断是「12月一切都在慢下来」，海王、土星、木星都在减速并准备转向，「转向时会把一件很私人的事摆到你面前」，是一次唤醒。星座层面点名：狮子本周别赌、别重仓投资，「财务时机可能不对，可能亏钱」；双子本周烦躁易被琐事压住，宜整理家务、开始规划未来住所；天秤本周宜疗愈与自我分析。页末天文历精确到度分，属可核对的星象排布。",
+     "date": "2026-12",
+     "target_date": "2026-12-12",
+     "domain": "灵性个人",
+     "source_url": "http://www.terrynazon.com/weekly_leo.php",
+     "quote": "12月一切都在慢下来，海王、土星、木星都在减速并准备转向；转向时会把一件很私人的事摆到你面前，那是一次唤醒。",
+     "quote_en": "Things are slowing down in December, and you can really feel Neptune Rx, Saturn Rx and Jupiter Rx slowing down and about to change directions. In doing so, they bring something very personal to your attention.",
+     "collected_on": "2026-12-08",
+     "target_year": 2026,
+     "verified": "pending"
     }
    ],
    "bio": "自称'世界著名占星师', 发布年度星象",
@@ -10356,12 +10421,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 45,
-   "total_predictions": 45,
+   "pending": 46,
+   "total_predictions": 46,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（45 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（46 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "jiang_xueqin",
@@ -10909,6 +10974,19 @@
      "collected_on": "2026-12-04",
      "target_year": 2027,
      "verified": "pending"
+    },
+    {
+     "summary": "江学勤自认「黄仁勋再也不会回英伟达」的预判又错了，改口称黄回归后有三股力量要把他赶下台，并把局面定调为「战争」",
+     "detail": "2026年12月4日发布《Geo-Strategy Update #12: Jensen's Back. Now It's War》（18分钟讲稿）。开篇直接认错：「上一支视频里我确实预测黄仁勋再也不可能回到英伟达。我又错了。」他说本期的任务就是解释自己为何又错、以及这对美国意味着什么。官方节目说明给出的新判断是：黄仁勋回归之后，将有三股强大的力量寻求把他赶出英伟达——Anthropic（AI 竞赛对手方）、白人自由派女性、以及民主党；标题把这轮多方夹击直接定调为「现在是战争」。原话未给出这三股力量动手的具体时间表，也没给英伟达股价或份额的目标位。出处形态：官网讲座存档 + 播客发布说明，均属他本人渠道；正文为视频/付费形态，此处依据官方简介与其自述段，不作延伸。",
+     "date": "2026-12",
+     "target_date": "",
+     "domain": "科技AI未来",
+     "source_url": "https://predictivehistory.com/",
+     "quote": "黄仁勋回来之后，将有三股强大的力量试图把他赶下台：Anthropic、白人自由派女性、以及民主党。",
+     "quote_en": "In my last video, I did make the prediction that Jensen Huang could never return to Nvidia. And I was wrong yet again. ... with Jensen Huang's return three powerful forces will seek to oust him: Anthropic, white liberal women, and the Democratic Party.",
+     "collected_on": "2026-12-08",
+     "target_year": 2026,
+     "verified": "pending"
     }
    ],
    "hit": 0,
@@ -10916,12 +10994,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 45,
-   "total_predictions": 45,
+   "pending": 46,
+   "total_predictions": 46,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（45 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（46 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "ben_goertzel",
@@ -11905,6 +11983,19 @@
      "collected_on": "2026-12-04",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "库马尔发文自证：他早划定「2026年11月16日至12月底」美国将获能源资源并添新盟友、同时与不合拍旧伙伴拉开距离，称特朗普-普京柴油协议正落在此窗口",
+     "detail": "他 2026年12月上旬在 Medium 专栏发文《Prophecy validated: The October 2026 U.S. foreign policy shift in retrospect》，回引 2025年9月27日《Vedic astrology reading for the United States covering year 2026》第10段原文：2026年11月16日至12月底这一个半月，「与能源等相关的重大资源很可能被获取；新的政治朋友或联盟伙伴可能出现，而不合拍的旧伙伴或被排除、或被拉开距离」。他把 10月9日特朗普与普京达成直接向美国及全球市场进口俄罗斯柴油的协议读作落地：相关制裁被暂停，初始30万吨10月放出、11月再增50万吨、12月目标100万吨，主力供给期正落在11月16日至12月底；同时该协议激怒泽连斯基与欧洲盟友，被他解读为「与旧伙伴拉开距离」。口径提示：这是回溯性自证，不是新预测；其中「能源资源被获取＋添新盟友」仍属他对窗口内事件的预期，窗口尚未走完。",
+     "date": "2026-12",
+     "target_date": "2026-12",
+     "domain": "地缘军事",
+     "source_url": "https://medium.com/@kushal1948/prophecy-validated-the-october-2026-u-s-foreign-policy-shift-in-retrospect-46559faee35f",
+     "quote": "2026年11月16日至12月底这一个半月，与能源等相关的重大资源很可能被获取；新的政治朋友或联盟伙伴可能出现，而不合拍的旧伙伴或被排除、或被拉开距离。",
+     "quote_en": "One and a half months covering 16 November to December end in 2026. Significant resources relating to energy ... are likely to be gained. New political friends or alliance partners may become available while old ones not suiting may be either left out or distanced.",
+     "collected_on": "2026-12-08",
+     "target_year": 2026,
+     "verified": "pending"
     }
    ],
    "official_url": "https://medium.com/@kushal1948",
@@ -11914,12 +12005,12 @@
    "hit_rate": 0.5,
    "rating": 3,
    "judged": 2,
-   "pending": 38,
-   "total_predictions": 40,
+   "pending": 39,
+   "total_predictions": 41,
    "wilson_lb": 0.0945,
    "rating_provisional": true,
    "rating_pct": 0.2778,
-   "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 38 条未到期或待判定·样本不足，暂定分"
+   "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 39 条未到期或待判定·样本不足，暂定分"
   },
   {
    "id": "bopolny",
