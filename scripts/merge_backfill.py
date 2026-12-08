@@ -85,8 +85,7 @@ _MERGE_APPEND = ("batch_daily.json", "batch_longrange.json", "batch_fill.json",
                  "batch_ssot_recovered.json",
                  "batch_video_20261121.json",
                  "batch_silvia_5phases.json",
-                 "batch_nov_backfill.json",
-                 "batch_jikh_202612.json")
+                 "batch_nov_backfill.json")
 # ⚠️ 顺序有意义：batch_daily.json 是每日增量，必须排在**所有**全量 batch 之后。
 # 2026-08-24 事故：batch_esoteric_finance.json 排在 batch_daily.json 之后且不在
 # _MERGE_APPEND 里，导致 wolfincanada/bopolny/raymondamerriman/qiurun/andrewpancholi
@@ -117,7 +116,6 @@ for fn in ["batch_1.json", "batch_2.json", "batch_3.json", "batch_4.json", "batc
            "batch_video_20261121.json",
            "batch_silvia_5phases.json",
            "batch_nov_backfill.json",
-           "batch_jikh_202612.json",
            "batch_daily.json"]:
     for r in load_json(os.path.join(D, fn), default=[]):
         if r.get("id"):

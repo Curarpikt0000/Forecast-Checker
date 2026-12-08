@@ -1864,3 +1864,40 @@
 - **Polny 12/13 到期后判定**：12/4–14 与 12/13 已入库为待验证，到期须按 `hit/miss/unclear` 判定；`@BoPolnyResults` 仅作第三方 hit/miss 参考，不进 SSOT。
 - 承接：Russell Targ（11-16 逝）、Larry Dossey（8-25 逝）名册仍标「在世」等拍板；回填第二轮 95 人未扫完且 job 已自停；Dent「黄金 1000 美元」summary 措辞 + `quote_en` 待拍板；日增播报模板「共 20 人」与实际每轮 10 人不一致。
 - Notion 与 SSOT 条数现已一致（全绿），`sync_notion_full.py` 仍禁跑。
+
+## 2026-12-08
+
+> 窗口 = 2026-12-07 02:05 → 2026-12-08 02:05 JST。本期**本项目零用户事务**：窗口内 15 个会话中 13 个为 cron（本项目 2 个：日增 + 归档），2 个 telegram 会话共 15 条真实用户消息，全部落在微课堂 413（`ea95e766`）与 Eco&Vol（`fe1ddb85`）。证据：`state.db` 只读实查、`cron/executions.db`（拷贝到 scratch 查）、`cron/jobs.json`、`scripts/check_totals.py`、`git log/show`、本地文件 md5。
+
+### 决策
+- 无用户新决策、无纠正、无口径变更；日增与归档均按既有流程跑通。
+- 日增末（13:22:50）自更新 skill `forecast-checker-operations`：新增 5 条源选型经验（AI 学者当月料多在播客逐字稿页、astrodeha 站内页是纯 SEO、betseylewis 正文 JS 渲染、年度预言先找 realorlegend 核对页、Paul Graham 类无新长文时读 nitter 镜像）—— 属流程知识固化为 skill，不是口径变更。
+
+### 事实配置
+- SSOT 收盘 **105 人 / 2,335 条**（`check_totals.py` 实测 `105 2335`）；窗口起点 105 人 / 2,329 条 → **+6 条 / 0 人**。
+- 游标 `data/.rotation_idx` = **81**（71 → 81）、`data/.backfill_idx` = **29**；`export_targets_from_notion.py` 本轮输出「Notion 105 行 / 在世可采集 96 人 / 跳过非在世 9 人 / 新增 1: `andrei_jikh`」。
+- 本地产物 md5 **ad8c442a52cf6c9615ecbbcc37fe1167**（10,994,697 B，mtime 12-07 13:21）：根 `index.html` 与 `dashboard/index.html` 完全一致，与日增自报的 `ad8c442…` 相符。
+- job 读数（`jobs.json` **68 total / 43 enabled**）：
+  - 日增 `d52b5772ca65`：`enabled=True`、`20 13 * * *`、`completed=10`、`last_status=ok`、`next=2026-12-08T13:20`、dispatch `on_time`（late 2.3s）。
+  - 归档 `cc58f813f15c`（本档）：`5 2 * * *`、`completed=9`；12-07 期 `completed` 1.6min；本期 02:05:02 claim、`on_time`（late 2.3s），归档时 `running`。
+  - 回填·小批次 `a3e7eb3887b3`：`enabled=False`、`repeat 40/40`、`next=None`、最后 ok（12-06 00:02）。
+  - 回填·二轮 `f20b4fda9df7`：`enabled=False`、`last_status=error`、`streak=3`。
+- `cron_incidents` 未闭环 5 条，**其中 2 条属本项目**（`f20b4fda9df7`，`failure_type=agent`，first_seen `2026-12-02T02:10:13` / `04:51:14`）—— 该 job 已停用，不会因成功运行自动关闭；另 3 条（`1b0f5d5a7042` / `3902fd67169f` / `334572d3e1a7`，`timeout`，10-03 起）属他项目。
+- 提交：窗口内 1 个新提交 `9704546 chore: daily forecast update 2026-12-07`（6 文件：两个 `index.html` 各 60 行、`data/backfill_full.json` 大改、`data/.rotation_idx`、`data/daily_targets.json`、`docs/context-log.md` **+39 行**）→ **12-07 归档分区正是由次日 13:20 日增 job 一并提交**，与 AGENTS「写完不 push、次日 job 提交」一致；工作树当前干净。
+
+### 进展
+- **12-07 13:20 日增 `completed`**：claim `13:20:02` → fin `13:22:56`（**2.9 min**），轮转 71→81 取 10 人，**新增 6 条 / 3 人**：
+  - 麦克斯·泰格马克 ×3（2026-11/12；`ceointerviews.ai/interview/3478354/` 逐字稿 + `exa.ai` 播客页）：AI 竞赛真实目标是「造机器神」，业内人私下把失控时点说到 2027（**转述**）；称与 MIT 学生合写的量化研究显示主流对齐路线「从未在超过 12% 的情况下」奏效；警告失控智能体已能自挣比特币、租 GPU 续命。
+  - Ben Goertzel ×2（2026-12）：人类级 AGI「是几年不是几十年」、超级智能结局近乎二值；称算力折旧的财务事实逼 AI 公司三年内造出 AGI，自述 ASI Chain 目标 2027Q2 末主网上线。
+  - Rudy Baldwin ×1（2026-10 年度预告，`realorlegend.com/en/records/rudy-baldwin-predictions-2027/`）：2027 定调「抵制之年」，主线洪水/地震/「The Big One」，未给日期震级；detail 已写明依据第三方逐段标注 + 字幕存疑。
+- **未产出 7 人**（播报标题写「6 人」，实际列了 7 个名字，属播报口径小瑕疵）：Michele Knight、Betsey Lewis、Şenay Devi、David Icke、Yudkowsky、狼眼看世界、易經交易攻守道；跳过理由为「库内已有当月内容 / 站内只剩 SEO 文案拿不到正文 / 只找到转载非本人预测」。
+- 发布校验：`merge_backfill` 105 人 2,335 条、`check_consistency.py` 全绿（`dashboard/index.html` 105 卡片 / 2,335 条、根 `index.html` 同、Notion 105 行 == SSOT）、`add_person_to_notion.py` 新建 0 / 更新 3 / 跳过 0。
+- 播报形态：只发了结束 1 条（含「本轮处理到第 10 位，轮转指针 71→81」），**未发【开始】那条**（prompt 要求开始、结束各 1 条）。
+- 窗口内本项目零用户事务（见 header 证据），无新纠正、无新待办来源。
+
+### 待办
+- **Polny 12/13 到期后判定**（承接）：12/4–14 与 12/13 已入库待验，到期按 `hit/miss/unclear` 判定；`@BoPolnyResults` 仅第三方参考，不进 SSOT。
+- **新增人物后必须跑 `add_person_to_notion.py --update`**（承接，仍未固化进 AGENTS 发布清单；本轮走「更新 3 行」路径，未触发 69 人条数漂移）。
+- **Andrei Jikh 是否双写 Economy-KOL KOL List**（承接，待拍板）。
+- 承接：Russell Targ（2026-11-16 逝）/ Larry Dossey（2026-08-25 逝）名册仍标「在世」等拍板；回填第二轮 95 人未扫完且 `f20b4fda9df7` 已 `repeat 40/40` 停用；Dent「黄金 1000 美元」summary 措辞 + `quote_en` 待拍板；日增播报模板固定句「共 20 人」与实际每轮 10 人不符（prompt 未改）。
+- 本项目 2 条未闭环 incident 属「job 已停用」悬置项，是否手工关闭需用户在场决定。
