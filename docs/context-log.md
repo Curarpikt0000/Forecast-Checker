@@ -1901,3 +1901,35 @@
 - **Andrei Jikh 是否双写 Economy-KOL KOL List**（承接，待拍板）。
 - 承接：Russell Targ（2026-11-16 逝）/ Larry Dossey（2026-08-25 逝）名册仍标「在世」等拍板；回填第二轮 95 人未扫完且 `f20b4fda9df7` 已 `repeat 40/40` 停用；Dent「黄金 1000 美元」summary 措辞 + `quote_en` 待拍板；日增播报模板固定句「共 20 人」与实际每轮 10 人不符（prompt 未改）。
 - 本项目 2 条未闭环 incident 属「job 已停用」悬置项，是否手工关闭需用户在场决定。
+
+## 2026-12-09
+
+> 窗口 = 2026-12-08 02:05 → 2026-12-09 02:05 JST。本期仅一个对话涉及本项目（Forecast 对话 `f95b0012`，两条用户消息 13:12 / 15:54），其余用户消息落在 Eco&Vol 与 Economy-KOL。证据：`state.db` 只读实查（窗口内 56 条 user 消息逐条过目）、`git log/show`、`scripts/check_totals.py`、`scripts/check_consistency.py` 实跑、本地 `md5`。
+
+### 决策
+- **Andrei Jikh 从本项目移除（用户指令，非 agent 自决）**：13:12 用户纠正后立即回滚——`data/batch_jikh_202612.json` 改名 `.disabled`（10 条内容保留不删）、`merge_backfill.py` 白名单撤登记、Notion 对应行 archive（`42e47eb5-fd3c-81f0-915d-f8755fd4ab18`）、重发（commit `7945b19`），当时一致性全绿。
+- **15:54 用户「同意转过去」+「andrei」→ 核查后判定无需转移**：Andrei Jikh 早在 Economy-KOL-to-Notion 建档（编号 216，2026-12-04），且已采 2 条（11-20《America Is Under Attack》、11-30《The Crash Is The Plan》），Economy 侧原样未动。结论：本轮属重复劳动且放错位置，Forecast 侧维持移除。
+- **教训（agent 自记，指向流程）**：**建档前必须先查其它在跑项目有没有这个人**。「宏观叙事 + 黄金」类角色同时满足 Forecast（模型预测者）与 Economy（贵金属与商品周期）两套画像，仅凭内容主题归属会判错。
+
+### 用户纠正（必记）
+- 原话：「你这个对话发错地方了，这个是 Economy 那个对话的。现在你发的这个对话叫做 Forecast，不应该是发这个内容的地方。你今天的 Forecast 那个 cron job 跑了没有？」——**项目边界按对话归属硬划，Andrei Jikh 这类财经叙事创作者不属本项目**；同时用户会把「今天跑了没有」和内容归属混在同一条里，两件事都要回答。
+
+### 事实配置
+- SSOT 现状 **104 人 / 2332 条**（`check_totals.py` 实测输出 `104 2332`）；`data/.rotation_idx` = **91**、`data/.backfill_idx` = **29**；工作树干净。
+- 根 `index.html` 与 `dashboard/index.html` md5 一致 = `9abf2105cb3848b099a8ba0daf999afa`（本地实算；公网 md5 本轮未复验）。
+- 人数比 12-07 少 1 人 = Andrei Jikh 整人移除；其 10 条记录完整保存在 `data/batch_jikh_202612.json.disabled`（12.7K），Notion 行已 archive，**可恢复但不是当前口径**。
+- `check_consistency.py` 现存唯一 FAIL：Notion「预言条数」属性漂移，脚本自报「7 人」却只打印 6 组（江学勤 45/46、Kushal Kumar 40/41、Jimena La Torre 52/53、Terry Nazon 45/46、Craig Hamilton-Parker 74/75、Sundeep Kochar 60/61，均差 1 条）；行数 104==104 与名单双向一致均 OK。**按纪律未跑任何 Notion 写入**。
+
+### 进展
+- **12-08 13:20 日增完成**：轮转第 82–91 位在世者、10 人全部查完，新增 **7 条 / 7 人**，指针推进到 91，总计 104 人 / 2332 条，发布后公网与本地 md5 由当轮自报一致。内容为：
+  - Craig Hamilton-Parker（英）— 把「英国极端社会动荡」与「AI 两年内自作主张」并成两年窗口，目标 2028（ladbible 报道）。
+  - Kushal Kumar（印）— 发文自证 11/16–12 月底美国获能源资源、添新盟友并疏远旧伙伴的窗口。
+  - Jimena La Torre（阿）、Terry Nazon（美）、Sundeep Kochar（印）— 12/6–12/12 周运与 12/8 日运（新月落 12/9、三星 10–12 日转向）。
+  - 江学勤（加/中）— 自认「黄仁勋再也不会回英伟达」判断又错，改口给出「三股力量要把他赶下台」的新对赌。
+  - Raymond A. Merriman — BTC 自峰值跌 66%，四年周期底仍在「2026-11 ±3 个月」，12/10–11 三星转向为加密见底关键窗。
+- 回滚与日增两笔提交顺序：`7945b19`（13:12，含撤回 Andrei 与 12-07 归档分区）→ `dcd3eed`（13:21，日增 +7 条）。
+
+### 待办
+- **Notion「预言条数」属性漂移**（12-08 日增后出现）：一次 `add_person_to_notion.py --update` 即可消红；仍待把这一步固化进 AGENTS 发布清单。附带小瑕疵：脚本报「7 人」只打印 6 组，计数与打印口径不一致，值得顺手修。
+- **Andrei Jikh 归属已由事实关闭**（Economy 编号 216 已有档、有 2 条内容），Forecast 侧不再收；若日后要重收必须重挂 `_MERGE_APPEND` / 白名单并接受「双写」判断，不可直接改回文件名。
+- 承接：Polny 12/13 到期后按 hit/miss/unclear 判定；Russell Targ（2026-11-16 逝）/ Larry Dossey（2026-08-25 逝）在世状态待拍板；Dent「黄金 1000 美元」summary 措辞 + `quote_en`；日增播报模板「共 20 人」与实际每轮 10 人不符。

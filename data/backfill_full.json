@@ -1,9 +1,9 @@
 {
  "_comment": "【自动生成，勿手工编辑】本文件由 scripts/merge_backfill.py 从 data/ 下的源文件按白名单重建。新增数据必须建源文件并挂进脚本白名单（_NEW_PEOPLE_FILES 或 batch 列表），直接编辑本文件会在下次运行时被静默覆盖。真实可追溯每条锚source_url, 绝不编造。",
  "_generated_by": "scripts/merge_backfill.py",
- "_last_updated": "2026-12-08",
+ "_last_updated": "2026-12-09",
  "_total_people": 104,
- "_total_predictions": 2332,
+ "_total_predictions": 2338,
  "_topic_domains": [
   "金融经济",
   "地缘军事",
@@ -3954,6 +3954,32 @@
      "collected_on": "2026-12-04",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "预言2027年蒂努布的其中一场竞选集会将见血，警告不加强安保可能出人命",
+     "detail": "2026年12月8日由其媒体助理 Tosin Osho 发布的书面声明中，阿约德勒直接对总统蒂努布说：「2027：蒂努布，你的其中一场竞选活动会见血。」他要求竞选团队加厚要人安保、逐一盯紧将要到访的场地，并称若不作处理，情况可能演变成人员伤亡；同时呼吁尼日利亚人在选前为国家祷告，以求避免选举期间的暴力与流血。出处形态为尼日利亚媒体转载的书面声明，不是视频原话；他并未指定是哪一场集会或哪个州。",
+     "date": "2026-12",
+     "target_date": "2027",
+     "domain": "社会政治",
+     "source_url": "https://newtelegraphng.com/2027-primate-ayodele-warns-tinubu-of-possible-bloodshed-at-campaign-rally/",
+     "quote": "2027：蒂努布，你的其中一场竞选活动会见血。",
+     "quote_en": "2027: Tinubu, one of your campaigns will be bloody.",
+     "collected_on": "2026-12-09",
+     "target_year": 2027,
+     "verified": "pending"
+    },
+    {
+     "summary": "要求INEC在2027大选前为所有政党与候选人办定向说明会，警告「别以为选举会顺利直白，有些人根本回不了投票站」",
+     "detail": "2026年11月27日署名的声明中，他要求由 Joash Amupitan 领导的 INEC 尽快组织一场对所有政党及其候选人的定向说明会，把政治人物的支持者「叫到秩序里」，并称当前围绕选举的政治气氛需要选举机构强力介入，否则会转成动荡。原话接着说：「别以为这场选举会顺利直白，有些人根本回不了自己的投票站。」该句指向选民与参选人在投票站的人身安全风险。出处形态为经媒体转发、由其媒体助理 Osho Oluwatosin 签署的声明，非视频原话。",
+     "date": "2026-11",
+     "target_date": "2027",
+     "domain": "社会政治",
+     "source_url": "https://www.legit.ng/politics/1743662-2027-election-primate-ayodele-releases-fresh-prophecy-speaks-what-inec-polls/",
+     "quote": "别以为这场选举会顺利直白，有些人根本回不了自己的投票站。",
+     "quote_en": "Don't think the election will be straight to the point. Some will not even return from their polling units.",
+     "collected_on": "2026-12-09",
+     "target_year": 2027,
+     "verified": "pending"
     }
    ],
    "hit": 0,
@@ -3961,12 +3987,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 87,
-   "total_predictions": 87,
+   "pending": 89,
+   "total_predictions": 89,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（87 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（89 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "amanda_grace",
@@ -4840,6 +4866,32 @@
      "collected_on": "2026-12-01",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "预言2027年美国将出现「摩西交棒约书亚」式的权力交接，并称特朗普生日6月14日／1946年与出埃及纪年1446年数字对应，交接先从政府内部开始",
+     "detail": "2026年12月7日官网博文《Forged in the Wilderness: The Rise of Joshua and the Battle Ahead》以《申命记》31章与《民数记》27章为据，称2027年是全美「摩西→约书亚」的过渡：摩西必须离场，约书亚才被立起来，「这一交接将先在政府内部开始显现」；她给的依据是数字对应——特朗普生于1946年6月14日，出埃及的传统纪年为公元前1446年，而他在美国建国250周年那年满80岁。她并称未来两年是「应许之地的争战」，下一个安息年（Shemitah）自2028年9月开始，距下届大选两个月。全文属经文类型学比对，出处形态为其 ministry 官网博文全文（非视频）。",
+     "date": "2026-12",
+     "target_date": "2027",
+     "domain": "社会政治",
+     "source_url": "https://arkofgrace.org/blog/2026/12/07/forged-in-the-wilderness-the-rise-of-joshua-and-the-battle-ahead",
+     "quote": "我们即将看到政府内部开始出现一场摩西／约书亚式的交接。",
+     "quote_en": "There is a Moses/Joshua transition that we are about to see begin within the administration.",
+     "collected_on": "2026-12-09",
+     "target_year": 2027,
+     "verified": "pending"
+    },
+    {
+     "summary": "把巴菲特12月1日去世解读为对华尔街与银行业的警告信号，称美国将出现又一次「燃烧的荆棘」时刻，并指2028年大选可能重演2008年的动荡",
+     "detail": "巴菲特2026年12月1日去世后，她发布预言性警报称「我认为他的死是一个警告」，美国即将出现「又一次燃烧的荆棘时刻」。依据是巴菲特在2008年金融危机中向高盛等受困金融机构注资的经历，她把这段历史与当下对照，称这也是给华尔街与银行业的「预兆」。她并称2028年大选可能重演2008年奥巴马崛起时伴随的政治与经济动荡。同一段还重提她自称2026年8月11日领受的话语：「这是希律王们在世上被清算的时候」，指全球领导层与为腐败出资者若不归荣耀给神，将落得希律的下场。出处形态为 Charisma 杂志报道并附其原视频链接。",
+     "date": "2026-12",
+     "target_date": "2028",
+     "domain": "金融经济",
+     "source_url": "https://mycharisma.com/propheticrevival/amanda-grace-connects-warren-buffetts-death-to-sobering-prophecy-about-powerful-leaders",
+     "quote": "我认为他的死是一个警告。我们即将在这个国家看到又一次燃烧的荆棘时刻。",
+     "quote_en": "I believe his death is a warning. We're about to see another burning Bush moment in this nation.",
+     "collected_on": "2026-12-09",
+     "target_year": 2028,
+     "verified": "pending"
     }
    ],
    "bio": "灵性/先知性研究者",
@@ -4848,12 +4900,12 @@
    "hit_rate": 1.0,
    "rating": 5,
    "judged": 4,
-   "pending": 75,
-   "total_predictions": 79,
+   "pending": 77,
+   "total_predictions": 81,
    "wilson_lb": 0.5101,
    "rating_provisional": false,
    "rating_pct": 0.0556,
-   "rating_tooltip": "已判定 4 条：命中 4 / 落空 0，命中率 100%，全库排名前 6%；另有 75 条未到期或待判定"
+   "rating_tooltip": "已判定 4 条：命中 4 / 落空 0，命中率 100%，全库排名前 6%；另有 77 条未到期或待判定"
   },
   {
    "id": "craig_hamilton_parker",
@@ -6575,6 +6627,19 @@
      "collected_on": "2026-12-01",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "发布12月7-13日塔罗周运：白羊抽到皇帝牌得新工作邀约，巨蟹抽到恶魔牌警告暗处敌人却「进账额外金钱」，天蝎抽到高塔牌将得知被隐瞒已久的真相",
+     "detail": "2026年12月6日墨西哥《 ámbito 》星座栏刊出她为12月7-13日给出的塔罗周运，逐星座指定主牌与判断：白羊抽到「皇帝」，称本周强势、被众人认可，会有额外收入与新工作邀约；金牛抽到「星星」，健康与耐心为要；巨蟹抽到「恶魔」，要先防暗处的敌人与闲话，但会有额外金钱与一段相容的爱情；狮子抽到「疯子」，称有两次好运、该去看医生；天蝎抽到「高塔」，要求看紧财产、健康与亲人，并称会得知一件被瞒了很久的真相；射手会被偿还一笔旧债；摩羯抽到「金币A」；水瓶为「战车」；双鱼为「世界」。依据是塔罗牌义对应，出处形态为星座栏目稿件而非其视频全文。",
+     "date": "2026-12",
+     "target_date": "2026-12",
+     "domain": "灵性个人",
+     "source_url": "https://www.ambito.com/mexico/espiritualidad/horoscopo-mensual-mhoni-vidente-del-7-al-13-diciembre-2026-las-predicciones-los-12-signos-zodiacales-n6353122",
+     "quote": "",
+     "quote_en": "",
+     "collected_on": "2026-12-09",
+     "target_year": 2026,
+     "verified": "pending"
     }
    ],
    "hit": 0,
@@ -6582,12 +6647,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 74,
-   "total_predictions": 74,
+   "pending": 75,
+   "total_predictions": 75,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（74 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（75 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "raymondamerriman",
@@ -28438,6 +28503,97 @@
    "rating_tooltip": "已判定 2 条：命中 1 / 落空 1，命中率 50%，全库排名前 28%；另有 3 条未到期或待判定·样本不足，暂定分"
   },
   {
+   "id": "darryl_anka",
+   "display_name": "Darryl Anka 达里尔·安卡",
+   "person_type": "灵媒通灵",
+   "region": "美国",
+   "alive": true,
+   "years": "",
+   "bio": "美国通灵者，自1983年起持续传导自称来自昴宿星的外星意识「巴夏」（Bashar），是西方通灵圈影响最广的传讯来源之一，长期预言2026-2027年人类将进入与外星文明的公开接触阶段。",
+   "official_url": "https://www.youtube.com/@BasharChanneling",
+   "primary_domains": [
+    "科学意识",
+    "灵性个人"
+   ],
+   "predictions": [
+    {
+     "summary": "巴夏称2026年是「披露年」、飞船目击将激增，2027年迎来与人类公开接触的临界点",
+     "detail": "据外媒对达里尔·安卡传讯的报道与访谈整理：巴夏在2026年2月接受 Wisdom From North 采访时把2026年定义为「披露年」，目的是让人类逐步习惯外星存在的概念，并称同年飞船目击事件会明显增加；到2027年则可能出现人类与外星文明的首次清晰引见，且首批现身的将是与人类基因相连、外貌最接近人类的混血文明，其中可能包括早已生活工作在我们中间的存在。他同时警告人类在接触前正犯下「重大错误」。（据 Edward文鳴 2026-11-21 视频《2027五大預言曝光》转述 Silvia Suryodaya 的灵视）",
+     "date": "2026-11",
+     "target_date": "2027",
+     "domain": "科学意识",
+     "source_url": "https://www.ibtimes.co.uk/alien-messenger-bashar-says-humans-are-making-big-mistakes-ahead-predicted-contact-2027-1788142",
+     "quote": "",
+     "quote_en": "",
+     "collected_on": "2026-11-28",
+     "target_year": 2027,
+     "verified": "pending"
+    },
+    {
+     "summary": "2027年公开接触为「临界点」而非终点，人类振动对齐程度决定接触形态",
+     "detail": "在多个访谈与传讯集锦里，巴夏反复强调2027年是「开放接触的开端」而不是一次性事件：接触的形态由人类集体的振动与对齐程度决定，若集体恐惧被媒体放大，过程会被拉长；反之会以极温和、克制的方式展开。他提出的判断特征是——真正的接触不会是电影式登陆，而是长时间的静默存在，让人有时间适应。这一说法与 Silvia Suryodaya 2026年11月灵视中「飞船停在开阔海面数周、不施压」的描述高度重合。（据 Edward文鳴 2026-11-21 视频《2027五大預言曝光》转述 Silvia Suryodaya 的灵视）",
+     "date": "2026-11",
+     "target_date": "2027",
+     "domain": "科学意识",
+     "source_url": "https://www.goingspiritual.com/article/2027-the-year-everything-changes-what-bashar-says-is-really-coming",
+     "quote": "",
+     "quote_en": "",
+     "collected_on": "2026-11-28",
+     "target_year": 2027,
+     "verified": "pending"
+    },
+    {
+     "summary": "巴夏称人类「刚刚完成一次巨大位移」，变革之风已在吹且方向不可逆；转变需要时间，抵抗增强不等于进展停滞",
+     "detail": "这段出自11月21日「The Winds of Change」现场、11月22日发布的片段。巴夏说「变革之风正在吹」，并称人类「最近经历了一次朝向你们意图方向的巨大位移」，改变需要时间，但方向已经确定。他把「抵抗在改变开始时显得更强」解释为常态，强调这不代表进展停下，而是考验人如何回应，并要求听众为自己偏好的现实做一件具体、落地的事，不执着于特定结果。同场问答涉及51区与J-Rod的说法、扑克牌作为「许可条」的象征、超越金钱的丰盛与债务循环、以及外星接触中「猫头鹰」被用作屏幕记忆。频道注明涉及披露与未来发展的部分属于原场次语境。（2026-11-22 YouTube《Bashar (Nov 24, 2026) :: A Shift Toward Open Contact》）",
+     "date": "2026-11",
+     "target_date": "",
+     "domain": "灵性个人",
+     "source_url": "https://www.youtube.com/watch?v=N7RkuZWYPhM",
+     "quote": "",
+     "quote_en": "These changes will take some time, but the winds are now definitely blowing in a new direction.",
+     "collected_on": "2026-11-28",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "巴夏称这次人类转变不需要以「全球大灾难」为前提；金字塔的知识来自幸存的亚特兰蒂斯与外星传承，古人用石头保存数学与宇宙知识以防周期性灾变抹掉文明",
+     "detail": "出自 2026 年 11 月 7 日播出的访谈《Bashar: Something BIG Is Coming for Humanity…》（Darryl Anka 通灵巴夏）。该集章节中单列「A Transition Without Global Cataclysm（没有全球大灾难的转变）」，即他主张这一次转变不必以全球性灾变作为前提条件；另有「The Claimed Timeline for Open Contact」讨论公开接触的所谓时间表。谈到古代遗迹时，他把金字塔归于埃及人建造，但技术与知识源自幸存的亚特兰蒂斯与外星传承；称古代建造者之所以把数学与宇宙知识刻进石头，是因为周期性灾难会反复抹掉文明，石头是知识的备份。节目提要另称他讲人形访客可能是人类基因近亲、平行现实取代传统时间旅行。",
+     "date": "2026-11",
+     "target_date": "",
+     "domain": "灵性个人",
+     "source_url": "https://share.snipd.com/episode/cf18ec1a-f96e-4c38-889f-b9e5b8f44029",
+     "quote_en": "",
+     "collected_on": "2026-12-04",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "预期2027年内会出现正式宣布，公开接触分阶段推进：先公布以人类样貌生活在人群中的「混种外星人」身份，再介绍昴宿星人、大角星人等族群",
+     "detail": "2026年12月7日播客《Dare to Dream》访谈中，他以本人而非通灵状态作答，称据多位灵媒与占星师的共同指向，2027年内会出现「某种非常深刻的」披露／宣布，甚至公开接触的开端。他给出的分阶段顺序是：先是政府承认外星人存在、双方一直有接触；之后公布那些并非在地球出生、被飞船带来、以近似人类外貌长期生活在我们中间的「混种外星人」身份，并允许面对面接触；等大众适应后，才介绍昴宿星人、大角星人等更「纯」的族群，最后逐步扩展到外形差异更大的物种，全程需数十年。他并称未来数月天空中的飞行器与逆向工程技术会越来越多地显现，美国、俄罗斯、中国都在逆向工程 UFO 技术。",
+     "date": "2026-12",
+     "target_date": "2027",
+     "domain": "灵性个人",
+     "source_url": "https://exa.ai/library/podcast/skx106q08wg/episode/3nhwl2mzhzz",
+     "quote": "我理解的情况是，混种外星人——即部分带有人类 DNA、看起来有些像我们的外星人——长期在我们中间工作与生活。",
+     "quote_en": "my understanding is hybrid extraterrestrials, which means extraterrestrials that actually are partly human DNA and look somewhat like us, have been working and living among us for a long time.",
+     "collected_on": "2026-12-09",
+     "target_year": 2027,
+     "verified": "pending"
+    }
+   ],
+   "hit": 0,
+   "miss": 0,
+   "hit_rate": null,
+   "rating": 1,
+   "judged": 0,
+   "pending": 5,
+   "total_predictions": 5,
+   "wilson_lb": 0.0,
+   "rating_provisional": true,
+   "rating_pct": null,
+   "rating_tooltip": "未评级（5 条预言尚无到期判定）·当前星级仅反映数据量"
+  },
+  {
    "id": "edgar_cayce",
    "display_name": "Edgar Cayce",
    "person_type": "预言先知",
@@ -28867,84 +29023,6 @@
     "科学意识",
     "灵性个人"
    ],
-   "judged": 0,
-   "pending": 4,
-   "total_predictions": 4,
-   "wilson_lb": 0.0,
-   "rating_provisional": true,
-   "rating_pct": null,
-   "rating_tooltip": "未评级（4 条预言尚无到期判定）·当前星级仅反映数据量"
-  },
-  {
-   "id": "darryl_anka",
-   "display_name": "Darryl Anka 达里尔·安卡",
-   "person_type": "灵媒通灵",
-   "region": "美国",
-   "alive": true,
-   "years": "",
-   "bio": "美国通灵者，自1983年起持续传导自称来自昴宿星的外星意识「巴夏」（Bashar），是西方通灵圈影响最广的传讯来源之一，长期预言2026-2027年人类将进入与外星文明的公开接触阶段。",
-   "official_url": "https://www.youtube.com/@BasharChanneling",
-   "primary_domains": [
-    "科学意识",
-    "灵性个人"
-   ],
-   "predictions": [
-    {
-     "summary": "巴夏称2026年是「披露年」、飞船目击将激增，2027年迎来与人类公开接触的临界点",
-     "detail": "据外媒对达里尔·安卡传讯的报道与访谈整理：巴夏在2026年2月接受 Wisdom From North 采访时把2026年定义为「披露年」，目的是让人类逐步习惯外星存在的概念，并称同年飞船目击事件会明显增加；到2027年则可能出现人类与外星文明的首次清晰引见，且首批现身的将是与人类基因相连、外貌最接近人类的混血文明，其中可能包括早已生活工作在我们中间的存在。他同时警告人类在接触前正犯下「重大错误」。（据 Edward文鳴 2026-11-21 视频《2027五大預言曝光》转述 Silvia Suryodaya 的灵视）",
-     "date": "2026-11",
-     "target_date": "2027",
-     "domain": "科学意识",
-     "source_url": "https://www.ibtimes.co.uk/alien-messenger-bashar-says-humans-are-making-big-mistakes-ahead-predicted-contact-2027-1788142",
-     "quote": "",
-     "quote_en": "",
-     "collected_on": "2026-11-28",
-     "target_year": 2027,
-     "verified": "pending"
-    },
-    {
-     "summary": "2027年公开接触为「临界点」而非终点，人类振动对齐程度决定接触形态",
-     "detail": "在多个访谈与传讯集锦里，巴夏反复强调2027年是「开放接触的开端」而不是一次性事件：接触的形态由人类集体的振动与对齐程度决定，若集体恐惧被媒体放大，过程会被拉长；反之会以极温和、克制的方式展开。他提出的判断特征是——真正的接触不会是电影式登陆，而是长时间的静默存在，让人有时间适应。这一说法与 Silvia Suryodaya 2026年11月灵视中「飞船停在开阔海面数周、不施压」的描述高度重合。（据 Edward文鳴 2026-11-21 视频《2027五大預言曝光》转述 Silvia Suryodaya 的灵视）",
-     "date": "2026-11",
-     "target_date": "2027",
-     "domain": "科学意识",
-     "source_url": "https://www.goingspiritual.com/article/2027-the-year-everything-changes-what-bashar-says-is-really-coming",
-     "quote": "",
-     "quote_en": "",
-     "collected_on": "2026-11-28",
-     "target_year": 2027,
-     "verified": "pending"
-    },
-    {
-     "summary": "巴夏称人类「刚刚完成一次巨大位移」，变革之风已在吹且方向不可逆；转变需要时间，抵抗增强不等于进展停滞",
-     "detail": "这段出自11月21日「The Winds of Change」现场、11月22日发布的片段。巴夏说「变革之风正在吹」，并称人类「最近经历了一次朝向你们意图方向的巨大位移」，改变需要时间，但方向已经确定。他把「抵抗在改变开始时显得更强」解释为常态，强调这不代表进展停下，而是考验人如何回应，并要求听众为自己偏好的现实做一件具体、落地的事，不执着于特定结果。同场问答涉及51区与J-Rod的说法、扑克牌作为「许可条」的象征、超越金钱的丰盛与债务循环、以及外星接触中「猫头鹰」被用作屏幕记忆。频道注明涉及披露与未来发展的部分属于原场次语境。（2026-11-22 YouTube《Bashar (Nov 24, 2026) :: A Shift Toward Open Contact》）",
-     "date": "2026-11",
-     "target_date": "",
-     "domain": "灵性个人",
-     "source_url": "https://www.youtube.com/watch?v=N7RkuZWYPhM",
-     "quote": "",
-     "quote_en": "These changes will take some time, but the winds are now definitely blowing in a new direction.",
-     "collected_on": "2026-11-28",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "巴夏称这次人类转变不需要以「全球大灾难」为前提；金字塔的知识来自幸存的亚特兰蒂斯与外星传承，古人用石头保存数学与宇宙知识以防周期性灾变抹掉文明",
-     "detail": "出自 2026 年 11 月 7 日播出的访谈《Bashar: Something BIG Is Coming for Humanity…》（Darryl Anka 通灵巴夏）。该集章节中单列「A Transition Without Global Cataclysm（没有全球大灾难的转变）」，即他主张这一次转变不必以全球性灾变作为前提条件；另有「The Claimed Timeline for Open Contact」讨论公开接触的所谓时间表。谈到古代遗迹时，他把金字塔归于埃及人建造，但技术与知识源自幸存的亚特兰蒂斯与外星传承；称古代建造者之所以把数学与宇宙知识刻进石头，是因为周期性灾难会反复抹掉文明，石头是知识的备份。节目提要另称他讲人形访客可能是人类基因近亲、平行现实取代传统时间旅行。",
-     "date": "2026-11",
-     "target_date": "",
-     "domain": "灵性个人",
-     "source_url": "https://share.snipd.com/episode/cf18ec1a-f96e-4c38-889f-b9e5b8f44029",
-     "quote_en": "",
-     "collected_on": "2026-12-04",
-     "target_year": 2026,
-     "verified": "pending"
-    }
-   ],
-   "hit": 0,
-   "miss": 0,
-   "hit_rate": null,
-   "rating": 1,
    "judged": 0,
    "pending": 4,
    "total_predictions": 4,
