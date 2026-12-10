@@ -1933,3 +1933,34 @@
 - **Notion「预言条数」属性漂移**（12-08 日增后出现）：一次 `add_person_to_notion.py --update` 即可消红；仍待把这一步固化进 AGENTS 发布清单。附带小瑕疵：脚本报「7 人」只打印 6 组，计数与打印口径不一致，值得顺手修。
 - **Andrei Jikh 归属已由事实关闭**（Economy 编号 216 已有档、有 2 条内容），Forecast 侧不再收；若日后要重收必须重挂 `_MERGE_APPEND` / 白名单并接受「双写」判断，不可直接改回文件名。
 - 承接：Polny 12/13 到期后按 hit/miss/unclear 判定；Russell Targ（2026-11-16 逝）/ Larry Dossey（2026-08-25 逝）在世状态待拍板；Dent「黄金 1000 美元」summary 措辞 + `quote_en`；日增播报模板「共 20 人」与实际每轮 10 人不符。
+
+## 2026-12-09（补记 · 13:20 日增 · 窗口 2026-12-09 02:05 → 2026-12-10 02:05 JST）
+
+> 本日第二条分区：上一条 `## 2026-12-09` 覆盖 12-08 02:05 → 12-09 02:05，截止在 13:20 日增之前，故在此续记。窗口内 10 个会话中本项目 2 个（`cc58f813f15c` 02:05 归档、`d52b5772ca65` 13:20 日增），另 8 个属他项目；真实用户消息 4 条（AtN 3 条 + KOL 1 条），**本项目零用户事务**。证据：`state.db` 只读实查、`cron/executions.db`、`cron/jobs.json`、`scripts/check_totals.py`、`scripts/check_consistency.py` 实跑、`git show --stat`、本地与公网 md5 实时比对。
+
+### 决策
+- 无用户新决策、无纠正、无口径变更（窗口内本项目零用户消息）。
+
+### 事实配置
+- SSOT 收盘 **104 人 / 2338 条**（`check_totals.py` 实测 `104 2338`；本窗口起点 104 / 2332 → **+6 条 / 0 人**）。
+- 游标 `data/.rotation_idx` = **6**（91 → 6，(91+10)%95）、`data/.backfill_idx` = **29** 未动。
+- 产物 md5 `14c500cb73f627f339da5eee01e6ea37`：根 `index.html` == `dashboard/index.html` == **公网** `curarpikt0000.github.io/Forecast-Checker/index.html`（11,057,977 B，本轮 urllib 实时抓取比对一致）→ 上一条分区里「公网 md5 未复验」由实测定案。
+- 提交 `96417f4 chore: daily forecast update 2026-12-09`（13:21，8 文件）：两个 `index.html` 各 62 行、`data/backfill_full.json`、`data/daily_targets.json`、`data/.rotation_idx`、`docs/context-log.md` **+32 行**（= 12-09 分区由当日日增 job 一并提交，印证「归档只写不 push」），另含 `data/.batch_daily.bak_1209`、`data/.sel_today_1209.json` 两个临时文件（见待办）；`origin/main` 与本地同 HEAD，工作树干净。
+- job 读数（`jobs.json` **69 total / 43 enabled**）：日增 `d52b5772ca65` `enabled=True` / `20 13 * * *` / `last ok` / `streak 0` / `completed=12`；归档 `cc58f813f15c` `5 2 * * *` / `completed=11`；4 个 11 月回填 job 全 `enabled=False`（`f20b4fda9df7` 仍 `last error` / `streak 3`）。
+- 执行读数：日增 12-09 `13:20:02 → 13:23:40`（**3.6 min**，`completed`）；归档 12-09 期 `02:05:02 → 02:06:23`（1.35 min）；本档 12-10 `02:05:02` claim（归档时 `running`）。窗口内本项目无失败执行。
+
+### 进展
+- **12-09 13:20 日增跑完**：轮转第 92–101 位在世者 10 人全部查过，**新增 6 条 / 4 人**：
+  - Mhoni Vidente ×1 — 12/7–13 塔罗周运（`ambito.com` 星座栏；白羊「皇帝」得邀约与额外收入、巨蟹「恶魔」防暗处敌人但进账、天蝎「高塔」得知被瞒真相），`date=2026-12`、`target=2026-12`。
+  - Darryl Anka ×1 — 预期 2027 年内出现「正式宣布」、公开接触分阶段：先公布以人类样貌生活在人群中的混种外星人身份，再介绍昴宿星/大角星；称美俄中都在逆向工程 UFO；源为 `exa.ai` 播客页。
+  - Amanda Grace ×2 — 12/7 博文《Forged in the Wilderness》把 2027 定成政府内部「摩西→约书亚」交接（数字依据：特朗普 6/14、1946 与出埃及 1446 BC），并称下一安息年 2028-09；另把巴菲特 12/1 去世读作华尔街警告、指向 2028 大选动荡。
+  - Primate Elijah Ayodele ×2 — 2027 蒂努布某场竞选集会将见血；要求 INEC 选前为所有政党办定向说明会，「有些人根本回不了投票站」。
+- 未新增 6 人（播报写「5 人」）：Martin Armstrong（11/28 通胀文已在库、同源不重收）、Michael Salla（只有播客简介读不到正文，按「无实质信息不收」跳过）、小夏易經視角（搜到的是同月其他术数节目）、Silvia Suryodaya / Elizabeth April / Rosicrucian（**本轮预算耗尽，下轮补**）。4 + 6 = 10 与轮转人数吻合 ⇒「5 人」是播报计数错，与 12-07 期「6 人 vs 7 个名字」同类瑕疵第 2 次出现。
+- `check_consistency.py` 实跑（12-10 02:0x）：SSOT 104/2338 ✅、脱敏无污染 ✅、枚举白名单 ✅、本地两个 `index.html` 各 104 卡 / 2338 条 ✅、Notion 行数 104==104 ✅ 且名单双向一致 ✅、**公网 104 卡 / 2338 条 == SSOT ✅**；唯一 FAIL 仍是 Notion「预言条数」属性漂移：脚本自报「11 人」却只打印 6 组（Darryl Anka 4/5、江学勤 45/46、Kushal Kumar 40/41、Jimena La Torre 52/53、Terry Nazon 45/46、Craig Hamilton-Parker 74/75）。
+- 窗口内本项目零用户事务（见 header 证据），无新纠正。
+
+### 待办
+- **Notion「预言条数」漂移扩大**（12-08 期自报 7 人 / 打印 6 组 → 本期自报 11 人 / 打印 6 组）：新增项为 Darryl Anka（12-09 新收 1 条后未 PATCH），其余 5 人承接。一次 `add_person_to_notion.py --update` 即可消红，仍待把这一步固化进 AGENTS 发布清单。
+- 🆕 **`check_consistency.py` 计数口径 bug 未修**：自报人数（11）≠ 实际打印组数（6），而行数/名单两项比对正常 → 疑为把其它判定也并入同一计数器，需修（否则「漂移几人」不可信）。
+- 🆕 **日增提交带入临时文件**：`96417f4` 含 `data/.batch_daily.bak_1209`（983 行）与 `data/.sel_today_1209.json`（531 行），`git check-ignore` 无匹配 = 未被 `.gitignore` 覆盖 → 是否 `git rm --cached` + 补 ignore 规则待拍板（`data/batch_nov_backfill.json.bak_*` 5 个历史备份同样在库内）。
+- 承接：Silvia Suryodaya / Elizabeth April / Rosicrucian 及 3 位未查者下轮补；Polny 12/13 到期后按 hit/miss/unclear 判定；Russell Targ（2026-11-16 逝）/ Larry Dossey（2026-08-25 逝）在世状态待拍板；Dent「黄金 1000 美元」summary 措辞 + `quote_en`；日增播报模板固定句「共 20 人」与实际每轮 10 人不符（本轮仍在，并叠加「未新增 5 人 vs 6 个名字」计数错）。
