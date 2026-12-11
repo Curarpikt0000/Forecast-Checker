@@ -1964,3 +1964,34 @@
 - 🆕 **`check_consistency.py` 计数口径 bug 未修**：自报人数（11）≠ 实际打印组数（6），而行数/名单两项比对正常 → 疑为把其它判定也并入同一计数器，需修（否则「漂移几人」不可信）。
 - 🆕 **日增提交带入临时文件**：`96417f4` 含 `data/.batch_daily.bak_1209`（983 行）与 `data/.sel_today_1209.json`（531 行），`git check-ignore` 无匹配 = 未被 `.gitignore` 覆盖 → 是否 `git rm --cached` + 补 ignore 规则待拍板（`data/batch_nov_backfill.json.bak_*` 5 个历史备份同样在库内）。
 - 承接：Silvia Suryodaya / Elizabeth April / Rosicrucian 及 3 位未查者下轮补；Polny 12/13 到期后按 hit/miss/unclear 判定；Russell Targ（2026-11-16 逝）/ Larry Dossey（2026-08-25 逝）在世状态待拍板；Dent「黄金 1000 美元」summary 措辞 + `quote_en`；日增播报模板固定句「共 20 人」与实际每轮 10 人不符（本轮仍在，并叠加「未新增 5 人 vs 6 个名字」计数错）。
+
+## 2026-12-10
+
+> 窗口 = 2026-12-10 02:05 → 2026-12-11 02:05 JST（epoch 1796835900–1796922300）。证据：`state.db` 只读实查（窗口 1,166 条消息：user 22 / assistant 537 / tool 607）、`cron/executions.db`（拷贝 `scratch/ex_fc_1211.db`）、`cron/jobs.json`、`check_totals.py` / `check_consistency.py` 实跑、`git show --stat`、本地与公网 md5（urllib 带 Cache-Control 实时抓取）。
+
+### 决策
+- 无用户新决策、无纠正：窗口内 22 条 user 消息中 17 条为 cron prompt，余 5 条（去重后仅 2 条唯一输入「我们的这个page还在更新吗我怎么觉得周报都是3个月前的」「补」+ 1 条 compaction 摘要）全部属 AtN 周报回填；本项目专有串（Forecast / 灵媒 / 预言 / 遥视 / 出体 / Bashar / Anko / Silvia / Alma / Gilliland / Polny / Dossey / Targ）在非 cron 消息上**命中 0** → 本项目零用户事务。
+- 12-10 日增 job 主动提出一项待拍板：建议把 `larry_dossey`（2026-08-25 逝）/ `russell_targ`（2026-11-16 逝）的 Notion「状态」由在世改已故，理由=两人每天仍占轮转名额；用户窗口内未回复 → **未执行任何 Notion 写入**。
+
+### 事实配置
+- SSOT **104 人 / 2340 条**（`check_totals.py` 实测 `104 2340`；窗口起点 104 / 2338 → **+2 条 / +0 人**）。
+- 游标 `data/.rotation_idx` = **16**（6 → 16，(6+10)%95）、`data/.backfill_idx` = **29** 未动。
+- 产物 md5 **`38d7c580d74f624b4c0378be1216e736`**（11,077,066 B）：根 `index.html` == `dashboard/index.html` == 公网 `curarpikt0000.github.io/Forecast-Checker/index.html`，本轮 urllib 实时抓取三者一致。
+- 提交 `d650dda chore: daily forecast update 2026-12-10`（12-10 13:21:53，6 文件）：两个 `index.html` 各 42 行、`data/backfill_full.json`、`data/daily_targets.json`、`data/.rotation_idx`、`docs/context-log.md` **+31 行**（= 12-09 补记分区由 12-10 02:05 归档写入、当日 13:21 日增一并提交，印证「归档只写不 push」）；**本轮提交未带入临时文件**（与 `96417f4` 带 `.batch_daily.bak_1209` / `.sel_today_1209.json` 不同）；`git status` 干净。
+- job 读数（`jobs.json` **71 total / 43 enabled**）：日增 `d52b5772ca65` enabled / `20 13 * * *` / last ok / repeat completed 13；归档 `cc58f813f15c` enabled / `5 2 * * *` / last ok / completed 12；二轮回填 `f20b4fda9df7` **enabled=False**、last error 停在 12-02（`repeat 4/4` 已跑满自停）。
+- 执行读数：日增 12-10 `13:20:02 → 13:24:34`（**4.5 min**，completed，delivery `delivered`）；归档 12-10 `02:05:02 → 02:06:51`（1.8 min，completed，delivery `suppressed`）；本轮归档 12-11 `02:05:02` claim（running）。窗口内 54 条 execution **全 completed、0 失败**。
+- 轮转切片实测（`daily_targets.json` 的 `targets` 共 **95** 位在世者，自 idx 6 起 10 人）：jeff_rense / james_gilliland / skip_atwater / larry_dossey / angela_thompson_smith / paul_h_smith / russell_targ / joseph_mcmoneagle / vigilant_citizen / brenda_denzler。
+
+### 进展
+- **12-10 13:20 日增跑完**：10 人全部过目，**新增 2 条 / 1 人**，指针 6 → 16：
+  - James Gilliland（美）×2 — 12/5《As You Wish Talk Radio》逐字稿：①断言选举舞弊证据即将公开，亚利桑那/加州/明尼苏达/纽约率先连锁变化、蓝州官员与 RINO 正被收押、关塔那摩已扩建可同审三场军事法庭、EBS 启动将以电视转播宣告「宪法共和国复归」；②听众问答中**公开否定** QAnon 圈「货币赎回（GCR）」叙事——津巴布韦元/伊拉克第纳尔/越南盾不存在一元换一元即时兑付，因一夜暴富会立刻引发经济崩塌与大规模离职。`date=2026-12`、`target` 空、`collected_on=2026-12-10`，两条同锚 bbsradio 逐字稿页。
+- 未新增 9 人及理由：Jeff Rense（12 月节目为嘉宾访谈、页面仅标题）、Vigilant Citizen（12/9 Gab 转发是 2022-06-21 旧文；12 月真新稿《经济学人》2027 封面解读早已入库）、Skip Atwater / Angela Thompson Smith / Paul H. Smith / Brenda Denzler（遥视圈常态无新内容）、larry_dossey / russell_targ（按已故处理并另行请示）、**joseph_mcmoneagle 在播报中未被提及**。
+- `check_consistency.py` 实跑（12-11 02:0x）：SSOT 104/2340 ✅、脱敏无污染 ✅、枚举白名单 ✅、本地两个 `index.html` 各 104 卡 / 2340 条 ✅、Notion 行数 104==104 ✅ 且名单双向一致 ✅、公网 104 卡 / 2340 条 == SSOT ✅；**唯一 FAIL 仍是 Notion「预言条数」漂移**：脚本自报「12 人」却只打印 6 组 —— Darryl Anka 4/5、James Gilliland 14/16、江学勤 45/46、Kushal Kumar 40/41、Jimena La Torre 52/53、Terry Nazon 45/46。James Gilliland 14/16 为**本期新入列**（= 12-10 新增 2 条未 PATCH）；上期打印组里的 Craig Hamilton-Parker 74/75、Sundeep Kochar 60/61 本期未出现在打印的 6 组内，但打印被截断，**不能据此认定已修复**。
+- 播报口径：本期写「转第 6–15 位、共 10 位在世者」，模板里的「共 20 人」错值已不再出现；但「其余 8 位」与实际 9 位不符、且 `joseph_mcmoneagle`（slice 内第 8 位）未被点名 → 计数/覆盖瑕疵第 3 期（12-07「6 vs 7 个名字」、12-09「5 vs 6 个名字」）。
+
+### 待办
+- **Notion「预言条数」漂移第 3 期**（12-08 自报 7/打印 6 → 12-09 11/6 → 12-10 12/6）：一次 `add_person_to_notion.py --update` 即可消红，仍待把这一步固化进 AGENTS 发布清单；本期新增漂移项 = Gilliland 14/16。
+- **`check_consistency.py` 计数口径 bug 未修**（自报人数 ≠ 打印组数，连续 3 期）→ 修前「漂移几人」不可信；修时应连带核对被截断未打印的 6 组，确认是否有历史滞后项自动消失。
+- **dossey / targ 在世状态待拍板**（12-10 日增正式提出，窗口内无回复）：两人按记录已故仍标在世、每天占轮转名额；授权后只用 `add_person_to_notion.py --update` 改这两行。
+- 🆕 **播报覆盖缺口**：`joseph_mcmoneagle` 落在 12-10 轮转切片内却未出现在播报任一档 → 下轮核对是「无新内容」还是漏查。
+- 承接：Silvia Suryodaya（idx 1）/ Elizabeth April（idx 2）/ Rosicrucian Order AMORC（idx 4）12-09 报「预算耗尽下轮补」，但三者已不在当前轮转窗口（12-10 为 idx 6–15）→ 需等下一圈或手动补；Polny 12/13 到期后按 hit/miss/unclear 判定；Dent「黄金 1000 美元」summary 措辞 + `quote_en`；库内 8 个备份文件（`.batch_daily.bak.20261206` / `.batch_daily.bak_1209` / `batch_nov_backfill.json.bak_*`）仍未 `git rm --cached`、未补 ignore。
