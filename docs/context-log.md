@@ -1995,3 +1995,48 @@
 - **dossey / targ 在世状态待拍板**（12-10 日增正式提出，窗口内无回复）：两人按记录已故仍标在世、每天占轮转名额；授权后只用 `add_person_to_notion.py --update` 改这两行。
 - 🆕 **播报覆盖缺口**：`joseph_mcmoneagle` 落在 12-10 轮转切片内却未出现在播报任一档 → 下轮核对是「无新内容」还是漏查。
 - 承接：Silvia Suryodaya（idx 1）/ Elizabeth April（idx 2）/ Rosicrucian Order AMORC（idx 4）12-09 报「预算耗尽下轮补」，但三者已不在当前轮转窗口（12-10 为 idx 6–15）→ 需等下一圈或手动补；Polny 12/13 到期后按 hit/miss/unclear 判定；Dent「黄金 1000 美元」summary 措辞 + `quote_en`；库内 8 个备份文件（`.batch_daily.bak.20261206` / `.batch_daily.bak_1209` / `batch_nov_backfill.json.bak_*`）仍未 `git rm --cached`、未补 ignore。
+
+## 2026-12-11
+
+> 窗口 = 2026-12-11 02:05 → 2026-12-12 02:05 JST。证据：`state.db` 只读实查（`immutable=1`：窗口内 11 个活跃会话 / 596 条消息 = user 11 / assistant 273 / tool 312）、`cron/executions.db`（拷贝 `scratch/ex_fc_1212.db` 后查）、`cron/jobs.json`、`check_totals.py` 实跑、12-11 日增会话内 `check_consistency.py` 的 tool 原文、`git show --stat f28abae`、本地两 `index.html` 与公网 urllib 带 cache-buster 实时 md5、项目目录 `os.walk` + `os.stat`。
+
+### 决策
+
+- 本项目窗口内**零用户事务**：11 个活跃会话里 9 个 `source='cron'`，2 个 telegram（`20260922_134442_5b832690` Economy-KOL、`20261006_153440_ea95e766` AtN）各仅 1 条真实输入（Danielle DiMartino Booth 访谈文本 / YouTube `1mDHHi398ig`「放入 ceo 那个 db」），均属他项目；本项目专有串（Forecast-Checker / 灵媒 / 预言家 / 遥视 / 出体 / 预言看板 / silvia / bashar / anko / Alma / `cc58f813f15c` / `d52b5772ca65` / build_dashboard / publish*.sh）在**非 cron 消息上命中 0**（user 与 assistant 皆 0）→ **无新决策、无纠正**。
+- 12-10 期挂起的两项请示（`larry_dossey` / `russell_targ` 在世→已故；备份文件 `git rm --cached`）本窗口**用户未回复** → 两项均未执行，继续挂待办（不擅自改 Notion、不擅自改 ignore）。
+
+### 事实配置（DB ID / API 端点 / 关键表）
+
+- SSOT **104 人 / 2345 条**（`check_totals.py` 实测输出 `104 2345`；窗口起点 104/2340 → **+5 条 / +0 人**）。
+- 游标 `data/.rotation_idx` **16 → 26**（10 人轮转，第 16–25 位：john_edward / julia_mossbridge / graham_nicholls / kyle_gray / tianduncaiju / ray_kurzweil / deborah_graham / william_buhlman / lyn_buchanan / hal_puthoff）；`data/.backfill_idx` 未动。
+- 产物 md5 **`8bb91e6262a57030cadb497279bf4c60`**（11,116,020 B）：本地 `index.html` == `dashboard/index.html` == 公网 `curarpikt0000.github.io/Forecast-Checker/index.html` 三者一致（本轮 urllib 带 `?cb=1212` 实抓）。
+- 提交 `f28abae chore: daily forecast update 2026-12-11`（12-11 13:21:54，8 文件 / +2162 −833）：两个 `index.html` 各 82 行、`data/backfill_full.json`、`data/batch_daily.json`、`data/daily_targets.json`、`data/.rotation_idx`、`docs/context-log.md` **+31 行**（= 12-10 分区由 12-11 02:05 归档写入、当日 13:21 日增一并提交，印证「归档只写不 push」）**＋两个临时文件**（见待办）；`git status` 干净。
+- job 读数（`jobs.json` **70 total / 43 enabled**；上期 71/43，−1 = 他项目一次性收尾 job 跑满后被移除）：日增 `d52b5772ca65` enabled / `20 13 * * *` / last ok / `repeat.completed=14` / streak 0；归档 `cc58f813f15c` enabled / `5 2 * * *` / last ok / completed 13 / streak 0 / `deliver=local`；二轮回填 `f20b4fda9df7` **enabled=False**、last error 仍停 12-02（`repeat 4/4` 已跑满自停，非用户停用）。
+- 执行读数：日增 12-11 `13:20:02 → 13:23:08`（**3.1 min**，completed，delivery delivered）；归档 12-11 `02:05:02 → 02:07:42`（**2.7 min**，completed）；本档 12-12 claim `02:05:00.50`（running）。**12-11 全天 44 条 execution 全 completed、0 failed / 0 unknown**。
+- 项目目录窗口内变动 **17 个文件**（`os.walk` 实测）：日增链路 `data/daily_targets.json` 13:20:08 → `data/.sel10_1211.json` 13:20:17 → `data/.batch_daily.bak.20261211` + `data/batch_daily.json` 13:21:37 → `data/.rotation_idx` 13:21:46 → `data/backfill_full.json` + 两个 `index.html` 13:21:53；另有 6 个 `scratch/*.py` 探针；`docs/context-log.md` mtime **12-11 02:07:36（192,921 B）= 上期归档自身**。`AGENTS.md` mtime 仍 **2026-11-28 19:59（8,797 B）**，本窗口未动。
+
+### 进展
+
+- **12-11 13:20 日增跑完**（第 16–25 位 10 人全部过目）：**新增 5 条 / 4 人**，指针 16 → 26：
+  - **Lyn Buchanan**（美）×2 — ①被问 2027 年前景直言「看不到好」，并重述 1998 年遥视：人为型自然灾害到 2040 年前将至少杀死全球 75% 人口（对照 Stephen Schwartz 同题遥视 60%），🎯2040；②遥视「四个非人类基地」位置：阿拉斯加 Mount Hayes、澳洲昆士兰 Mount Zeal、比利牛斯山、津巴布韦，称当年盲测一致且「建立了接触」。均 `date=2026-12`、`target` 未明/2040，各锚一源。
+  - **Julia Mossbridge**（美）— 清醒梦预知研究「弱但有鼓励性」：预注册资深评判 5 次判中 3 次、非资深仅 1 次，L3 / Ada / Nomic 等模型超 50% 随机水平（`noetic.org`，`date=2026-10`）。
+  - **Ray Kurzweil**（美）— 「计算质」终点论：一升计算质 ≈ 100 亿人的智能、此后无法再增，故人类必须走出地球（AI for Good 日内瓦峰会，🎯2045，`date=2026-09`）。
+  - **Deborah Graham**（美）— 给 2027 年定调「把日子摆正、释放」之年、2028 才是显化年，并称 2027 明显好过 2026（🎯2027-2028，`date=2026-11`）。
+- 未新增 6 人及理由：John Edward / Kyle Gray / Graham Nicholls / William Buhlman / Hal Puthoff / 天遁财局 本轮查无新预言 → **播报计数自洽（4 有料 + 6 无料 = 10，且 6 个名字与切片补齐）**；前两期「6 vs 7 / 5 vs 6 个名字」错位本轮未复现。
+- `check_consistency.py` 实跑（13:22:58，tool 原文）：SSOT 104/2345 ✅、本地两个 `index.html` 各 104 卡 / 2345 条 ✅、Notion 行数 104 == 104 ✅ 且名单双向一致 ✅、公网 104 卡 / 2345 条 == SSOT ✅；**唯一 FAIL = Notion「预言条数」漂移 16 人**：Darryl Anka 4/5、James Gilliland 14/16、Julia Mossbridge 6/7、Ray Kurzweil 10/11、Deborah Graham 10/11、Lyn Buchanan 6/8（后 4 位 = 本轮新增未 PATCH）→ 漂移人数 **12 → 16**（第 4 期，按纪律未动、未清库重写）。
+- 发布闭环：线上 md5 与本地两副本三者一致（`8bb91e62…`），CDN 二次请求命中 → 12-11 日增的发布属真实落地，非脚本自报。
+
+### 待办
+
+- **Notion「预言条数」漂移第 4 期、12 → 16 人**：一次 `add_person_to_notion.py --update` 可消红，仍待把该步固化进 AGENTS 发布清单（本轮新增 4 人：Mossbridge / Kurzweil / Graham / Buchanan）。
+- **`check_consistency.py` 计数口径 bug 第 4 期未修**：自报「16 人」而只打印 **6 组**（打印被截断）→ 修前「漂移几人」只能当**上界**读，未打印的 10 组无从核对。
+- 🆕 **日增提交第 3 次带入临时文件**：`f28abae` 含 `data/.batch_daily.bak.20261211`（1,083 行）与 `data/.sel10_1211.json`（148 行），`git check-ignore` rc=1 无任何匹配 = 未被忽略；连同 1206 / 1209 两批与 `batch_nov_backfill.json.bak_*` 6 个，库内此类文件已 **12 个**（上期记 8 个）→ `git rm --cached` + 补 **glob 型** ignore 规则（文件名带日期，固定名规则覆盖不了）待拍板。
+- **dossey / targ 在世状态待拍板**（12-10 起，本窗口仍无回复）：两人按记录已故仍标在世、每天占轮转名额；授权后只用 `add_person_to_notion.py --update` 改这两行。
+- 承接（本轮均无法核）：`joseph_mcmoneagle` 覆盖缺口 —— 12-11 切片为 idx 16–25，他不在窗口内，需等下一圈；Silvia Suryodaya（idx 1）/ Elizabeth April（idx 2）/ Rosicrucian（idx 4）的「预算耗尽下轮补」同样需等下一圈或手动补；Polny 12/13 到期后按 hit/miss/unclear 判定；Dent「黄金 1000 美元」summary 措辞 + `quote_en`。
+
+### 关键历史教训
+
+- **归档口径以「窗口起始日」命名分区，不是写入日**（复核）：本档写于 12-12 02:05，但分区名与 header 一律按窗口起点 = `## 2026-12-11`；沿用此惯例才能与 `## 2026-12-10`（写于 12-11 02:05）连续对齐，避免出现看似缺一天的时间轴空洞。
+- **「零用户事务」的判据要两段：先按 `sessions.source` 剔 cron 整档，再在剩余 user 消息上去专有串计数**：本窗口 596 条消息看似热闹，剔 cron 后真实用户输入仅 2 条（且全属他项目），本项目专有串命中 0 —— 只报「消息很多」或只数 cron trigger 都会得出相反结论。
+- **临时文件污染 git 是逐期复发且文件名带日期**：1206 / 1209 / 1211 三批同款（`.batch_daily.bak.<日期>` + `.sel*_<日期>.json`），`git check-ignore` 对固定名规则返回 rc=1 → 修 ignore 必须用 **glob 模式**（如 `data/.batch_daily.bak*`、`data/.sel*.json`），否则每期补一条也追不上。
+- **一致性脚本的「人数」自报与打印条数不一致时，先按上界读，不要据此判断趋势**：本期自报 16 人 / 打印 6 组，与 12-08（7/6）、12-09（11/6）、12-10（12/6）同型 → 连续 4 期；趋势（12→16）可信的前提是同一脚本口径未变，而「还有谁在漂移」当前不可知。

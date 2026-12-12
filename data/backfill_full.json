@@ -1,9 +1,9 @@
 {
  "_comment": "【自动生成，勿手工编辑】本文件由 scripts/merge_backfill.py 从 data/ 下的源文件按白名单重建。新增数据必须建源文件并挂进脚本白名单（_NEW_PEOPLE_FILES 或 batch 列表），直接编辑本文件会在下次运行时被静默覆盖。真实可追溯每条锚source_url, 绝不编造。",
  "_generated_by": "scripts/merge_backfill.py",
- "_last_updated": "2026-12-11",
+ "_last_updated": "2026-12-12",
  "_total_people": 104,
- "_total_predictions": 2345,
+ "_total_predictions": 2349,
  "_topic_domains": [
   "金融经济",
   "地缘军事",
@@ -26442,6 +26442,134 @@
    "rating_tooltip": "未评级（10 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
+   "id": "dean_radin",
+   "display_name": "Dean Radin",
+   "person_type": "预知研究",
+   "region": "美国",
+   "alive": true,
+   "primary_domains": [
+    "科学意识"
+   ],
+   "predictions": [
+    {
+     "summary": "全球随机数网络在跨年午夜出现统计显著偏离(p=4.8e-7), 支持集体心念影响物质",
+     "date": "2025-12",
+     "domain": "科学意识",
+     "source_url": "https://noetic.org/publication/new-years-eve-as-a-case-study-in-experimental-metaphysics-exploring-global-consciousness-in-random-physical-systems/",
+     "collected_on": "2026-08-18",
+     "detail": "论文 Radin, D. (2025) 《New Year's Eve as a Case Study in Experimental Metaphysics: Exploring Global Consciousness in Random Physical Systems》，发表于 Journal of Scientific Exploration 第39卷第4期第393–406页，DOI 10.31275/20253635。研究用 Global Consciousness Project 全球电子真随机数发生器网络1998至2025年数据，按各时区跨年午夜分别检验。分析手段包括均值漂移、熵变、混沌吸引子、分形维数与主成分分析（PCA），结果显示午夜时刻或其前后数分钟内出现统计显著偏离，PCA 分析 p = 4.8 × 10⁻⁷，对照为一年中其他各天的午夜转换点及随机置换检验。论文并称人口更多的时区偏离幅度更大，暗示效应量与「参与集体专注的心智数量」相关；作者认为随机数发生器的设计已排除环境假象等常规解释。",
+     "target_year": 2025,
+     "verified": "unclear",
+     "verdict_reason": "论文确于2025年12月18日刊于《Journal of Scientific Exploration》39卷4期，报告跨年午夜各时区GCP随机数网络出现小而一致的偏离随机性现象。但这是研究者自报的统计结果，非对未来事件的预测；「集体心念影响物质」的因果解释未获独立复现或主流物理学界接受，无法客观判定为应验或落空。",
+     "verdict_source": "https://journalofscientificexploration.org/index.php/jse/article/download/3635/2491"
+    },
+    {
+     "summary": "光学干涉仪检验冯诺依曼-维格纳意识坍缩理论",
+     "date": "2025-02-20",
+     "domain": "科学意识",
+     "source_url": "https://noetic.org/publication/observer-influence-on-quantum-interference-testing-the-von-neumann-wigner-consciousness-collapse-theory/",
+     "collected_on": "2026-08-18",
+     "detail": "论文 Radin, D.（2025年2月20日）《Observer influence on quantum interference: Testing the von Neumann–Wigner consciousness-collapse theory》，刊于 Physics Essays 第38卷第64–80页，DOI 10.4006/0836-1398-38.1.64。全球招募47名有专注力训练经验的受试者，各自获发一台定制光学干涉装置，按预先指派的场次比较「观察」与「不观察」干涉图样某区域反馈信号时的照度差异，同时记录另一从未被观察的区域作为对照，并加入环境传感器与照度数据实时加密以保数据完整。合并全部数据后，三项预注册假设均未获支持；仅在其中一项上，被选为「外向型专注」的受试者在降低干涉方面显著优于「内向型专注」者（p = 0.008）。探索性分析发现观察期间干涉呈渐进下降（p 极小），而无观察期趋势无差异（p = 0.77），无观察者的对照数据一律不显著。",
+     "target_year": 2025,
+     "verified": "unclear",
+     "verdict_reason": "论文属实：Radin，《Physics Essays》38卷1期64–80页，2025年3月，47名受试者用定制干涉仪比较「观察／不观察」条件。但条目本身只是研究项目描述而非可验证的未来预测，且意识坍缩效应无独立复现、期刊在主流物理学界评价存疑，不具备客观判据。",
+     "verdict_source": "https://www.ingentaconnect.com/contentone/pe/pe/2025/00000038/00000001/art00009"
+    },
+    {
+     "summary": "瑜伽练习者预知能力实验(4项预注册), 未达显著(诚实阴性结果)",
+     "date": "2025",
+     "domain": "科学意识",
+     "source_url": "https://noetic.org/publication/experimental-investigation-of-precognition-in-yoga-practitioners/",
+     "collected_on": "2026-08-18",
+     "detail": "论文《Experimental Investigation of Precognition in Yoga Practitioners》，第一作者 Alibalaei, H.，Radin 为共同作者，2025年发表于 Journal of the Society for Psychical Research 第89卷第1期第1–23页。研究在新冠封控期间线上进行，包含三项强迫选择式预知实验与一项问卷研究：短期瑜伽课程前后测（N = 104）、冥想干预前后测（N = 103）、低瑜伽经验与高瑜伽经验学员的一次性对比（N = 164），以及预知成绩与性别、年龄、教育程度和童年异常体验报告的相关分析（N = 245）。测量工具含 Gunas Scale、正念注意觉知量表（MAAS）与神秘体验量表（M-scale），假设已在 Open Science Framework 预注册。结果显示所有实验结果均未达统计显著，人口学变量与问卷分数亦无显著关联；仅事后分析在三项实验中都出现 psi-missing 迹象。作者建议后续改研究报告「无时间感」的资深冥想者。",
+     "target_year": 2025,
+     "verified": "unclear",
+     "verdict_reason": "该条记载的是一项已完成研究的阴性结果（四项预注册实验未达统计显著），本身不是对未来的预言，没有可供比对的现实事件或时间窗。作为研究诚信记录可以采信，但在应验判定框架下无对象可核验。"
+    },
+    {
+     "summary": "隔离水杯间pH超额相关效应独立复现",
+     "date": "2025",
+     "domain": "科学意识",
+     "source_url": "https://www.deanradin.com/publications",
+     "collected_on": "2026-08-18",
+     "detail": "论文 Radin, D. (2025)《Independent Replication of an 'Excess Correlation' Effect in pH between Isolated Beakers of Water》，刊于 Journal of Biophysical Chemistry 第16卷第2期第15–29页，DOI 10.4236/jbpc.2025.162002，由 Bial Foundation 资助。此前该效应仅由劳伦森大学 Persinger 实验室单一来源报告，从无独立复现。实验用直径25.4厘米、绕225圈16号铜线的塑料环形线圈（halo）产生约20 nT 脉冲磁场，水杯相隔1米、6米或10米；向「本地」杯加入醋酸，同时以分辨率0.001 pH 的 Atlas Scientific Gen3 传感器按1 Hz 监测隔离的「远端」杯。基于50次实验与对照运行的线性混合效应模型加偏差校正加速（BCa）自助法，摘要原文称观察到「a statistically significant (p < 0.0005) but small magnitude pH shift (+0.004) toward alkalinity」，即远端杯在预测的刺激阶段出现幅度极小但显著的偏碱漂移。",
+     "target_year": 2025,
+     "verified": "unclear",
+     "verdict_reason": "论文确已发表于《Journal of Biophysical Chemistry》16卷2期15–29页（DOI 10.4236/jbpc.2025.162002）。但这属实验室结果报告而非预测；该「超额相关」效应此前仅Persinger实验室单源报告，此次复现同样未经第三方独立验证，主流化学界无采信，无法作应验判定。"
+    },
+    {
+     "summary": "磁刺激水杯间pH超额相关预注册复现(续作)",
+     "date": "2026",
+     "domain": "科学意识",
+     "source_url": "https://www.deanradin.com/publications",
+     "collected_on": "2026-08-18",
+     "detail": "论文 Radin, D. & Brinsmead, E. (2026)《Excess Correlation in pH between Magnetically Stimulated Beakers of Water: A Preregistered Replication》，刊于 Journal of Biophysical Chemistry 第17卷第2期第15–27页，DOI 10.4236/jbpc.2026.172002，预注册于 osf.io/nt76h，Bial Foundation 资助。相较2025年先导研究，本次改为 Arduino 全自动装置以排除实验者影响，换到另一实验室并由非第一作者的研究助理执行，且加入设备与流程完全相同的 sham 对照。设计为100次预定运行（50次实验、50次 sham 交错），用本地、远端、控制三只40毫升玻璃烧杯相隔约一米，主因变量为远端与控制杯 pH 之差在事件前后各120秒窗口的变化 ΔD。结果：实验组 ΔpH = +0.0034，sham 组 −0.0007（p = 0.53），组间差 +0.0041，单尾置换检验（20000次）p = 0.005，与先导研究 +0.004 一致。",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "自我报告灵异体验的基因组关联研究",
+     "date": "2026",
+     "domain": "科学意识",
+     "source_url": "https://www.deanradin.com/publications",
+     "collected_on": "2026-08-18",
+     "detail": "论文 Wahbeh, H., Delorme, A., Cannard, C., Rossner, R., Yount, G., Radin, D. (2026)《Genomic correlates of self-reported psychic experiences: An exploratory analysis》，发表于 EXPLORE，DOI 10.1016/j.explore.2026.103416。研究招募102名有过至少一次灵异体验、且拥有消费级基因检测数据的英语成年人，问卷测量灵异体验、超自然信念、心理健康与人格，基因微阵列原始文件经标准化与质控后用随机森林分类器区分灵异体验得分高低两组，特征重要性以基于置换的袋外误差评估，p 值来自200000次随机置换并做 FDR 校正。样本以美国受过教育的白人女性为主，多数人首次体验发生在24岁之前，82% 报告有家人也有类似体验。基因组分析找出212个与灵异体验得分显著关联的单核苷酸多态性（FDR < 0.05），最强关联为 rs10410488，对应 ARHGEF18 基因（参与钙依赖性树突生长）；其余显著位点涉及钙信号、脑结构、微管动力学、雌激素与视黄酸通路。作者强调结果为探索性、属初步发现。",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "2026年论文：线上初筛1014人后复测前50名，结论支持psi能力集中于极少数个体",
+     "detail": "据 Psi Encyclopedia 对他的学术条目整理，Radin 与 Delorme、Wahbeh 在 2026 年发表的论文做了一次大规模线上筛选：样本 n=1,014 先接受强制选择类透视任务，取分数最高的 50 人，再邀请他们在受控条件下复测，检验结果能否重复。报道称结果广义上支持「psi 能力集中在人口中很窄的一部分」，即少数个体能持续表现出效应，而非人群普遍具有。该条目把它与他 2026 年的「psi 基因」基因组关联研究（212 个显著 SNP）并列为两条独立线索，并提示这些仍是探索性研究，未构成学界共识。",
+     "date": "2026",
+     "target_date": "",
+     "domain": "科学意识",
+     "source_url": "https://psi-encyclopedia.spr.ac.uk/articles/dean-radin",
+     "quote": "",
+     "quote_en": "",
+     "collected_on": "2026-11-29",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "预注册大规模透视测试（逾2500万次试验）结论：群体命中符合随机，「高分者」效应主要由选择性停止等行为因素解释。",
+     "detail": "2026年6月发表于《Journal of Anomalistics》26(1): 146-176，与 Wahbeh、Kriegsman、Glick、Delorme 合作。分析网页强制选择（forced-choice）透视任务的逾2500万次试验：在四个预设试验长度（5/10/25/100）上，总体表现符合随机预期。可选停止的试验则出现系统性波动——1-3次的短程高于随机后回落，11-19次跌到随机以下，20次起每逢第5个长度出现高于随机的尖峰，80次以上衰减；蒙特卡洛模拟显示这些模式大部分落在「仅靠选择性停止行为」的零假设包络内。预注册的 FDR 校正标准下没有任何用户通过，事后才把2.64%（1235人）超出未校正随机水平者划为「高分者」再作探索；最一致的命中预测因子是选择性停止，效应量接近零（Cohen's d 近0）。作者自评：群体层面结果主要反映行为学动力学，而非 psi 信号，并强调预注册+基准模拟是区分行为伪迹与真信号的必需手段。",
+     "date": "2026-06",
+     "target_date": "",
+     "domain": "科学意识",
+     "source_url": "https://doi.org/10.23793/zfa.2026.146",
+     "quote_en": "The results suggest that group-level outcomes primarily reflect optional-stopping and related behavioral dynamics, whereas top-performer analyses surface more nuanced, but small, context-dependent associations between belief, experience, and behavior.",
+     "collected_on": "2026-12-12",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "预注册复现：预言 2000-2018 探索库里的「高命中靶标」在 2021-2025 独立数据中命中率仍显著高于「低命中靶标」。",
+     "detail": "OSF 预注册（2026年1月1日，doi 10.17605/osf.io/7sn9h），题为《Replication of \"Bright\" vs. \"Dark\" Target Effects in an Online Remote Viewing Experiment Using Siamese Neural Network Analysis》，作者 Dean Radin（美国灵学研究院 IONS）。设计：先用 2000-2018 共19年 gotpsi.org 在线遥视数据，按语义百分位把靶标分成 bright（高命中）与 dark（低命中）两类并冻结分类；再用 2021 年1月至约2025年7月、约4万次试验的独立数据检验同一批靶标是否仍呈显著差异（不做任何剔除）。分析者对确认期数据的百分位评分设盲，分类与分析代码在分析前锁定；主指标是参与者描述与靶标图像的语义相似度百分位（FastText 嵌入 + 余弦相似度）。若成立，说明「靶标本身可被命中的程度」是稳定属性，而非实验者或分析偏差；也是他首次用孪生神经网络把靶标效应做成可证伪的前瞻检验。",
+     "date": "2026-01",
+     "target_date": "2026",
+     "domain": "科学意识",
+     "source_url": "https://doi.org/10.17605/osf.io/7sn9h",
+     "quote_en": "This preregistration predicts that remote viewing targets identified as \"bright\" (high hit rate) vs. \"dark\" (low hit rate) in a 19-year exploratory database (2000-2018) will show significantly different performance in a 5-year confirmatory replication (2021-2025).",
+     "collected_on": "2026-12-12",
+     "target_year": 2026,
+     "verified": "pending"
+    }
+   ],
+   "official_url": "https://www.deanradin.com/publications",
+   "bio": "IONS首席科学家, 研究预感/预知, 著《The Conscious Universe》",
+   "hit": 0,
+   "miss": 0,
+   "hit_rate": null,
+   "rating": 1,
+   "judged": 0,
+   "pending": 9,
+   "total_predictions": 9,
+   "wilson_lb": 0.0,
+   "rating_provisional": true,
+   "rating_pct": null,
+   "rating_tooltip": "未评级（9 条预言尚无到期判定）·当前星级仅反映数据量"
+  },
+  {
    "id": "tyler_henry",
    "display_name": "Tyler Henry",
    "person_type": "灵媒通灵",
@@ -27436,6 +27564,119 @@
    "rating_tooltip": "未评级（8 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
+   "id": "igor_sibaldi",
+   "display_name": "Igor Sibaldi",
+   "person_type": "灵媒通灵",
+   "region": "意大利",
+   "alive": true,
+   "official_url": "https://www.igorsibaldi.com/",
+   "primary_domains": [
+    "灵性个人",
+    "科学意识"
+   ],
+   "predictions": [
+    {
+     "summary": "宣称当下是诺亚的时代,类似大洪水前夜的文明转折点,人类需精神方舟以幸存",
+     "date": "2025-01-16",
+     "domain": "灵性个人",
+     "source_url": "https://oubliettemagazine.com/2025/01/16/trilogia-dellinfinito-di-igor-sibaldi-la-nostra-e-unepoca-di-noe/",
+     "collected_on": "2026-08-18",
+     "detail": "出处为意大利文学刊物 Oubliette Magazine 2025年1月16日刊发的书评,标题直接以问句形式提出「la nostra è un'epoca di Noè?」(我们身处诺亚的时代吗?),评的是 Sibaldi 2024年由 Spazio Interiore 出版的《Trilogia dell'Infinito》(无限三部曲),全书分《你个人的彼岸》《论无限》《神的书写》三章。书中核心论据是对「有限/无限」的重新界定:「finito 指一切以某种方式被切割、与其所属整体分离之物;infinito 则适用于未与其余一切分离者」,并以神经学比喻——只用左半球时人处于有限维度,把意识活动扩展到右半球才成为无限。书评把 Sibaldi 定位为主动走出体制的人:他自2000年前后放下受尊敬的西欧文学译者生涯,转向古代天使学与从希伯来文重译圣经,承担「重建哲学与神秘学古老结合」的时代转折,代价是彻底的媒体沉默。",
+     "target_year": 2025,
+     "verified": "unclear",
+     "verdict_reason": "该说法出自2025年1月16日Oubliette Magazine对其《Trilogia dell'Infinito》的书评，属对时代性质的隐喻式定性（「诺亚的时代」「精神方舟」），既未指名事件、地点，也无量级与时间窗，2025年内没有任何可与「大洪水前夜」对应或证伪的客观事件门槛。表述不可操作化，判为无法验证。",
+     "verdict_source": "https://oubliettemagazine.com/2025/01/16/trilogia-dellinfinito-di-igor-sibaldi-la-nostra-e-unepoca-di-noe/"
+    },
+    {
+     "summary": "论断人类正在分化为两个物种,指意识/精神演化层面人群走向两种存在方式",
+     "date": "2026-04-22",
+     "domain": "灵性个人",
+     "source_url": "https://www.youtube.com/watch?v=QWq2eZzp9ts",
+     "collected_on": "2026-08-18",
+     "detail": "YouTube 访谈,标题为「L'UMANITÀ SI STA DIVIDENDO IN DUE SPECIE? Quello che sta succedendo è già iniziato」(人类正在分裂为两个物种吗?正在发生的事已经开始),场合是 Sibaldi 重返米兰心理动力学研究所 ISPA,与一位女性访谈者对谈,他自述在该机构活动了22年,起点是1997至98年刚写完《Maestri invisibili》之时。分化的论据落在两组概念上:「灵魂 anima 是过去时态的同一性原则」——把人从婴儿、4岁、9岁到30岁串起来的连贯性,所以宗教在末日审判时呈上的是灵魂;「精神 spirito 是未来时态的同一性原则,是你还不是、但可能成为的东西」,即潜能。他判断当代灵性已进入退潮期,被一种「尚无名字」的东西取代:手机与电脑打开物质之外的维度,整形外科把人带到身体界限之外,严格节食即古人所谓苦修——但垂直的超越维度已坍塌,留下的天使只是「纯粹的民俗」。",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "提出未来并不存在的论断,将未来描述为尚不存在的空间迫使人重新发现创造力",
+     "date": "2026-04-15",
+     "domain": "科学意识",
+     "source_url": "https://www.youtube.com/watch?v=sbgHiO8j97U",
+     "collected_on": "2026-08-18",
+     "detail": "YouTube 视频标题为「il futuro non esiste e questa verità ti obbliga a cambiare」(未来不存在,而这个真相迫使你改变),内容为对谈,注明录制于2020年11月3日新冠疫情期间,对话方是一家教练培训学校的负责人。核心引语:「新的东西不存在。当你动身走向一个新的未来时,未来还不在那里,是你造出它的」;「从『我想要别的东西』开始,一个人就被迫去创造,因为他要去哪里呢?那里还什么都没有。」他把起点称作 password——「认真对待自己的不满足」。论据来自他所谓的「文化物种形成 speciazione」,分异域型(如移民赴美、摩西)与同域型(如耶稣、俄罗斯新富)两类,并以俄国为案例:1980年苏联还像「健康的恐龙」,十年后约10%的人选择不迁移而改变心智与创业层级,与其余90%形成两个人口。他又以梵高「放弃得太早」说明先行者可能不遇其时。",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "在新书《Vuoi?》访谈中断言：读者一旦弄懂「真正的想要」，会当场看见一个「完全不同、非常巨大的未来」并可随时取用",
+     "detail": "2026年5月，Sibaldi在意大利RTL 102.5电台图书栏目介绍Mondadori新书《Vuoi?（你要吗？）》。他说：「读这本书的人会突然发现一个不同的、非常巨大的未来，此后它将永远留在他手边。」他把人分为「volere真正地要」与「non volere凑合、让步、等别人许可」两种状态，断言只要这样想要几秒钟就会产生实际后果——问题突然有解、目标出现、改变变得可能、会坠入爱河。依据是他对volere本质的发现与三十余年读经及深层心理学研究，非通灵。出处：电台图书访谈文章，记者Dario Vanacore。",
+     "date": "2026-05",
+     "target_year": 2026,
+     "domain": "灵性个人",
+     "source_url": "https://rtl.it/notizie/articoli/vuoi-quando-la-normalita-s-illumina-di-genialita-igor-sibaldi-ci-introduce-alle-riflessioni-contenute-nel-suo-libro/",
+     "collected_on": "2026-08-24",
+     "verified": "pending"
+    },
+    {
+     "summary": "预言一次仅持续数秒的「意志行为」不仅能改变未来、还能改变一个人看待自己过去的方式，并点名三大隐形枷锁",
+     "detail": "2026年6月27日Vivere Fano专访中，Sibaldi谈巡演talk《VUOI? 如何得到比你期待的更多》。他断言：「只需一次意志行为，哪怕只持续几秒，就会发现全新的可能性和早已遗忘的天赋」，并称这同时改写未来与对过去的看法。他点名三种隐形枷锁：①罪恶感（认定自己不配）②PENSIERO DI GRUPPO群体思维（怕被批评）③「悄悄急着变老」的厌世感。依据为词源学与深层心理学（desiderare源自拉丁SIDERARE「读懂星辰影响」）。出处：地方报纸文字专访，文末列7月Rimini、Reggio Emilia等巡演场次。",
+     "date": "2026-06-27",
+     "target_year": 2026,
+     "domain": "灵性个人",
+     "source_url": "https://www.viverefano.it/2026/06/27/intervista-a-igor-sibaldi-vuoi-il-talk-che-porta-in-scena-il-coraggio-di-scegliere/113177/",
+     "collected_on": "2026-08-24",
+     "verified": "pending"
+    },
+    {
+     "summary": "在维罗纳新剧场演讲中主张「欲望」将成为个人与集体演化的工具，宣称单纯「渴望」的时代已不够用",
+     "detail": "2026年5月12日晚21点，Sibaldi在维罗纳Teatro Nuovo演出talk《Vuoi? – Come ottenere più di quello che ti aspetti》。当地媒体VeronaOggi报道其核心命题：「volere永远是发现自己、并为之惊叹」，据此断言欲望将从私人情绪转化为「个人与集体演化的工具」，面向「感到光是渴望已经不够」的人群。这是关于社会心理走向的规范性预测而非通灵预言，依据为其哲学神学论证与三十年演讲经验。出处：地方新闻网站演出预告，含时间地点票务。",
+     "date": "2026-05-12",
+     "target_year": 2026,
+     "domain": "灵性个人",
+     "source_url": "https://www.veronaoggi.it/cronaca/igor-sibaldi-teatro-nuovo-verona-vuoi-eventi-spettacolo-stasera-12-maggio-2026/",
+     "collected_on": "2026-08-24",
+     "verified": "pending"
+    },
+    {
+     "summary": "称当代气候、经济与地缘危机背后是更深的「去人化」危机，技术不是首要威胁，丧失人性才是。",
+     "detail": "2026年11月19日做客意大利广播节目《Il Volo del Mattino》（主持人 Fabio Volo），Sibaldi 把当下气候、经济、地缘三重危机归结到一个更底层的判断：真正在发生的是人的「去人化」（dehumanization），而不是技术失控。他明确否定「技术是首要危险」的说法——机器只是放大器，危险来自人先把自己变成可被处理的对象。节目分四段：去人化背后的现代危机、历史如何透过圣经符号重演、建构内在语言、收尾。出处形态为播客节目页（含分段音频与要点摘要），不是长文。",
+     "date": "2026-11",
+     "target_date": "",
+     "domain": "灵性个人",
+     "source_url": "https://share.snipd.com/episode/fc45a745-9c89-4a43-ab72-1204ffe63bf4",
+     "quote_en": "",
+     "collected_on": "2026-12-12",
+     "target_year": 2026,
+     "verified": "pending"
+    },
+    {
+     "summary": "主张当代危机是圣经符号的循环重演（巴别塔、诺亚方舟），解法是建立植根真实经验的「内在语言」以抵抗传染性观念。",
+     "detail": "同一期节目中，Sibaldi 与主持人把当前局面与巴别塔、诺亚方舟两则圣经叙事对照，视其为「集体困难时期的循环符号」——人类反复碰到同一类结构性困局，只是换了一副时代外衣（语言不通、系统过载、洪水式的清算）。他给出的解法不是政策或技术方案，而是要求每个人建立一套以真实经验为根的私人「内在语言」，用来识别并抵抗在社会中传染的观念病毒，从而改变人面对反复出现的同类挑战时的反应方式。这套说法延续他《隐形教师》以来「心智中有一块时间不存在之地」的框架，把预言式的历史判断落到个人可操作层面。",
+     "date": "2026-11",
+     "target_date": "",
+     "domain": "灵性个人",
+     "source_url": "https://share.snipd.com/episode/fc45a745-9c89-4a43-ab72-1204ffe63bf4",
+     "quote_en": "",
+     "collected_on": "2026-12-12",
+     "target_year": 2026,
+     "verified": "pending"
+    }
+   ],
+   "note": "公开发言多为灵性/意识层面时代性论断,非带时间可证伪的event预测",
+   "bio": "意大利畅销灵性作家与演讲者",
+   "hit": 0,
+   "miss": 0,
+   "hit_rate": null,
+   "rating": 1,
+   "judged": 0,
+   "pending": 8,
+   "total_predictions": 8,
+   "wilson_lb": 0.0,
+   "rating_provisional": true,
+   "rating_pct": null,
+   "rating_tooltip": "未评级（8 条预言尚无到期判定）·当前星级仅反映数据量"
+  },
+  {
    "id": "stanley_krippner",
    "display_name": "Stanley Krippner",
    "person_type": "预知研究",
@@ -27552,110 +27793,6 @@
    "rating_provisional": true,
    "rating_pct": null,
    "rating_tooltip": "未评级（8 条预言尚无到期判定）·当前星级仅反映数据量"
-  },
-  {
-   "id": "dean_radin",
-   "display_name": "Dean Radin",
-   "person_type": "预知研究",
-   "region": "美国",
-   "alive": true,
-   "primary_domains": [
-    "科学意识"
-   ],
-   "predictions": [
-    {
-     "summary": "全球随机数网络在跨年午夜出现统计显著偏离(p=4.8e-7), 支持集体心念影响物质",
-     "date": "2025-12",
-     "domain": "科学意识",
-     "source_url": "https://noetic.org/publication/new-years-eve-as-a-case-study-in-experimental-metaphysics-exploring-global-consciousness-in-random-physical-systems/",
-     "collected_on": "2026-08-18",
-     "detail": "论文 Radin, D. (2025) 《New Year's Eve as a Case Study in Experimental Metaphysics: Exploring Global Consciousness in Random Physical Systems》，发表于 Journal of Scientific Exploration 第39卷第4期第393–406页，DOI 10.31275/20253635。研究用 Global Consciousness Project 全球电子真随机数发生器网络1998至2025年数据，按各时区跨年午夜分别检验。分析手段包括均值漂移、熵变、混沌吸引子、分形维数与主成分分析（PCA），结果显示午夜时刻或其前后数分钟内出现统计显著偏离，PCA 分析 p = 4.8 × 10⁻⁷，对照为一年中其他各天的午夜转换点及随机置换检验。论文并称人口更多的时区偏离幅度更大，暗示效应量与「参与集体专注的心智数量」相关；作者认为随机数发生器的设计已排除环境假象等常规解释。",
-     "target_year": 2025,
-     "verified": "unclear",
-     "verdict_reason": "论文确于2025年12月18日刊于《Journal of Scientific Exploration》39卷4期，报告跨年午夜各时区GCP随机数网络出现小而一致的偏离随机性现象。但这是研究者自报的统计结果，非对未来事件的预测；「集体心念影响物质」的因果解释未获独立复现或主流物理学界接受，无法客观判定为应验或落空。",
-     "verdict_source": "https://journalofscientificexploration.org/index.php/jse/article/download/3635/2491"
-    },
-    {
-     "summary": "光学干涉仪检验冯诺依曼-维格纳意识坍缩理论",
-     "date": "2025-02-20",
-     "domain": "科学意识",
-     "source_url": "https://noetic.org/publication/observer-influence-on-quantum-interference-testing-the-von-neumann-wigner-consciousness-collapse-theory/",
-     "collected_on": "2026-08-18",
-     "detail": "论文 Radin, D.（2025年2月20日）《Observer influence on quantum interference: Testing the von Neumann–Wigner consciousness-collapse theory》，刊于 Physics Essays 第38卷第64–80页，DOI 10.4006/0836-1398-38.1.64。全球招募47名有专注力训练经验的受试者，各自获发一台定制光学干涉装置，按预先指派的场次比较「观察」与「不观察」干涉图样某区域反馈信号时的照度差异，同时记录另一从未被观察的区域作为对照，并加入环境传感器与照度数据实时加密以保数据完整。合并全部数据后，三项预注册假设均未获支持；仅在其中一项上，被选为「外向型专注」的受试者在降低干涉方面显著优于「内向型专注」者（p = 0.008）。探索性分析发现观察期间干涉呈渐进下降（p 极小），而无观察期趋势无差异（p = 0.77），无观察者的对照数据一律不显著。",
-     "target_year": 2025,
-     "verified": "unclear",
-     "verdict_reason": "论文属实：Radin，《Physics Essays》38卷1期64–80页，2025年3月，47名受试者用定制干涉仪比较「观察／不观察」条件。但条目本身只是研究项目描述而非可验证的未来预测，且意识坍缩效应无独立复现、期刊在主流物理学界评价存疑，不具备客观判据。",
-     "verdict_source": "https://www.ingentaconnect.com/contentone/pe/pe/2025/00000038/00000001/art00009"
-    },
-    {
-     "summary": "瑜伽练习者预知能力实验(4项预注册), 未达显著(诚实阴性结果)",
-     "date": "2025",
-     "domain": "科学意识",
-     "source_url": "https://noetic.org/publication/experimental-investigation-of-precognition-in-yoga-practitioners/",
-     "collected_on": "2026-08-18",
-     "detail": "论文《Experimental Investigation of Precognition in Yoga Practitioners》，第一作者 Alibalaei, H.，Radin 为共同作者，2025年发表于 Journal of the Society for Psychical Research 第89卷第1期第1–23页。研究在新冠封控期间线上进行，包含三项强迫选择式预知实验与一项问卷研究：短期瑜伽课程前后测（N = 104）、冥想干预前后测（N = 103）、低瑜伽经验与高瑜伽经验学员的一次性对比（N = 164），以及预知成绩与性别、年龄、教育程度和童年异常体验报告的相关分析（N = 245）。测量工具含 Gunas Scale、正念注意觉知量表（MAAS）与神秘体验量表（M-scale），假设已在 Open Science Framework 预注册。结果显示所有实验结果均未达统计显著，人口学变量与问卷分数亦无显著关联；仅事后分析在三项实验中都出现 psi-missing 迹象。作者建议后续改研究报告「无时间感」的资深冥想者。",
-     "target_year": 2025,
-     "verified": "unclear",
-     "verdict_reason": "该条记载的是一项已完成研究的阴性结果（四项预注册实验未达统计显著），本身不是对未来的预言，没有可供比对的现实事件或时间窗。作为研究诚信记录可以采信，但在应验判定框架下无对象可核验。"
-    },
-    {
-     "summary": "隔离水杯间pH超额相关效应独立复现",
-     "date": "2025",
-     "domain": "科学意识",
-     "source_url": "https://www.deanradin.com/publications",
-     "collected_on": "2026-08-18",
-     "detail": "论文 Radin, D. (2025)《Independent Replication of an 'Excess Correlation' Effect in pH between Isolated Beakers of Water》，刊于 Journal of Biophysical Chemistry 第16卷第2期第15–29页，DOI 10.4236/jbpc.2025.162002，由 Bial Foundation 资助。此前该效应仅由劳伦森大学 Persinger 实验室单一来源报告，从无独立复现。实验用直径25.4厘米、绕225圈16号铜线的塑料环形线圈（halo）产生约20 nT 脉冲磁场，水杯相隔1米、6米或10米；向「本地」杯加入醋酸，同时以分辨率0.001 pH 的 Atlas Scientific Gen3 传感器按1 Hz 监测隔离的「远端」杯。基于50次实验与对照运行的线性混合效应模型加偏差校正加速（BCa）自助法，摘要原文称观察到「a statistically significant (p < 0.0005) but small magnitude pH shift (+0.004) toward alkalinity」，即远端杯在预测的刺激阶段出现幅度极小但显著的偏碱漂移。",
-     "target_year": 2025,
-     "verified": "unclear",
-     "verdict_reason": "论文确已发表于《Journal of Biophysical Chemistry》16卷2期15–29页（DOI 10.4236/jbpc.2025.162002）。但这属实验室结果报告而非预测；该「超额相关」效应此前仅Persinger实验室单源报告，此次复现同样未经第三方独立验证，主流化学界无采信，无法作应验判定。"
-    },
-    {
-     "summary": "磁刺激水杯间pH超额相关预注册复现(续作)",
-     "date": "2026",
-     "domain": "科学意识",
-     "source_url": "https://www.deanradin.com/publications",
-     "collected_on": "2026-08-18",
-     "detail": "论文 Radin, D. & Brinsmead, E. (2026)《Excess Correlation in pH between Magnetically Stimulated Beakers of Water: A Preregistered Replication》，刊于 Journal of Biophysical Chemistry 第17卷第2期第15–27页，DOI 10.4236/jbpc.2026.172002，预注册于 osf.io/nt76h，Bial Foundation 资助。相较2025年先导研究，本次改为 Arduino 全自动装置以排除实验者影响，换到另一实验室并由非第一作者的研究助理执行，且加入设备与流程完全相同的 sham 对照。设计为100次预定运行（50次实验、50次 sham 交错），用本地、远端、控制三只40毫升玻璃烧杯相隔约一米，主因变量为远端与控制杯 pH 之差在事件前后各120秒窗口的变化 ΔD。结果：实验组 ΔpH = +0.0034，sham 组 −0.0007（p = 0.53），组间差 +0.0041，单尾置换检验（20000次）p = 0.005，与先导研究 +0.004 一致。",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "自我报告灵异体验的基因组关联研究",
-     "date": "2026",
-     "domain": "科学意识",
-     "source_url": "https://www.deanradin.com/publications",
-     "collected_on": "2026-08-18",
-     "detail": "论文 Wahbeh, H., Delorme, A., Cannard, C., Rossner, R., Yount, G., Radin, D. (2026)《Genomic correlates of self-reported psychic experiences: An exploratory analysis》，发表于 EXPLORE，DOI 10.1016/j.explore.2026.103416。研究招募102名有过至少一次灵异体验、且拥有消费级基因检测数据的英语成年人，问卷测量灵异体验、超自然信念、心理健康与人格，基因微阵列原始文件经标准化与质控后用随机森林分类器区分灵异体验得分高低两组，特征重要性以基于置换的袋外误差评估，p 值来自200000次随机置换并做 FDR 校正。样本以美国受过教育的白人女性为主，多数人首次体验发生在24岁之前，82% 报告有家人也有类似体验。基因组分析找出212个与灵异体验得分显著关联的单核苷酸多态性（FDR < 0.05），最强关联为 rs10410488，对应 ARHGEF18 基因（参与钙依赖性树突生长）；其余显著位点涉及钙信号、脑结构、微管动力学、雌激素与视黄酸通路。作者强调结果为探索性、属初步发现。",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "2026年论文：线上初筛1014人后复测前50名，结论支持psi能力集中于极少数个体",
-     "detail": "据 Psi Encyclopedia 对他的学术条目整理，Radin 与 Delorme、Wahbeh 在 2026 年发表的论文做了一次大规模线上筛选：样本 n=1,014 先接受强制选择类透视任务，取分数最高的 50 人，再邀请他们在受控条件下复测，检验结果能否重复。报道称结果广义上支持「psi 能力集中在人口中很窄的一部分」，即少数个体能持续表现出效应，而非人群普遍具有。该条目把它与他 2026 年的「psi 基因」基因组关联研究（212 个显著 SNP）并列为两条独立线索，并提示这些仍是探索性研究，未构成学界共识。",
-     "date": "2026",
-     "target_date": "",
-     "domain": "科学意识",
-     "source_url": "https://psi-encyclopedia.spr.ac.uk/articles/dean-radin",
-     "quote": "",
-     "quote_en": "",
-     "collected_on": "2026-11-29",
-     "target_year": 2026,
-     "verified": "pending"
-    }
-   ],
-   "official_url": "https://www.deanradin.com/publications",
-   "bio": "IONS首席科学家, 研究预感/预知, 著《The Conscious Universe》",
-   "hit": 0,
-   "miss": 0,
-   "hit_rate": null,
-   "rating": 1,
-   "judged": 0,
-   "pending": 7,
-   "total_predictions": 7,
-   "wilson_lb": 0.0,
-   "rating_provisional": true,
-   "rating_pct": null,
-   "rating_tooltip": "未评级（7 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "hal_puthoff",
@@ -28077,95 +28214,6 @@
    "status": "近一年无新内容: 著名预测出自1998年旧书《The Ultimate Time Machine》(2020-2075社会变迁), 2025年播客为2年前旧访谈重播, 网传2025预测均为第三方阴谋论误植, 不予采信。此类历史/学术人物需特殊标注为'历史预测复核'非年度backfill。",
    "official_url": "https://en.wikipedia.org/wiki/Joseph_McMoneagle",
    "bio": "陆军退役准尉, Stargate计划'Remote Viewer No.1'",
-   "hit": 0,
-   "miss": 0,
-   "hit_rate": null,
-   "rating": 1,
-   "judged": 0,
-   "pending": 6,
-   "total_predictions": 6,
-   "wilson_lb": 0.0,
-   "rating_provisional": true,
-   "rating_pct": null,
-   "rating_tooltip": "未评级（6 条预言尚无到期判定）·当前星级仅反映数据量"
-  },
-  {
-   "id": "igor_sibaldi",
-   "display_name": "Igor Sibaldi",
-   "person_type": "灵媒通灵",
-   "region": "意大利",
-   "alive": true,
-   "official_url": "https://www.igorsibaldi.com/",
-   "primary_domains": [
-    "灵性个人",
-    "科学意识"
-   ],
-   "predictions": [
-    {
-     "summary": "宣称当下是诺亚的时代,类似大洪水前夜的文明转折点,人类需精神方舟以幸存",
-     "date": "2025-01-16",
-     "domain": "灵性个人",
-     "source_url": "https://oubliettemagazine.com/2025/01/16/trilogia-dellinfinito-di-igor-sibaldi-la-nostra-e-unepoca-di-noe/",
-     "collected_on": "2026-08-18",
-     "detail": "出处为意大利文学刊物 Oubliette Magazine 2025年1月16日刊发的书评,标题直接以问句形式提出「la nostra è un'epoca di Noè?」(我们身处诺亚的时代吗?),评的是 Sibaldi 2024年由 Spazio Interiore 出版的《Trilogia dell'Infinito》(无限三部曲),全书分《你个人的彼岸》《论无限》《神的书写》三章。书中核心论据是对「有限/无限」的重新界定:「finito 指一切以某种方式被切割、与其所属整体分离之物;infinito 则适用于未与其余一切分离者」,并以神经学比喻——只用左半球时人处于有限维度,把意识活动扩展到右半球才成为无限。书评把 Sibaldi 定位为主动走出体制的人:他自2000年前后放下受尊敬的西欧文学译者生涯,转向古代天使学与从希伯来文重译圣经,承担「重建哲学与神秘学古老结合」的时代转折,代价是彻底的媒体沉默。",
-     "target_year": 2025,
-     "verified": "unclear",
-     "verdict_reason": "该说法出自2025年1月16日Oubliette Magazine对其《Trilogia dell'Infinito》的书评，属对时代性质的隐喻式定性（「诺亚的时代」「精神方舟」），既未指名事件、地点，也无量级与时间窗，2025年内没有任何可与「大洪水前夜」对应或证伪的客观事件门槛。表述不可操作化，判为无法验证。",
-     "verdict_source": "https://oubliettemagazine.com/2025/01/16/trilogia-dellinfinito-di-igor-sibaldi-la-nostra-e-unepoca-di-noe/"
-    },
-    {
-     "summary": "论断人类正在分化为两个物种,指意识/精神演化层面人群走向两种存在方式",
-     "date": "2026-04-22",
-     "domain": "灵性个人",
-     "source_url": "https://www.youtube.com/watch?v=QWq2eZzp9ts",
-     "collected_on": "2026-08-18",
-     "detail": "YouTube 访谈,标题为「L'UMANITÀ SI STA DIVIDENDO IN DUE SPECIE? Quello che sta succedendo è già iniziato」(人类正在分裂为两个物种吗?正在发生的事已经开始),场合是 Sibaldi 重返米兰心理动力学研究所 ISPA,与一位女性访谈者对谈,他自述在该机构活动了22年,起点是1997至98年刚写完《Maestri invisibili》之时。分化的论据落在两组概念上:「灵魂 anima 是过去时态的同一性原则」——把人从婴儿、4岁、9岁到30岁串起来的连贯性,所以宗教在末日审判时呈上的是灵魂;「精神 spirito 是未来时态的同一性原则,是你还不是、但可能成为的东西」,即潜能。他判断当代灵性已进入退潮期,被一种「尚无名字」的东西取代:手机与电脑打开物质之外的维度,整形外科把人带到身体界限之外,严格节食即古人所谓苦修——但垂直的超越维度已坍塌,留下的天使只是「纯粹的民俗」。",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "提出未来并不存在的论断,将未来描述为尚不存在的空间迫使人重新发现创造力",
-     "date": "2026-04-15",
-     "domain": "科学意识",
-     "source_url": "https://www.youtube.com/watch?v=sbgHiO8j97U",
-     "collected_on": "2026-08-18",
-     "detail": "YouTube 视频标题为「il futuro non esiste e questa verità ti obbliga a cambiare」(未来不存在,而这个真相迫使你改变),内容为对谈,注明录制于2020年11月3日新冠疫情期间,对话方是一家教练培训学校的负责人。核心引语:「新的东西不存在。当你动身走向一个新的未来时,未来还不在那里,是你造出它的」;「从『我想要别的东西』开始,一个人就被迫去创造,因为他要去哪里呢?那里还什么都没有。」他把起点称作 password——「认真对待自己的不满足」。论据来自他所谓的「文化物种形成 speciazione」,分异域型(如移民赴美、摩西)与同域型(如耶稣、俄罗斯新富)两类,并以俄国为案例:1980年苏联还像「健康的恐龙」,十年后约10%的人选择不迁移而改变心智与创业层级,与其余90%形成两个人口。他又以梵高「放弃得太早」说明先行者可能不遇其时。",
-     "target_year": 2026,
-     "verified": "pending"
-    },
-    {
-     "summary": "在新书《Vuoi?》访谈中断言：读者一旦弄懂「真正的想要」，会当场看见一个「完全不同、非常巨大的未来」并可随时取用",
-     "detail": "2026年5月，Sibaldi在意大利RTL 102.5电台图书栏目介绍Mondadori新书《Vuoi?（你要吗？）》。他说：「读这本书的人会突然发现一个不同的、非常巨大的未来，此后它将永远留在他手边。」他把人分为「volere真正地要」与「non volere凑合、让步、等别人许可」两种状态，断言只要这样想要几秒钟就会产生实际后果——问题突然有解、目标出现、改变变得可能、会坠入爱河。依据是他对volere本质的发现与三十余年读经及深层心理学研究，非通灵。出处：电台图书访谈文章，记者Dario Vanacore。",
-     "date": "2026-05",
-     "target_year": 2026,
-     "domain": "灵性个人",
-     "source_url": "https://rtl.it/notizie/articoli/vuoi-quando-la-normalita-s-illumina-di-genialita-igor-sibaldi-ci-introduce-alle-riflessioni-contenute-nel-suo-libro/",
-     "collected_on": "2026-08-24",
-     "verified": "pending"
-    },
-    {
-     "summary": "预言一次仅持续数秒的「意志行为」不仅能改变未来、还能改变一个人看待自己过去的方式，并点名三大隐形枷锁",
-     "detail": "2026年6月27日Vivere Fano专访中，Sibaldi谈巡演talk《VUOI? 如何得到比你期待的更多》。他断言：「只需一次意志行为，哪怕只持续几秒，就会发现全新的可能性和早已遗忘的天赋」，并称这同时改写未来与对过去的看法。他点名三种隐形枷锁：①罪恶感（认定自己不配）②PENSIERO DI GRUPPO群体思维（怕被批评）③「悄悄急着变老」的厌世感。依据为词源学与深层心理学（desiderare源自拉丁SIDERARE「读懂星辰影响」）。出处：地方报纸文字专访，文末列7月Rimini、Reggio Emilia等巡演场次。",
-     "date": "2026-06-27",
-     "target_year": 2026,
-     "domain": "灵性个人",
-     "source_url": "https://www.viverefano.it/2026/06/27/intervista-a-igor-sibaldi-vuoi-il-talk-che-porta-in-scena-il-coraggio-di-scegliere/113177/",
-     "collected_on": "2026-08-24",
-     "verified": "pending"
-    },
-    {
-     "summary": "在维罗纳新剧场演讲中主张「欲望」将成为个人与集体演化的工具，宣称单纯「渴望」的时代已不够用",
-     "detail": "2026年5月12日晚21点，Sibaldi在维罗纳Teatro Nuovo演出talk《Vuoi? – Come ottenere più di quello che ti aspetti》。当地媒体VeronaOggi报道其核心命题：「volere永远是发现自己、并为之惊叹」，据此断言欲望将从私人情绪转化为「个人与集体演化的工具」，面向「感到光是渴望已经不够」的人群。这是关于社会心理走向的规范性预测而非通灵预言，依据为其哲学神学论证与三十年演讲经验。出处：地方新闻网站演出预告，含时间地点票务。",
-     "date": "2026-05-12",
-     "target_year": 2026,
-     "domain": "灵性个人",
-     "source_url": "https://www.veronaoggi.it/cronaca/igor-sibaldi-teatro-nuovo-verona-vuoi-eventi-spettacolo-stasera-12-maggio-2026/",
-     "collected_on": "2026-08-24",
-     "verified": "pending"
-    }
-   ],
-   "note": "公开发言多为灵性/意识层面时代性论断,非带时间可证伪的event预测",
-   "bio": "意大利畅销灵性作家与演讲者",
    "hit": 0,
    "miss": 0,
    "hit_rate": null,
