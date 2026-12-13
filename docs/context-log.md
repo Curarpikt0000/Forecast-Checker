@@ -2040,3 +2040,54 @@
 - **「零用户事务」的判据要两段：先按 `sessions.source` 剔 cron 整档，再在剩余 user 消息上去专有串计数**：本窗口 596 条消息看似热闹，剔 cron 后真实用户输入仅 2 条（且全属他项目），本项目专有串命中 0 —— 只报「消息很多」或只数 cron trigger 都会得出相反结论。
 - **临时文件污染 git 是逐期复发且文件名带日期**：1206 / 1209 / 1211 三批同款（`.batch_daily.bak.<日期>` + `.sel*_<日期>.json`），`git check-ignore` 对固定名规则返回 rc=1 → 修 ignore 必须用 **glob 模式**（如 `data/.batch_daily.bak*`、`data/.sel*.json`），否则每期补一条也追不上。
 - **一致性脚本的「人数」自报与打印条数不一致时，先按上界读，不要据此判断趋势**：本期自报 16 人 / 打印 6 组，与 12-08（7/6）、12-09（11/6）、12-10（12/6）同型 → 连续 4 期；趋势（12→16）可信的前提是同一脚本口径未变，而「还有谁在漂移」当前不可知。
+
+## 2026-12-12
+
+> 窗口 = 2026-12-12 02:05 → 2026-12-13 02:05 JST（epoch 1797008700–1797095100）。证据：`state.db` 只读实查（`immutable=1`：窗口 916 条消息 = user 21 / assistant 432 / tool 463，其中 97 行为同内容重复入库 → 去重后 819 条；活跃会话 14 个 = cron 10 / telegram 4）、`cron/executions.db`（拷贝 `scratch/ex_fc_1213.db` 后查）、`cron/jobs.json`、`scripts/check_totals.py` 实跑、12-12 日增会话（`local-7339675678b6d5bb…`）内 `check_consistency.py` 与 md5 校验的 tool 原文、`git show --stat`、本地两 `index.html` 与公网 urllib 带 `?cb=1213a` 实时 md5、项目目录 `stat`、`pmset -g log` / `pmset -g batt` / `pmset -g assertions` / `launchctl`。
+
+### 决策
+
+- 本项目窗口内**零用户事务**：非 cron 会话的 user 消息 11 条 → 去噪后真实用户输入仅 **5 条**，全部属他项目：Eco&Vol「Fed 下一次议息会议是什么时候」「好的未来三次会议的大家是如何押注的」（`20260914_111221_fe1ddb85`）、AtN `YouTube NEFzbNyCBdQ`「这个内容很好，放入我们的youtube db」（`20261006_153440_ea95e766`）、KOL「我们的source也要加入kwn的音频，kitco的视频」（`20260922_134442_5b832690`）、AtN 微信链接「Put to notion」（同 AtN 会话）；另 5 条为系统注入/回执（后台进程批量回执、上下文压缩交接等）、1 条为同一 YouTube 链接重复入库。
+- 本项目专有串（Forecast-Checker / 遥视 / 出体 / backfill / publish / `d52b5772ca65`）在非 cron 消息上确有命中，逐条打开**全部落在工具输出或 `[CONTEXT COMPACTION]` 交接摘要里**（AtN 会话 17:08 读库内容含「遥视」「出体体验」关键词的第三方条目、17:12 压缩摘要转述 cron 列表），**无一条属真实事务** → 无新决策、无纠正、无口径变更。
+- 12-10 起挂起的两项请示（`larry_dossey` / `russell_targ` 在世→已故；备份文件 `git rm --cached`）本窗口仍无回复 → 未执行。
+
+### 事实配置（DB ID / API 端点 / 关键表）
+
+- SSOT **104 人 / 2349 条**（`scripts/check_totals.py` 实测输出 `104 2349`；窗口起点 104 / 2345 → **+4 条 / +0 人**）。
+- 判定与评分现状（`backfill_full.json` 本地聚合）：hit **51** / miss **71** / judged **122**，有判定者 **42 人**，`rating_provisional` **86 人**；星级分布 5★2 / 4★4 / 3★25 / 2★45 / 1★27 / 0★1（判定记在**人物级** `hit/miss/judged/rating/wilson_lb`，预言级无 `verdict` 字段——查「某条判没判」不要找 `predictions[].verdict`）。
+- 游标 `data/.rotation_idx` **26 → 36**（10 人轮转，第 27–36 位）；`data/.backfill_idx` 仍 **29**。
+- 产物 md5 **`21190ec1999d663be36646f017e24a07`**（11,138,337 B）：本地 `index.html` == `dashboard/index.html` == 公网 `curarpikt0000.github.io/Forecast-Checker/index.html` 三者一致（本轮 urllib 两次请求均同值）。
+- 提交**两次**：`846d041 chore: daily forecast update 2026-12-12`（13:21:19，6 文件 / +366 −268）：两个 `index.html` 各 68 行、`data/backfill_full.json`、`data/daily_targets.json`、`data/.rotation_idx`、`docs/context-log.md` **+45 行**（= 12-11 分区由 12-12 02:05 归档写入、当日 13:21 日增一并提交，印证「归档只写不 push」）；随后 `8a96a17 轮转指针推进到第36位 覆盖今日已核查的26-35号在世者`（13:22:38，**仅** `data/.rotation_idx`）。`origin/main` 与本地同 HEAD（`rev-list --left-right --count` = `0 0`），工作树干净。
+- 配置事实：`data/batch_daily.json`（当日增量批次源，118.0K）**被 `.gitignore:45` 忽略**（`git check-ignore -v` 命中 `.gitignore:45:data/batch_daily.json`）→ 每日提交只带派生 SSOT `backfill_full.json`、不带批次源，属**设计如此**，不是「批次源漏提交」。
+- job 读数（`jobs.json` **71 total / 44 enabled**，上期 70/43）：日增 `d52b5772ca65` enabled / `20 13 * * *` / last ok `2026-12-12T13:22:46` / streak 0 / `repeat.completed=15` / deliver `telegram:-1003946549077:25753`；归档 `cc58f813f15c` enabled / `5 2 * * *` / last ok `2026-12-12T02:06:43` / completed 14 / deliver local；二轮回填 `f20b4fda9df7` **enabled=False**（`repeat 4/4` 跑满自停，last error 停 12-02，`paused_at` 空）。
+- 执行读数：窗口内 **22 条 execution 全 completed、0 failed / 0 unknown**；日增 12-12 `13:20:02 → 13:22:46`（**2.73 min**）；上一期归档 12-12 `02:05:00 → 02:06:43`（1.72 min）；本档 12-13 claim `02:05:42`（归档时 running）。
+- 未闭环 incident **5 项**（逐条）：`1b0f5d5a7042` detected timeout（10-03）、`3902fd67169f` detected timeout（10-03）、`334572d3e1a7` alerted timeout（10-03，A/D 脚本 rc=1）、`f20b4fda9df7` alerted agent ×2（12-02 `waiting for model response (0.4s)` / `agent reported failure`）——全部属他项目或本项目已停用回填 job，**本项目窗口内无新 incident**。
+- keepawake 第 11 夜：`launchctl` `ai.hermes.keepawake` **PID 917（status 0）**，`pmset -g assertions` 的 **pid 明细行**显示 `917(caffeinate) … PreventUserIdleSystemSleep … asserting forever`；`pmset -g log` 中 12-12/12-13 的 `Entering Sleep / DarkWake / Wake from / Sleep Service` **命中 0**（末条电源事件 `2026/12/12 17:24 MAGICWAKE` 断言）→ 零睡眠夜，与「全档分钟级执行、0 失败」互证。电源 = **Battery 93% discharging**（keepawake 在电池上仍拦系统睡眠）。
+- 项目目录窗口内变动：`data/daily_targets.json` 13:20:08 → `data/batch_daily.json` 13:21:15 → `data/backfill_full.json` 13:21:18 → 两个 `index.html` 13:21:19 → `data/.rotation_idx` 13:22:38；`docs/context-log.md` mtime **12-12 02:06（201,871 B）** = 上期归档自身；`AGENTS.md` mtime 仍 **2026-11-28 19:59（8,797 B）**未动；`.batch_daily.bak.20261211` / `.sel10_1211.json` mtime 仍停 12-11 → **12-12 未新增 bak/sel 临时文件**。
+
+### 进展
+
+- **12-12 13:20 日增跑完**（轮转第 27–36 位 / 基准 0-based 26→36，10 人全部过目）：**新增 4 条 / 2 人**：
+  - **Igor Sibaldi**（意大利）×2 — ①称当代气候、经济与地缘危机背后是更深的「去人化」危机，技术不是首要威胁、丧失人性才是；②主张当代危机是圣经符号的循环重演（巴别塔、诺亚方舟），解法是建立植根真实经验的「内在语言」以抵抗传染性观念。均 `date=2026-11`、target 未明，同锚 `share.snipd.com/episode/fc45a745-9c89-4a43-ab72-1204ffe63bf4`（Il Volo del Mattino，11/19 首播）。
+  - **Dean Radin**（美国）×2 — ①预注册大规模透视测试逾 2500 万次试验：群体命中符合随机，「高分者」效应主要由选择性停止等行为因素解释（`date=2026-06`，DOI `10.23793/zfa.2026.146`）；②预注册复现：2000–2018 探索库中被标为「亮/暗」的靶标，在 2021–2025 独立确认数据里命中率差异仍显著（`date=2026-01`，OSF 预注册 `7sn9h`）。两条都是「作者自己给自己下判决」的可证伪姿态。
+- 未新增 8 人及理由：Denis Simon（11 月两轮中美判断已在库）、Greenstone Lobo（世界杯/IPL 已在库）、JingHongNews（奇门黄金已在库）等本轮查无新预言 → **播报计数自洽（2 有料 + 8 无料 = 10 人，名字与切片补齐）**，上期「5 vs 6 个名字」错位未复现（连续 2 期无此瑕疵）。
+- `check_consistency.py` 实跑（13:21:28 tool 原文）：SSOT 104/2349 ✅、本地两个 `index.html` 各 104 卡 / 2349 条 ✅、Notion 行数 104 == 104 ✅ 且名单双向一致 ✅；**2 项 FAIL**：① Notion「预言条数」漂移 **18 人**（上期 16 → **+2**，本轮 Sibaldi / Radin 新增未 PATCH；脚本仍只打印 6 组：Darryl Anka 4/5、James Gilliland 14/16、Julia Mossbridge 6/7、Ray Kurzweil 10/11、Deborah Graham 10/11、Lyn Buchanan 6/8）② 公网 104 卡 / **2345** 条（应为 2349，GitHub Pages 延迟）。
+- 发布闭环：13:22:30 二次校验 `local md5 21190ec1… == remote md5`（首轮 remote 仍为上期 `8bb91e62…`，第二轮回正）；本轮归档期再次 urllib 实抓两次，公网仍为 `21190ec1…` / 11,138,337 B → 12-12 发布属真实落地，非脚本自报。
+
+### 待办
+
+- **Notion「预言条数」漂移第 5 期、16 → 18 人**：一次 `add_person_to_notion.py --update` 可消红，仍待把该步固化进 AGENTS 发布清单（本轮新增 Sibaldi / Radin 两人）。
+- **`check_consistency.py` 计数口径 bug 第 5 期未修**：自报「18 人」而只打印 6 组 → 修前「漂移几人」只能当**上界**读，未打印的 12 组无从核对。
+- **临时文件纪律仍未闭环（但 12-12 未再新增）**：库内 bak/sel 类 **12 个**（`.batch_daily.bak.20261206` / `.batch_daily.bak.20261211` / `.batch_daily.bak_1209` / `.sel10_1211.json` / `.sel20.json` / `.sel_today_1209.json` / `batch_nov_backfill.json.bak_nov/.bak_novr/.bak_r3/.bak_r5/.bak_r6/.bak_round_auto`），抽样四个 `git check-ignore` **全部 rc=1（未被忽略）**；另有 `data/batch_jikh_202612.json.disabled` 1 个（12-08 提交带入，不属 bak/sel 口径）→ 仍待 `git rm --cached` + **glob 型** ignore（`data/.batch_daily.bak*`、`data/.sel*.json`）拍板。
+- 🆕 **12-12 出现双提交**（`846d041` 日增 + `8a96a17` 仅指针）：`.rotation_idx` 已被 `846d041` 带过一次，13:22:38 又单独提交一次 → 待复核 `publish2.sh` 是否在 push 后才推进指针（若是，则每期都会多一次手工提交，需把指针推进挪到 push 之前）。
+- **dossey / targ 在世状态待拍板**（12-10 起第 3 期无回复）：两人按记录已故仍标在世、每天占轮转名额；授权后只用 `add_person_to_notion.py --update` 改这两行。
+- 承接：`joseph_mcmoneagle` 覆盖缺口（12-11 切片 idx 16–25 不含他，需等下一圈）；Silvia Suryodaya（idx 1）/ Elizabeth April（idx 2）/ Rosicrucian（idx 4）待下一圈或手动补；**Polny 现状 hit 1 / miss 2 / judged 3 / pending 37 → 3★（judged≥3 非暂定，wilson_lb 0.0615）**，其 12 月窗口条目（target 均为 `2026-12` 月粒度、未见 `2026-12-13` 单日条目）到期后按 hit/miss/unclear 判定；Dent「黄金 1000 美元」summary 措辞 + `quote_en`。
+
+### 关键历史教训
+
+- **`data/batch_daily.json` 是被 `.gitignore:45` 忽略的批次源**（2026-12-12 复核）：每日提交只带派生 `backfill_full.json`、看不到「当天批次源改动」，属设计如此；判「当天采集有没有落盘」要看 `batch_daily.json` 的 mtime（本期 13:21:15）+ `backfill_full.json` 的 `_last_updated`，不要据「git 里没有 batch_daily.json」判漏保存。
+- **公网条数 FAIL 常在 1–2 分钟后自愈，判发布成败必须二次复核**（2026-12-12 实测）：13:21:28 `check_consistency` 报「公网 104/2345，应为 104/2349」，13:22:30 二轮 md5 已与本地一致（首轮 remote 还是上期的 `8bb91e62…`）。⇒ 与 08-22「首次 curl 拿到旧版」同族，但这次窗口缩到 ~1 分钟：只凭首次抓取写「发布失败」必错。
+- **同一天可能有两次提交，归档要逐 commit 记文件清单**（2026-12-12 实测）：`846d041`（业务 + 指针 + context-log）与 `8a96a17`（仅指针）相差 79 秒；`git show --stat` 只带 `data/.rotation_idx` 的提交是「指针补救」，不要把它当成一次业务改动，也不要因「指针已在业务提交里」而忽略后一次提交的存在。
+- **keepawake 夜要三件齐记才算正面读数**（2026-12-12 复核）：`pmset -g log` 睡眠类事件命中 **0** + `launchctl` PID（本期 917，每期会变）+ `pmset -g assertions` 的 **pid 明细行**（`PreventUserIdleSystemSleep … asserting forever`）；只写「无睡眠」，后人会怀疑日志未覆盖——须同时记末条电源事件时刻与 `pmset -g batt`（本期 Battery 93% discharging，caffeinate 在电池上照样拦睡眠）。
+- **判定字段在人物级、不在预言级**（2026-12-12 复核）：`predictions[]` 没有 `verdict`，`hit / miss / judged / rating / wilson_lb` 全在人物对象上；想核实「某条预言判过没有」只能看人物级的 `judged/pending` 计数，或 `data/p4_verdict_*.json` 源文件。
+
