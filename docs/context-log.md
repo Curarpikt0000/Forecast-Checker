@@ -2091,3 +2091,54 @@
 - **keepawake 夜要三件齐记才算正面读数**（2026-12-12 复核）：`pmset -g log` 睡眠类事件命中 **0** + `launchctl` PID（本期 917，每期会变）+ `pmset -g assertions` 的 **pid 明细行**（`PreventUserIdleSystemSleep … asserting forever`）；只写「无睡眠」，后人会怀疑日志未覆盖——须同时记末条电源事件时刻与 `pmset -g batt`（本期 Battery 93% discharging，caffeinate 在电池上照样拦睡眠）。
 - **判定字段在人物级、不在预言级**（2026-12-12 复核）：`predictions[]` 没有 `verdict`，`hit / miss / judged / rating / wilson_lb` 全在人物对象上；想核实「某条预言判过没有」只能看人物级的 `judged/pending` 计数，或 `data/p4_verdict_*.json` 源文件。
 
+## 2026-12-13
+
+> 窗口 = 2026-12-13 02:05 → 2026-12-14 02:05 JST（epoch 1797095100–1797181500）。证据：`state.db` 只读实查（`immutable=1`：716 条消息 = user 15 / assistant 323 / tool 378，重复入库 0；窗口内新起会话 11 个全为 cron，唯一活跃非 cron 会话 = telegram AtN `20261006_153440_ea95e766`）、`cron/executions.db`（拷到 `~/.hermes/cache/scratch/ex_fc_1214.db` 后查）、`cron/jobs.json`、12-13 日增会话（`local-cea4192b…`）的 tool 原文、`git show --stat 98f5768`、本地两 `index.html` 与公网 urllib 带 `?cb=1214a` 实时 md5、`backfill_full.json` 聚合、`pmset -g log` / `g batt` / `g assertions` / `launchctl`。
+
+### 决策
+
+- 本项目窗口内**零用户事务**：非 cron 会话只有 1 个（telegram AtN `20261006_153440_ea95e766`），其 user 消息 4 条 = 真实输入 **1 条**（18:15:46 微信链接「Put it to Notion.」）+ 3 条系统注入（`[OUT-OF-BAND USER MESSAGE…]`、18:18 / 18:23 两条后台 whisper 进程完成回执）。本项目专有串在 telegram 侧仅 `遥视` / `出体` 各 1 次命中且**均在 tool 输出**（AtN 会话读库内容），其余串 0 → 无新决策、无纠正、无口径变更。
+- 12-10 起挂起的两项请示（`larry_dossey` / `russell_targ` 在世→已故；备份文件 `git rm --cached`）本窗口仍无回复，SSOT 中两人 `alive` 仍为 `True` → 未执行。
+- 日增 job 于 **13:24:05** 用 `skill_manage(action=patch)` 改了 `forecast-checker-operations` SKILL.md（非受保护文件；AGENTS.md mtime 仍 11-28），补入四条采源经验：Farsight 单集页只给一句简介 → 用 `aishorty.com/articles/<uuid>` 切片站拿 AI 摘要，detail 须注明「依据第三方 AI 摘要，未取得原速记全文」；Peter Schiff 三站（`schiffgold.com` / `schiffsovereign.com` / `schiffradio.com`）同源且都带 blockquote 原话，是本名册产率最高的人；Judy Hevenly 类 2027 预言先进 Amazon 书与 YouTube、站内无正文 → 按「无实质信息不收」跳过；工具侧 `tavily` 报 plan usage limit、`exa` keyless `web_extract` 报 429，`web_search` 会自动降级可用、`web_extract` 改成一次一 URL 即可。
+
+### 事实配置（DB ID / API 端点 / 关键表）
+
+- SSOT **104 人 / 2355 条**（`_total_people` / `_total_predictions` 与实算一致；窗口起点 2349 → **+6 条 / +0 人**）。
+- **`backfill_full.json` 根是 dict，人物挂在 `people` 键下**（根键 `_comment/_generated_by/_last_updated/_total_people/_total_predictions/_topic_domains/_person_types`）。
+- 判定与评分（全部人物级字段）：hit **51** / miss **71** / judged **122** / pending 2233 —— 与窗口起点逐字相同 ⇒ **本轮「2/7 应验判定」零新增判定**。有判定者 **42 人**、`rating_provisional` **86 人**；星级 5★2 / 4★4 / 3★25 / 2★45 / 1★27 / 0★1（104 人全部带 `rating`）。
+- 游标 `data/.rotation_idx` **36 → 46**（本轮第 37–46 位）；`data/.backfill_idx` 仍 **29**；`data/daily_targets.json` 仍 **95 人**（= `alive=True` 91 + `alive=null` 4；跳过 9 = `alive=False`）。
+- 产物 md5 **`18806993affd624b4c7b9fc7595a4c95`**（11,192,667 B）：本地 `index.html` == `dashboard/index.html` == 公网，本轮归档期 urllib 带 `?cb=1214a` 实抓 **MATCH**。
+- 提交**一次**：`98f5768 chore: daily forecast update 2026-12-13`（13:22:20，8 文件 / +1891 −478）：两个 `index.html` 各 50 行、`data/backfill_full.json` 550、`data/daily_targets.json` 8、`data/.rotation_idx`、`data/.pick_today.json` 456、**`data/.batch_daily.bak.20261213` 1202 行（新增临时文件）**、`docs/context-log.md` **+51 行**（= 12-12 分区由 12-13 02:08 归档写入、当日 13:22 日增一并提交）。`origin/main` 与本地同 HEAD（`rev-list --left-right --count` = `0 0`），工作树干净；**12-12 出现的「指针补提交」本轮未复现**。
+- job 读数（`jobs.json` **71 total / 44 enabled**，与上期同，窗口内**无新建 / 无 pause**）：日增 `d52b5772ca65` enabled / `20 13 * * *` / last ok `2026-12-13T13:24:16` / streak 0 / `repeat.completed=16` / `last_dispatch.kind=on_time`（lateness 42.9s）；归档 `cc58f813f15c` enabled / `5 2 * * *` / last ok `2026-12-13T02:08:18` / completed 15 / 本档 `dispatched 2026-12-14T02:05:42`（lateness 42.8s，`on_time`）；二轮回填 `f20b4fda9df7` **enabled=False**（`repeat 4/4` 跑满自停、`paused_at` 空、last error 停 12-02）。
+- 执行读数：窗口内 **24 条 execution = 23 completed / 1 running（本档）/ 0 failed / 0 unknown**；日增 `13:20:42 → 13:24:16`（**3.56 min**），上一期归档 `02:05:42 → 02:08:18`（2.59 min）。`executions` 全表 1001 行、`MIN(claimed_at) = 2026-11-17T07:49:25+08:00`（滚动窗口，非历史起点）。
+- 未闭环 incident 仍 **5 项（无新增、无关闭）**：`1b0f5d5a7042` detected timeout（10-03）、`3902fd67169f` detected timeout（10-03）、`334572d3e1a7` alerted timeout（10-03）、`f20b4fda9df7` alerted agent ×2（12-02：`waiting for model response (0.4s)` / `agent reported failure`）—— 全属他项目或本项目已停用的回填 job。
+- keepawake 第 12 夜：`launchctl` `ai.hermes.keepawake` **PID 917（status 0）**；`pmset -g assertions` 的 **pid 明细行**列出 `917(caffeinate)` 三条断言（`PreventUserIdleSystemSleep` / `PreventSystemSleep` / `PreventDiskIdle`，「asserting forever」已持续 **32:51:22**）；`pmset -g log` 在 12/13–12/14 的 `Sleep / DarkWake / Wake` **命中 0**，末条电源事件仍为 `2026/12/12 17:24 MAGICWAKE` → 零睡眠夜。⚠️ 电源 = **Battery 50% discharging**（12-12 纪录 93%，两日 −43 点）。
+- 项目目录窗口内变动：`data/daily_targets.json` 13:20:5x → `data/batch_daily.json` 13:22:14 → `data/backfill_full.json` 13:22:19 → 两个 `index.html` 13:22:19；`docs/context-log.md` mtime **12-13 02:08（214,286 B）** = 上期归档自身；`AGENTS.md` mtime 仍 **2026-11-28 19:59（8,797 B）** 未动。
+
+### 进展
+
+- **12-13 13:20 日增跑完**（轮转第 37–46 位、指针 36→46、10 人全部过目，批次 `batch_daily` 40 人 / `added_preds=6`）：**新增 6 条 / 2 人**。
+  - **Peter Schiff**（美国）×4 → 该人 total **107 → 111**（judged 2、hit 1 / miss 1、wilson 0.0945、3★ 暂定）：①预言 2027 年某个时点比特币跌破 2017 年高点、2025 年高位买入者浮亏 84%（`date=2026-12-04`、target 2027、源 `x.com/PeterSchiff/status/2128897851791163477`）；②黄金自 5,500 美元历史高点的回调已过头、很可能已见底并将大涨，加密抛售「远未到位」（`2026-12-09`、`schiffgold.com/interviews/peter-schiff-the-fed-is-cracking-crypto-wide-open`）；③比特币若跌到 4,000 美元「为什么不能跌到 400」，跌破 1,000 对持有人等同归零（`2026-12-09`、`schiffgold.com/interviews/schiff-w-wainman-turn-your-crypto-into-precious-metal`）；④按比特币史上五次最惨跌幅均值 85% 推算本轮下看 19,000 美元，金银受益、美联储会借加密崩盘软化加息（`2026-12-06`、`schiffsovereign.com/video/bitcoin-crash-is-forcing-the-feds-hand-stealth-bailout-next`）。
+  - **Courtney Brown**（美国 / Farsight）×2 → total **18 → 20**：①12/6 Spotlight 周预测「12 月 7-13 日全球军事活动升温（画面为机械引发一次爆炸），但不会演成末日级事件」；②同场「经济面是权力掮客的担忧而非立即崩溃；外星活动焦点是各国领导人被操纵」，延续「掌权者之上还有操纵者」的叠层叙事。两条 `date=2026-12-06`、**`target_date=2026-12-13`（本窗口内已到期）**、同锚 `aishorty.com/articles/57113f7f-b5bd-4acc-bf2f-907211c18646`（第三方 AI 摘要切片，非原速记）。
+  - 其余 8 人本轮无可入库新料：Judy Hevenly 的 2027 预言只上了 Amazon 书与视频、站内无正文；周映君 2027 国运、Aujula 2026 预言、Harari 11-18 对谈均已在库；Abhigya Anand、Matt Fraser（只有巡演与访谈，非预言）、Kevin Kelly、丙午易说天下当日无可核新预言 → 播报计数自洽（2 有料 + 8 无料 = 10 人）。
+- 发布闭环：`publish2.sh` 末行 `OK 2026-12-13 13:22 人 104 2355`、remote `98f5768`；13:22:30 二轮 md5 本地/公网已同值，**本轮归档期独立复验亦 MATCH** → 12-13 发布属真实落地，非脚本自报。
+- `check_consistency.py`（13:22:28 tool 原文）：SSOT 104/2355 ✅、本地两 `index.html` 各 104 卡 / 2355 条 ✅、Notion 行数 104 == 104 ✅ 且名单双向一致 ✅、脱敏与枚举白名单 ✅；**2 项 FAIL**：① Notion「预言条数」漂移 **18 人 → 20 人**（本轮 Schiff / Courtney Brown 新增未 PATCH；脚本自报 20 却仍只打印 6 组：Darryl Anka 4/5、James Gilliland 14/16、Julia Mossbridge 6/7、Ray Kurzweil 10/11、Deborah Graham 10/11、Lyn Buchanan 6/8）② 公网瞬时 104/**2349**（GitHub Pages 延迟，约 1 分钟后自愈）。
+
+### 待办
+
+- **Notion「预言条数」漂移第 6 期、18 → 20 人**：一次 `add_person_to_notion.py --update` 可消红，仍待把该步固化进发布清单。
+- **`check_consistency.py` 计数口径 bug 第 6 期未修**：自报「20 人」却只打印 6 组 → 修前「漂移几人」只能当**上界**读。
+- 🆕 **到期未判定量级首次量化**：`target_date` 已过（≤2026-12-13）的预言 **691 条 / 60 人**，而全库 `judged` 仅 **122** ⇒ 至多 122 条有结论、**≥569 条已到期未判**。本轮 Courtney Brown 两条（target 2026-12-13）当场过期但 `judged` 仍 0；Polny 未新增判定（仍 hit1 / miss2 / judged3 / 3★ 非暂定、wilson 0.0615）→ 需确认「2/7 应验判定」是只判当日新到期、还是应回扫全部过期项。
+- **临时文件纪律仍未闭环**：`98f5768` 又带入 `data/.batch_daily.bak.20261213`（1202 行）；库内 bak/sel 类 **13 个**；`git check-ignore` 对 `.batch_daily.bak.20261213` / `.pick_today.json` 均 **rc=1（未被忽略）** → 仍待 `git rm --cached` + **glob 型** ignore（`data/.batch_daily.bak*`、`data/.sel*.json`、`data/.pick_today.json`）。
+- 🆕 **keepawake 电池风险升级**：`pmset -g batt` **50% discharging**（12-12 为 93%，两日 −43 点），而 caffeinate 在电池上仍持三条 Prevent 断言 → 不插电数日内将耗尽；需决定「插电常驻」或给 LaunchAgent 加电量阈值。
+- **dossey / targ 在世状态待拍板**（12-10 起第 4 期无回复）：SSOT 仍 `alive=True`，两人每天占轮转名额；授权后只用 `add_person_to_notion.py --update` 改这两行。
+- 承接（本轮均无法核）：`joseph_mcmoneagle` 覆盖缺口（12-11 切片 idx 16–25 不含他，需等下一圈）；Silvia Suryodaya（idx 1）/ Elizabeth April（idx 2）/ Rosicrucian（idx 4）待下一圈或手动补；Dent「黄金 1000 美元」summary 措辞 + `quote_en`。
+
+### 关键历史教训
+
+- **`backfill_full.json` 根是 dict、人物在 `people` 键下**（2026-12-13 实测）：直接 `for p in json.load(...)` 拿到的是键名字符串，报 `AttributeError: 'str' object has no attribute 'get'`；同一轮踩两次（`scratch/domains_1213.py`、`scratch/verify_1213.py`）。脚本固定写 `people = json.load(...)["people"]`，并先打印 `type(bf).__name__` 再迭代。
+- **「判定步骤跑过」≠「有判定产出」**：`2/7 应验判定` 每轮都会执行，但本轮 `hit/miss/judged` 与窗口起点**逐字相同**（51/71/122）→ 判「判定有没有推进」只比这三个数，不看日志里有没有这一步；到期 691 vs 已判 122 说明该步骤明显没回扫历史过期项。
+- **`pmset` 的 pid 明细行才是断言真相**（复核）：汇总行仍显示 `PreventSystemSleep 0`，明细里 `pid 917(caffeinate)` 三条断言齐全、「asserting forever 32:51:22」→ 与 12-08 同坑，判「是否阻止睡眠」只读 pid 明细行。
+- **零睡眠夜的正面读数要附「末条电源事件时刻」**：本轮 12/13–12/14 的 Sleep/DarkWake/Wake 全 0，若不写「末条仍为 12/12 17:24 MAGICWAKE」，后人会怀疑日志未覆盖窗口（承 12-10 口径）。
+- **日增 job 会自行 patch 自己的 skill**：`forecast-checker-operations` SKILL.md mtime **13:24:05** = 日增会话同刻的 `skill_manage(patch)`，属把本轮采源经验写回技能，**不是**受保护的 AGENTS.md（后者 mtime 仍 11-28）→ 归档见到 skill mtime 变化不必当异常，但要点名改了哪几条，避免技能与归档各说各话。
+
