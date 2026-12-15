@@ -2142,3 +2142,57 @@
 - **零睡眠夜的正面读数要附「末条电源事件时刻」**：本轮 12/13–12/14 的 Sleep/DarkWake/Wake 全 0，若不写「末条仍为 12/12 17:24 MAGICWAKE」，后人会怀疑日志未覆盖窗口（承 12-10 口径）。
 - **日增 job 会自行 patch 自己的 skill**：`forecast-checker-operations` SKILL.md mtime **13:24:05** = 日增会话同刻的 `skill_manage(patch)`，属把本轮采源经验写回技能，**不是**受保护的 AGENTS.md（后者 mtime 仍 11-28）→ 归档见到 skill mtime 变化不必当异常，但要点名改了哪几条，避免技能与归档各说各话。
 
+
+## 2026-12-14
+
+> 窗口 = 2026-12-14 02:05 → 2026-12-15 02:05 JST（epoch 1797181500–1797267900）。证据：`state.db` 只读实查（拷 `scratch/st_fc_1215.db`：窗口 874 条消息 = user 15 / assistant 397 / tool 462；活跃会话 12 个 = cron 10 + telegram 2）、`cron/executions.db`（拷 `scratch/ex_fc_1215.db`）、`cron/jobs.json`、`scripts/check_totals.py` 实跑、12-14 日增会话（`local-8ba96cfb…`）tool 原文、`git show --stat a661809`、本地两 `index.html` 与公网 urllib 带 `?cb=1215a` 实时 md5、`backfill_full.json` 聚合、`pmset -g log` / `g batt` / `g assertions` / `launchctl`、目录 `stat`。
+
+### 决策
+
+- 本项目窗口内**零用户事务**：12 个活跃会话中 10 个 `source='cron'`，2 个 telegram（Economy-KOL `20260922_134442_5b832690`、AtN `20261006_153440_ea95e766`）；非 cron 的 user 消息 5 条，去噪后真实用户输入 3 条，**全属他项目** —— KOL「这个人加入kol」（Water/財商相對論）、AtN YouTube `vwx0wtq4QKE`「这个视频不错，整理一下放入 nicolas yang 的db」、AtN 百度网盘「这个总结入宋宏兵微课堂db」，另 2 条为后台进程完成回执。本项目专有串（Forecast / 灵媒 / 预言家 / 遥视 / 出体 / 预言看板 / silvia / bashar / anko / Alma）在非 cron 消息上仅命中 **2 条且都是 AtN 会话的 tool 输出**（读库返回正文字符）→ 无新决策、无纠正、无口径变更。
+- 12-10 起挂起的两项请示（`larry_dossey` / `russell_targ` 在世→已故；bak/sel 类临时文件 `git rm --cached`）本窗口仍无回复 → 未执行；SSOT 中两人 `alive` 仍 `True`（dossey judged 0 / 1★，targ judged 1 / 3★）。
+- 上期的 skill 变更本轮未发生：`forecast-checker-operations/SKILL.md` mtime 停 **12-13 13:24**（28,739 B），12-14 日增未 patch 技能；`AGENTS.md` mtime 仍 **2026-11-28 19:59**（8,797 B）。
+
+### 事实配置（DB ID / API 端点 / 关键表）
+
+- SSOT **104 人 / 2361 条**（`check_totals.py` 实测 `104 2361`；窗口起点 104/2355 → **+6 条 / +0 人**）。
+- 判定与评分**完全未动**：hit **51** / miss **71** / judged **122**、有判定者 **42 人**、`rating_provisional` **86 人**、星级 5★2 / 4★4 / 3★25 / 2★45 / 1★27 / 0★1、`pending` 合计 2239 —— 与 12-12、12-13 逐字相同 ⇒ **连续第 3 个窗口零新增判定**。
+- 游标 `data/.rotation_idx` **46 → 56**（本轮第 47–56 位）；`data/.backfill_idx` 仍 **29**；`data/daily_targets.json` 95 人（`alive=True` 91 / `null` 4 / 跳过 9）。
+- 产物 md5 **`df21becd634dacae848dc1ff1ac16a75`**（11,246,930 B）：本地根 `index.html` == `dashboard/index.html` == 公网 `curarpikt0000.github.io/Forecast-Checker/index.html`（本轮归档期 urllib 带 `?cb=1215a` 实抓 MATCH）。
+- 提交**一次**：`a661809 chore: daily forecast update 2026-12-14`（13:21:46，7 文件 / +2242 −1913）：两个 `index.html` 各 78 行、`data/backfill_full.json` 3742、`data/daily_targets.json` 10、`data/.rotation_idx`、`docs/context-log.md` **+51 行**（= 12-13 分区由 12-14 02:07 归档写入、当日 13:21 日增一并提交，再次印证「归档只写不 push」）、**`data/.ctx10.txt` 194 行（新带入的临时文件）**。`origin/main` 与本地同 HEAD（`rev-list --left-right --count` = `0 0`），工作树干净；12-12 出现的「指针补提交」本轮未复现。
+- ⚠️ **`backfill_full.json` 的 3742 行大 diff ≠ 数据丢失**：`people` 数组内 4 位本轮更新者的**位置被重排**（首处差异 index 34 `peter_turchin` → `andrewpancholi`，共 14 个位置错位），id 集合完全相同、其余 100 人顺序逐字未动，逐人条数只有 4 人变化（andrewpancholi 20→22、athos_salome 19→20、paul_graham 19→20、harold_puthoff 12→14）→ 判「大 diff 是不是闯了祸」先比 id 集合与顺序，别按行数。
+- 数据事实：无预言的人仍只有 `xiaoxiayijing`（0 条）；`merge_backfill` 输出「detail 挂载 451 条成功, 0 条未匹配 / 104 人 2361 条 / 有预言 103 | 无新内容 1 | 有bio 100」。
+- job 读数（`jobs.json` **71 total / 44 enabled**，与上期同）：日增 `d52b5772ca65` enabled / `20 13 * * *` / last ok `2026-12-14T13:23:38` / `repeat.completed=17` / `last_dispatch.kind=on_time`（lateness 42.8s）；归档 `cc58f813f15c` enabled / `5 2 * * *` / last ok `2026-12-14T02:07:52` / completed 16 / 本档 `dispatched 2026-12-15T02:05:42`（lateness 42.9s，`on_time`）；二轮回填 `f20b4fda9df7` **enabled=False**（`repeat 4/4` 跑满自停、`paused_at` 空、last error 停 12-02）。
+- 执行读数：窗口内 **48 条 execution 全 completed、0 failed / 0 unknown**；归档 12-14 `02:05:42 → 02:07:52`（2.17 min，delivery `suppressed`）；日增 12-14 `13:20:42 → 13:23:38`（2.93 min，delivery `delivered`）。`cron_incidents` 无窗口内新增（最新仍 12-02 的 `f20b4fda9df7` 两条）。
+- keepawake 第 13 夜：`launchctl` `ai.hermes.keepawake` **PID 917（status 0）**；`pmset -g assertions` **pid 明细行**三条断言（`PreventUserIdleSystemSleep` / `PreventSystemSleep` / `PreventDiskIdle`）asserting forever 已 **56:51:5x**；`pmset -g log` 的 `Entering Sleep / DarkWake / Wake from` **命中 0**，末条电源事件仍 `2026/12/12 17:24 MAGICWAKE` → 零睡眠夜。⚠️ **电源读数反转**：`Now drawing from 'AC Power'`、**Battery 25% charging（16:02 remaining）**（12-13 记 50% discharging）→ 已插电充电，上期「电池耗尽」风险暂时降级，但仍未充满。
+- 目录/mtime 变动：`data/daily_targets.json` 13:20 → `data/.ctx10.txt` 13:20（21,463 B）→ `data/batch_daily.json` 13:21（136,981 B）→ `data/backfill_full.json` + 两个 `index.html` 13:21；`docs/context-log.md` mtime **12-14 02:07**（226,943 B）= 上期归档自身；**本轮未生成 `.batch_daily.bak.20261214`**（最新仍是 12-13）。
+- 临时文件库存：`git ls-files data` 中 bak/sel/pick/today/ctx 类 **18 个**（4 个 `.batch_daily.bak*`、6 个 `batch_nov_backfill.json.bak_*`、`.sel10_1211.json` / `.sel20.json` / `.sel_today_1209.json`、`.pick_today.json` / `.picked_today.json` / `.today20.json` / `.today_sel.json`，本轮新增 `.ctx10.txt`）；`git check-ignore` 对 `.ctx10.txt` **无匹配（未被忽略）**，`data/batch_daily.json` 命中 `.gitignore:45`（设计如此）。
+
+### 进展
+
+- **12-14 13:20 日增跑完**（轮转第 47–56 位 / 0-based idx 46–55，10 人全部过目）：**新增 6 条 / 4 人**，指针 46 → 56。
+  - **Harold Puthoff**（美）×2，total 12 → 14：①称美俄等国早已摸清「核足迹能吸引 UAP」，遂反向集中布设核资产当诱饵做磁石试验，并复述苏联导弹基地在 UAP 悬停期间系统进入发射倒计时、基地失控约 15 秒；②称曲速/时空度规改造的理论方程已经写通、不违反物理，人类缺的是材料科学与工程能力。均 `date=2026-12`、target 未明、同锚 `youtube.com/watch?v=_w-RQG8ztQY`（12/5 Diary of a CEO 对谈），detail 已写明「核足迹当诱饵」是他本人因果说法、非解密文件。
+  - **Andrew Pancholi**（英）×2，total 20 → 22：①美元指数同时触及 50% 斐波那契回撤与 Gann/Andrews 叉齿价格目标，叠加两条 30 年以上月周期与周线短周期聚集，欧元期货趋势基金空头史上最高、聪明钱指数到上限极值 → 美元若在此受阻反转则黄金白银原油及整板块转向（target 2026-12）；②用 VIX 期货持仓降温反驳「年末必涨」——缺乏下跌保护需求 ≠ 抛售风险消失（target 2026-12）。同锚 fxstreet 12-08 分析页。日增自评：措辞是「周期只告诉何时提高警觉，不保证反转」，判定按待定不是看多。
+  - **Athos Salomé**（巴）×1，total 19 → 20：2027 七大预言的补漏项 —— 美国或欧盟将强制科技公司、金融机构与关键基础设施运营商升级后量子加密（target 2027，源葡语 `bra1.com.br`，故无英文原话）。
+  - **Paul Graham**（美）×1，total 19 → 20：「被无知者轻视」几乎是新创公司成功的必要条件（并自用作生成点子的启发式，随后澄清必要 vs 充分）；源 `teapaw.org/paulg/status/2131517125642879060`。
+  - 零新增 6 人及理由：Nigel Gaisie（只有 12-10 的 9 条年度预言战绩复盘，非新预言）、Venki Ramakrishnan、Maria Shaw（只挂 12-13 / 12-29 两场讲座售票预告）、秋润易道、Denny Darko、Vine（Bluesky 12 月初帖与已收录重复）→ **播报计数自洽（4 有料 + 6 无料 = 10）**，连续 3 期无「名字/人数错位」。
+  - 流程瑕疵（本轮）：`scratch/pick_today.py` 覆盖被 `write_file` 拒绝（未读全文）→ 改写 `pick_today_v2.py`；v2 首跑 `KeyError: 2`（把 `targets` 当 dict 索引，实为 list）→ 修正后输出 10 人切片。
+- publish2.sh 7 步全过，末行 `OK 2026-12-14 13:21 人 104 2361`、remote `a661809`；13:21:59 首次 md5 比对 **MISMATCH**（remote 仍是 12-13 的 `18806993…` / 11,192,667 B），13:23:24 二轮 **MATCH**；本轮归档期独立复验亦 MATCH → 12-14 发布真实落地。
+- `check_consistency.py`（13:23:30 tool 原文）：SSOT 104/2361 ✅、脱敏无 `ANONYMIZED_` 残留 ✅、枚举白名单 ✅、本地两 `index.html` 各 104 卡 / 2361 条 ✅、Notion 行数 104 == 104 ✅ 且名单双向一致 ✅、公网 104 卡 / 2361 条 == SSOT ✅；**唯一 FAIL = Notion「预言条数」漂移 24 人**（脚本仍只打印 6 组：Darryl Anka 4/5、James Gilliland 14/16、Julia Mossbridge 6/7、Ray Kurzweil 10/11、Deborah Graham 10/11、Lyn Buchanan 6/8）。
+
+### 待办
+
+- **Notion「预言条数」漂移第 7 期、20 → 24 人**：一次 `add_person_to_notion.py --update` 可消红，仍待把该步固化进发布清单（本轮新增 4 位 = 6 条所属的 Puthoff / Pancholi / Salomé / Graham）。
+- **`check_consistency.py` 计数口径 bug 第 7 期未修**：自报「24 人」而只打印 6 组 → 修前只能当**上界**读。
+- **零新增判定已连续 3 个窗口**（hit/miss/judged 51/71/122 逐字不动，pending 2239）：12-13 量化的「≥569 条已到期未判」未推进，Polny（12/13 到期）judged 仍 3、`joseph_mcmoneagle` judged 仍 0 → 仍待确认「2/7 应验判定」是只判当日新到期、还是应回扫全部过期项。
+- **临时文件纪律**：`a661809` 又带入 `data/.ctx10.txt`（194 行），库内此类 tracked **18 个**，`git check-ignore` 对 `.ctx10.txt` rc=1；`git rm --cached` + **glob 型** ignore（如 `data/.ctx*`、`data/.batch_daily.bak*`、`data/.sel*.json`、`data/.pick*.json`、`data/.today*`）仍待拍板。本轮**未**生成 `.batch_daily.bak.20261214`（bak 链只到 12-13）。
+- **keepawake 电池**：本轮已插电（AC Power，Battery **25% charging**）→ 立即风险解除，但仍需决定「长期插电常驻」或给 LaunchAgent 加电量阈值；不插电数日内会再耗尽。
+- **dossey / targ 在世状态**（12-10 起第 5 期无回复）：SSOT 仍 `alive=True`，两人每天占轮转名额；授权后只用 `add_person_to_notion.py --update` 改这两行。
+- 承接（本轮均无法核）：`joseph_mcmoneagle` 覆盖缺口；Silvia Suryodaya（idx 1）/ Elizabeth April（idx 2）/ Rosicrucian（idx 4）「预算耗尽下轮补」—— 本轮切片 idx 46–55 亦不含，需等下一圈；Dent「黄金 1000 美元」summary 措辞 + `quote_en`；日增播报模板固定句「共 20 人」已多期不再出现（本轮写「轮转第 46–55 位共 10 人」）。
+
+### 关键历史教训
+
+- **`backfill_full.json` 行数暴涨先比 id 集合与人员顺序，再谈风险**（2026-12-14 实测）：更新 4 位名人却产生 3742 行 diff（+1910 −1832）= `people` 数组内 4 人被重排（14 个位置错位），id 集合一致、其余 100 人顺序未变；只按 `--numstat` 行数会误判成「数据被重写」。
+- **公网 md5 首次 MISMATCH 是常态不是失败**（承 12-12、本轮复现）：13:21:59 remote 仍为上一版 `18806993…`，13:23:24 复验 MATCH，间隔约 85 秒 ⇒ 与 08-22 / 12-12 同族，判发布成败必须二次复核。
+- **keepawake 的电池读数要连电源来源一起记**：本期 `pmset -g batt` 首行从 "Battery 50% discharging" 变成 "Now drawing from 'AC Power' … 25%; charging" → 只抄电量百分比会看不出「用户已插电」这个关键变化；`pmset -g log` 睡眠类事件仍 0、末条电源事件仍 12/12 17:24 MAGICWAKE。
+- **档案期核对「commit 里带的上下文行数」可实现闭环**：`a661809` 中 `docs/context-log.md` +51 行 == 12-13 分区行数、mtime 12-14 02:07 == 上期归档运行时刻 → 再次证明「归档只写不 push、次日 13:20 日增一并提交」。
