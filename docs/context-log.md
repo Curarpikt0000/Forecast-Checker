@@ -2196,3 +2196,57 @@
 - **公网 md5 首次 MISMATCH 是常态不是失败**（承 12-12、本轮复现）：13:21:59 remote 仍为上一版 `18806993…`，13:23:24 复验 MATCH，间隔约 85 秒 ⇒ 与 08-22 / 12-12 同族，判发布成败必须二次复核。
 - **keepawake 的电池读数要连电源来源一起记**：本期 `pmset -g batt` 首行从 "Battery 50% discharging" 变成 "Now drawing from 'AC Power' … 25%; charging" → 只抄电量百分比会看不出「用户已插电」这个关键变化；`pmset -g log` 睡眠类事件仍 0、末条电源事件仍 12/12 17:24 MAGICWAKE。
 - **档案期核对「commit 里带的上下文行数」可实现闭环**：`a661809` 中 `docs/context-log.md` +51 行 == 12-13 分区行数、mtime 12-14 02:07 == 上期归档运行时刻 → 再次证明「归档只写不 push、次日 13:20 日增一并提交」。
+
+
+## 2026-12-15
+
+> 窗口 = 2026-12-15 02:05 → 2026-12-16 02:05 JST（epoch 1797267900–1797354300）。证据：`state.db` 只读实查（`immutable=1`：窗口 628 条消息 = user 10 / assistant 284 / tool 334；活跃会话 11 个 = cron 10 + telegram 1）、`cron/executions.db`（拷 `~/.hermes/cache/scratch/ex_fc_1216.db`，窗口内 45 条 execution）、`cron/jobs.json`、`scripts/check_totals.py` 实跑、12-15 13:20 日增会话（`local-3538a250…`）tool 原文、`git show --stat 459ae25`、本地两 `index.html` 与公网 urllib 带 `?cb=1216a` 实时 md5、`backfill_full.json` 聚合、`pmset -g log` / `g batt` / `g assertions` / `launchctl`、目录 `stat`。
+
+### 决策
+
+- 本项目窗口内**零用户事务**：11 个活跃会话中 10 个 `source='cron'`，唯一 telegram 是长活会话 `20261002_083744_dc43dcf5`（窗口内 1 条真实用户输入：「帮我查一下 iPhone 手表怎么关那个 APP 来着？」21:07:56）——与本项目无关。窗口内 user 消息共 10 条 = 9 条 cron trigger + 上条 1 条。本项目专有串（Forecast-Checker / 灵媒 / 遥视 / 出体 / 预言看板 / silvia / bashar / anko / Alma）在窗口内全部只命中 `source='cron'` 会话（assistant 1–2 / tool 6–42），非 cron 侧 **0 命中** → 无新决策、无纠正、无口径变更。
+- 12-10 起挂起的两项请示（`larry_dossey` / `russell_targ` 在世→已故；bak/sel 类临时文件 `git rm --cached`）本窗口仍无回复 → 未执行；SSOT 仍 `alive=True`（dossey judged 0 / 1★，targ judged 1 / 3★）。
+- 本轮无 skill patch：`forecast-checker-operations/SKILL.md` mtime 仍 **12-13 13:24:05**（28,739 B）；`AGENTS.md` mtime 仍 **2026-11-28 19:59:09**（8,797 B）。
+
+### 事实配置（DB ID / API 端点 / 关键表）
+
+- SSOT **104 人 / 2365 条**（`check_totals.py` 实测 `104 2365`；窗口起点 104/2361 → **+4 条 / +0 人**）。
+- 判定与评分**完全未动**：hit **51** / miss **71** / judged **122**、未判 **2243**（其中 unclear 131）、`rating_provisional` **86 人**、星级 5★2 / 4★4 / 3★25 / 2★45 / 1★27 / 0★1、`alive` True 91 / False 9 / None 4 —— 与 12-12、12-13、12-14 逐字相同 ⇒ **连续第 4 个窗口零新增判定**。
+- 游标 `data/.rotation_idx` **56 → 66**（本轮第 57–66 位）；`data/.backfill_idx` 仍 **29**；`data/daily_targets.json` 95 人（`export_targets_from_notion.py` 输出：Notion DB 104 行 / 在世可采集 95 / 跳过 9，「与现有 daily_targets 一致，无变化」）。
+- 产物 md5 **`3225dff477c1629aae62fba550b8920c`**（11,281,309 B）：本地根 `index.html` == `dashboard/index.html` == 公网 `curarpikt0000.github.io/Forecast-Checker/index.html`（归档期 urllib `?cb=1216a` 实抓 **MATCH**）。
+- 提交**一次**：`459ae25 chore: daily forecast update 2026-12-15`（13:21:58，8 文件 +3130 −1371）：`dashboard/index.html` 54、`index.html` 54、`data/backfill_full.json` 2676、`data/.batch_daily.bak.20261215` 1352、`data/.pick_10_today.json` 295、`data/.rotation_idx`、`data/daily_targets.json` 14、`docs/context-log.md` **+54 行**（= 12-14 分区，由 12-15 02:05 归档写入、次日 13:21 日增一并提交）。`origin/main` 与本地同 HEAD（`rev-list --left-right --count` = `0 0`），工作树干净。
+- 临时文件库存：`git ls-files data` 中 bak/sel/pick/today/ctx 类 **18 → 20 个**（本轮新增 `.batch_daily.bak.20261215`、`.pick_10_today.json`）；`git check-ignore` 对二者均 **rc=1（未被忽略）**；`data/batch_daily.json` 命中 `.gitignore:45`（设计如此）。
+- job 读数（`jobs.json` **71 total / 44 enabled**，与上期同）：日增 `d52b5772ca65` enabled / `20 13 * * *` / last ok `2026-12-15T13:23:50` / `repeat.completed=18` / `last_dispatch.kind=on_time`（lateness 42.8s）；归档 `cc58f813f15c` enabled / `5 2 * * *` / last ok `2026-12-15T02:08:08` / completed 17 / 本档 `dispatched 2026-12-16T02:05:42.749`（lateness 42.7s，`on_time`）；二轮回填 `f20b4fda9df7` 仍 `enabled=False`（`repeat 4/4` 跑满自停、`paused_at` 空、last error 停 12-02）。
+- 执行读数：窗口内 **45 条 execution 全 completed、0 failed / 0 unknown**；归档 12-15 `02:05:42 → 02:08:08`（2.4 min，delivery `suppressed`）；日增 12-15 `13:20:42 → 13:23:50`（3.1 min，delivery `delivered`）。日增会话首条 user 消息 `13:20:43` vs claim `13:20:42` → 差 ≈0（零睡眠旁证）。`cron_incidents` 未闭环仍 **5 项**、窗口内无新增（total 147，latest first_seen 2026-12-08）：`1b0f5d5a7042` detected timeout 10-03 / `3902fd67169f` detected timeout 10-03 / `334572d3e1a7` alerted timeout 10-03 / `f20b4fda9df7` alerted agent ×2（12-02）。
+- keepawake 第 14 夜：`launchctl` `ai.hermes.keepawake` **PID 917（status 0）**；`pmset -g assertions` **pid 明细行**三条断言（`PreventUserIdleSystemSleep` / `PreventSystemSleep` / `PreventDiskIdle`）asserting forever 已 **80:51:30×**；`pmset -g log` 覆盖 **12-09 02:10 起**共 16,541 行（其中 12-15 有 1,710 行，全是 Assertions/Display 开关 Notification），`Entering Sleep / DarkWake / Wake from` **命中 0**；末条真实电源事件仍 `2026-12-12 17:13:09 Start powerd process is started` + `Kernel Assertions 0x100=MAGICWAKE creat=2026/12/12 17:24 en0`。显示开关通知：12-15 `08:51 on/off`、`21:33 on`、`21:56 off`、`22:16 on`、`22:38 off`。
+- ⚠️ **电源读数反转回电池**：`Now drawing from 'Battery Power'`、**83% discharging（20:00 remaining）**（12-14 记 AC Power 25% charging）→ 又拔电；但比 12-13 的 50% 高（期间充过）。
+- 日增自报的 2 项 FAIL 之一已自愈：`check_consistency.py` 13:23 档报 ① Notion「预言条数」不一致 **27 人**（上期 24 → +3）② 公网 104 卡 / **2361** 条（应为 2365）→ 归档期 md5 复验已 MATCH（3225dff4…、11,281,309 B），第 ② 条为 GitHub Pages CDN 延迟。
+
+### 进展
+
+- **12-15 13:20 日增跑完**（轮转第 57–66 位 / 索引 56–65，10 人全部过目）：**新增 4 条 / 3 人**，指针 56 → 66。
+  - **Uri Geller 尤里·盖勒**（以色列）×1，total 19 → 20：称自己握有克隆约翰·列侬的「钥匙」——博物馆藏有列侬的头发、以及眼镜残留皮肤里的 DNA，说「我认识能做这件事的了不起的人」，无时间表；`date=2026-12-09`、target 未明，源 `radaronline.com/p/uri-geller-john-lennon-cloning-hair-collection-claim/`。按既往口径收作可跟踪的能力宣称（报道本身注明无独立证据）。
+  - **Peter Turchin 彼得·图尔钦**（美国）×1，total 22 → 23：反驳「末日教授」标签，自称「现实的乐观主义」，认为道德进步是真实宏观历史趋势、只是叠加百年尺度不稳定性长波，当前危机之后仍会带来实质道德进步（出自付费长文《Evolution of Peace》公开预览）；`date=2026-12-13`、target 未明，源 `peterturchin.substack.com/p/evolution-of-peace`。
+  - **Brandon Biggs**（美国）×2，total 25 → 27：①佩洛西 12/8 告别演讲后预言 AOC 将崛起取而代之、其声音会变得「非常主导」（12-10 直播《Come pray with me 》）；②预言意大利 **8.2 级**大地震并震出梵蒂冈与欧洲地下的隐藏文物、「古老的巨人骨」（第三方复盘频道 SozAI 12-04 视频引述的直播原话，原直播日期未标注）。target 均未明。
+  - 零新增 7 人及理由：Inbaal Honigman、Charles Nenner（最新材料仍 9 月）、Robert Prechter、Plai Navaracha、Pavel Globa（俄语搜索命中的是 **Tamara Globa**，同姓非同人，已剔除）、Vlad Ross、Jeanne Mayell（最新仍 11 月）→ 播报计数自洽（3 有料 + 7 无料 = 10）。
+  - 工具流程：scratch 本期脚本 `pick_1215.py` / `dump_existing_1215.py` / `inspect_batch_daily_1215.py` / `schema_1215.py` / `add_daily_1215.py` / `verify_1215.py`（13:20:50–13:22:08）；`write_file` 覆盖旧名 `scratch/pick_today.py` 被拒（File-mutation verifier 报 1 次失败）→ 改用期号新名即通过。
+- `publish2.sh` 7 步全过：merge `detail 挂载: 451 条成功, 0 条未匹配` / `合并完成: 104 人, 2365 条预言 | 日期: 2026-12-15` / 有预言 103 | 无新内容 1 | 有 bio 100；末行 `OK 2026-12-15 13:22 人 104 2365`、remote `459ae25`。
+- `check_consistency.py`（13:23 档 tool 原文）：SSOT 104/2365 ✅、脱敏无 `ANONYMIZED_` 残留 ✅、枚举白名单（person_type 8 类 / domain 9 类）✅、本地两 `index.html` 各 104 卡 / 2365 条 ✅、Notion 行数 104 == 104 且名单双向一致 ✅；**2 项 FAIL** = Notion 预言条数 27 人（脚本仍只打印 6 组：Darryl Anka 4/5、James Gilliland 14/16、Julia Mossbridge 6/7、Ray Kurzweil 10/11、Deborah Graham 10/11、Lyn Buchanan 6/8）＋ 公网 2361 条（归档期已消解）。
+
+### 待办
+
+- **Notion「预言条数」漂移第 8 期、24 → 27 人**：一次 `add_person_to_notion.py --update` 可消红，仍待把该步固化进发布清单（本轮 +3 应属当日新增 4 条的 3 位所属）。
+- **`check_consistency.py` 计数口径 bug 第 8 期未修**：自报「27 人」只打印 6 组 → 修前只能当**上界**读。
+- **零新增判定已连续 4 个窗口**（hit/miss/judged 51/71/122 逐字不动，未判 2243）：12-13 量化的「≥569 条已到期未判」仍未推进，`joseph_mcmoneagle` judged 仍 0 → 仍待确认「2/7 应验判定」是只判当日新到期、还是应回扫全部过期项。
+- **临时文件纪律**：`459ae25` 又带入 `data/.batch_daily.bak.20261215`、`data/.pick_10_today.json`（库内此类 tracked **18 → 20 个**，`git check-ignore` 对二者 rc=1）；`git rm --cached` + **glob 型** ignore 仍待拍板。
+- **keepawake 电池**：本期又从 AC 转回 `Battery Power 83% discharging（20:00 remaining）` → 不插电数日会再耗尽；仍待决定「长期插电常驻」或给 LaunchAgent 加电量阈值。
+- **dossey / targ 在世状态**（12-10 起第 6 期无回复）：SSOT 仍 `alive=True`，两人每天占轮转名额；授权后只用 `add_person_to_notion.py --update` 改这两行。
+- 承接（本轮均无法核）：`joseph_mcmoneagle` 覆盖缺口；Silvia Suryodaya（idx 1）/ Elizabeth April（idx 2）/ Rosicrucian（idx 4）「预算耗尽下轮补」—— 本轮切片 idx 56–65 亦不含；Dent「黄金 1000 美元」summary 措辞 + `quote_en`。
+
+### 关键历史教训
+
+- **业务脚本名带期号已成硬惯例并经再次验证**：日增 `write_file` 覆盖固定名 `scratch/pick_today.py` 被拒（File-mutation verifier 记 1 次失败），当期改用 `pick_1215.py` 才通过 → 与「`/tmp` 同名脚本跨期撞 `stale_write_blocked`」同族，期号命名是唯一省事解（承 10-12 / 10-30）。
+- **公网条数 FAIL 必须在归档期再验一次，不可引用 `check_consistency` 的瞬时读数**：12-15 13:23 报「公网 104 卡 / 2361 条」FAIL，12-16 02:06 md5 复验 == 本地（3225dff4…、2365 条）→ 属 CDN 延迟（承 12-12 / 12-14 的同族自愈）。
+- **电源状态一天内可反转，必须现读**：12-14 归档记 `AC Power / 25% charging`，12-15 实测已是 `Battery Power / 83% discharging` → 「已插电」只对当次读数有效，写 keepawake 待办时要连同 source + 百分比 + 时间一起记。
+- **「零睡眠」判据要把 Assertions / Display 通知与真正的电源事件分开**：本期 `pmset -g log` 自 12-09 02:10 起 16,541 行、12-15 单日 1,710 行，绝大多数是 caffeinate Assertions 与 `Display is turned on/off` 通知，`Entering Sleep / DarkWake / Wake from` **命中 0**；末条真实电源事件仍是 12-12 17:13:09 powerd Start + 17:24 MAGICWAKE → 不能因「日志有 1700 行」以为窗口内发生过睡眠/唤醒。
+- **窗口内 cron 会话可全是「已到期但非本项目」的其他池 job**：11 个活跃会话里 8 个属他项目 distill/业务 job（02:00 / 02:15 / 02:30 / 02:45 / 03:15 / 08:00 / 11:00 / 次日 02:00）、2 个属本项目（02:05 归档 + 13:20 日增）、1 个 telegram（长活会话，iOS 手表提问，与本项目无关）→ 数「本项目活跃度」必须按 job_id/会话内容认人，不能按会话数。
