@@ -2250,3 +2250,58 @@
 - **电源状态一天内可反转，必须现读**：12-14 归档记 `AC Power / 25% charging`，12-15 实测已是 `Battery Power / 83% discharging` → 「已插电」只对当次读数有效，写 keepawake 待办时要连同 source + 百分比 + 时间一起记。
 - **「零睡眠」判据要把 Assertions / Display 通知与真正的电源事件分开**：本期 `pmset -g log` 自 12-09 02:10 起 16,541 行、12-15 单日 1,710 行，绝大多数是 caffeinate Assertions 与 `Display is turned on/off` 通知，`Entering Sleep / DarkWake / Wake from` **命中 0**；末条真实电源事件仍是 12-12 17:13:09 powerd Start + 17:24 MAGICWAKE → 不能因「日志有 1700 行」以为窗口内发生过睡眠/唤醒。
 - **窗口内 cron 会话可全是「已到期但非本项目」的其他池 job**：11 个活跃会话里 8 个属他项目 distill/业务 job（02:00 / 02:15 / 02:30 / 02:45 / 03:15 / 08:00 / 11:00 / 次日 02:00）、2 个属本项目（02:05 归档 + 13:20 日增）、1 个 telegram（长活会话，iOS 手表提问，与本项目无关）→ 数「本项目活跃度」必须按 job_id/会话内容认人，不能按会话数。
+
+---
+
+## 2026-12-16
+
+> 窗口 = 2026-12-16 02:05 → 2026-12-17 02:05 JST。证据：`state.db` 只读实查（`immutable=1`：窗口 906 条消息 = user 16 / assistant 430 / tool 460；活跃会话 13 个 = cron 12 + telegram 1）、`cron/executions.db`（拷 `~/.hermes/cache/scratch/ex_fc_1217.db`，窗口内 49 条 execution 全 completed）、`cron/jobs.json`、`scripts/check_totals.py` / `check_consistency.py` 实跑、12-16 13:20 日增会话（`local-ecd2d55d…`）tool 原文、`git show --stat 875b58c / 2628be8 / 0c480fb`、本地两 `index.html` 与公网 urllib 带 `?cb=1217a` 实时 md5、`backfill_full.json` 聚合、`pmset -g log` / `g batt` / `g assertions` / `launchctl`、目录 `stat`。
+
+### 决策
+
+- 窗口内**唯一用户事务**在长活 telegram 会话 `20261002_083744_dc43dcf5`（16:55–17:02 共 4 条真实用户输入），与本项目相关的只有一段：用户在 16:58 要求「看一下本地有没有还没推到 GitHub 的内容，保证本地和网络端一致」→ 助手逐 repo 扫描，把 Forecast-Checker 工作树里未提交的 `data/.rotation_idx`（本地 71 / 已提交 72）补提交并推送为 `0c480fb chore: rotation pointer update`（16:59:38，作者 `Chao <curarpikt00@gmail.com>`）。**无本项目口径变更、无纠正**；同会话其余事务（装 cua-driver 0.28.2→0.76.3、6 个未建 repo 合并成一个 private、AI_Blog_Generator 弃用、Anything-to-Notion 建 repo、Eco 41 个 scan-*.html 加 ignore）均属他项目。
+- 本项目专有串（Forecast-Checker / 灵媒 / 遥视 / 出体 / 预言看板 / silvia / bashar / anko / Alma）窗口内在非 cron 侧只命中该 telegram 会话的 tool(6) + assistant(1)（= 上述 push 扫描），`role='user'` 侧 **0 命中**。
+- 无 skill patch：`forecast-checker-operations/SKILL.md` mtime 仍 12-13 13:24:05（28,739 B）、`references/current-state-2026-12.md` 仍 12-07 00:39:27、`AGENTS.md` 仍 11-28 19:59:09（8,797 B）。
+
+### 事实配置（DB ID / API 端点 / 关键表）
+
+- SSOT **104 人 / 2368 条**（`check_totals.py` 实测 `104 2368`；窗口起点 104/2365 → **+3 条 / +0 人**），`_last_updated 2026-12-16`。
+- 判定与评分**完全未动**：hit **51** / miss **71** / judged **122**、unclear 131、`pending` 2115（未判合计 2246）、`rating_provisional` **86 人**、星级 5★2 / 4★4 / 3★25 / 2★45 / 1★27 / 0★1、`alive` True 91 / False 9 / None 4、judged==0 者 62 人 —— 与 12-12～12-15 逐字相同 ⇒ **连续第 5 个窗口零新增判定**。
+- 游标 `data/.rotation_idx` **66 → 71**（第一遍 publish 提交为 **72**；域白名单返工后的第二遍把磁盘写成 **71** 但未提交；最终由 16:59 的 `0c480fb` 72 → 71 补提交）；`data/.backfill_idx` 仍 **29**；`data/daily_targets.json` 95 人（`export_targets_from_notion.py`：Notion DB 104 行 / 在世 95 / 跳过 9，「与现有 daily_targets 一致，无变化」；本轮日增写回了 3 位新增 summary）。
+- 产物 md5 **`b5ee5e3e2681875e49cb7e4b566aaf86`**（11,313,386 B）：本地根 `index.html` == `dashboard/index.html` == 公网 `curarpikt0000.github.io/Forecast-Checker/index.html`（归档期 urllib `?cb=1217a` **MATCH**）；`check_consistency.py` 归档期实跑「公网 104 卡 / 2368 条 == SSOT」。
+- 提交 **3 次**：`875b58c daily forecast update 2026-12-16`（13:21:53，6 文件 +745 −651：两 `index.html`、`data/backfill_full.json`、`data/.rotation_idx`、`data/daily_targets.json`、`docs/context-log.md` +54 行 = 12-15 分区）→ `2628be8`（13:22:11，3 文件 ±11：两 `index.html` + `backfill_full.json`，domain 返工后重建）→ `0c480fb chore: rotation pointer update`（16:59:38，仅 `.rotation_idx` 72→71）。`git rev-list --left-right --count origin/main...HEAD` = `0 0`，工作树干净。
+- 临时文件库存：`git ls-files data` 中 bak/sel/pick/ctx 类仍 **20 个**（本轮日增**未**新增此类文件）；`git check-ignore -v data/.pick_10_today.json data/.batch_daily.bak.20261215` rc=1（未被忽略）。
+- job 读数（`jobs.json` **71 total / 44 enabled**，与上期同）：归档 `cc58f813f15c` enabled / `5 2 * * *` / last ok `2026-12-16T02:07:50` / `repeat.completed=18` / 本档 `dispatched 2026-12-17T02:05:42.805`（lateness 42.8s，`on_time`）；日增 `d52b5772ca65` enabled / `20 13 * * *` / last ok `2026-12-16T13:23:54` / completed 19 / dispatch 13:20:42（lateness 42.8s，`on_time`）；二轮回填 `f20b4fda9df7` 仍 `enabled=False`（`repeat 4/4` 跑满自停、`paused_at` 空、last error 停 12-02）。
+- 执行读数：窗口内 **49 条 execution 全 completed、0 failed / 0 unknown**；归档 12-16 `02:05:42 → 02:07:50`（2.1 min，delivery `suppressed`）；日增 12-16 `13:20:42 → 13:23:54`（3.2 min，delivery `delivered`）。日增会话首条 user 消息 `13:20:43` vs claim `13:20:42` → 差 ≈0（零睡眠旁证）。`cron_incidents` 未闭环仍 **5 项**、窗口内新增 0（total 147，latest first_seen 2026-12-08），逐行为：`1b0f5d5a7042` detected timeout 10-03 / `3902fd67169f` detected timeout 10-03 / `334572d3e1a7` alerted timeout 10-03 / `f20b4fda9df7` alerted agent ×2（12-02）。
+- keepawake 第 15 夜：`launchctl` `ai.hermes.keepawake` **PID 917（status 0）**；`pmset -g assertions` pid 明细三条断言（`PreventUserIdleSystemSleep` / `PreventSystemSleep` / `PreventDiskIdle`）asserting forever 已 **104:51:53**（上期 80:51:30）；`pmset -g log` 覆盖 **12-10 02:12:58 → 12-17 02:07:07** 共 15,723 行（窗口内 1,840 行，全为 Assertions / Display 开关 / Using Batt 摘要行），`Entering Sleep / DarkWake / Wake from` **命中 0**（命中的 3 条 `SLEEP` 是 caffeinate 断言正文）；末条真实电源事件仍是 `2026-12-12 17:13:09 Start powerd process is started` + `17:24 MAGICWAKE en0`。
+- ⚠️ **电量继续下滑**：`Now drawing from 'Battery Power'`、**66%；discharging；20:00 remaining**（12-16 02:05 为 83%）→ 整夜未插电，一夜掉约 17 个百分点。
+
+### 进展
+
+- **12-16 13:20 日增跑完**（切片 idx 66–75 / 第 67–76 位，10 人）：**新增 3 条 / 3 人**，指针 66 → 71。
+  - **Chani Nicholas**（占星）×1，total 37 → 38：12 月 14 日当周（第 313 期）全周只有一个主要相位——12 月 18 日射手座太阳三分狮子座木星（两星互在对方星座），木星刚逆行宜复盘 7 月以来成长，12 月 21 日冬至落定新意图；`date=2026-12`、target 2026-12-18，源 `youtube.com/watch?v=cwze10ahECE`。
+  - **Michele Knight**（占星）×1，total 33：12 月 14 日当周预报——太阳（+20 日水星）六合北交点、18 日太阳三分木星与逆行凯龙、太阳合银河中心（她称「宇宙直通电话」），十二星座整体转乐观、宜许愿整合旧伤；target 2026-12-20，源 `micheleknight.com/articles/astrology/14th-december-2026-weekly-astrology/`。
+  - **Bo Polny**（美国，person_type=金融玄学/术数预测）×1，total 40 → 41：12 月 4 日视频《Christmas in November／Hypnotic November》把兑现期限定在「12 月 13 日或之前」、另称圣诞（12/25）前还会有事；第三方追踪号 @BoPolnyResults 已于 12 月 14 日判 12 月 13 日期限 **FAILED**；12 月 12–13 日两集 Urgent Emergency 正文在付费墙内，不另立条目；target 2026-12-13，源 `threadnavigator.com/thread/2132390711912001933/`。
+  - 零新增 4 人：Psychic Nikki（idx 67）、吳昌燁（idx 69）「2 次搜索只命中旧稿，按「无新不收」跳过」、六爻狼眼 wolfincanada（idx 74）同；另 **Max Tegmark(71) / Betsey Lewis(72) / Yudkowsky(73) / Rudy Baldwin(75) 本轮未及** → 指针只推到 71（不是 76），日增自报「明轮从麦克斯·泰格马克起补完剩余 4 人」。
+- `publish2.sh` 第一遍：`detail 挂载: 451 条成功, 0 条未匹配` / `合并完成: 104 人, 2368 条预言` / `有预言 103 | 无新内容 1 | 有 bio 100` → 提交 875b58c。随后 `check_consistency.py`（13:22 档）报 **domain 白名单 FAIL：`金融玄学/术数预测` 不在 9 类 `DOMAIN_OK` 里**（Bo Polny 新条目带出的值 —— person_type 有这一类、domain 没有）→ 写 `scratch/fix_domain_20261216.py` 改 `data/batch_daily.json` 与 `scratch/inc_20261216_b.json` 各 1 处（落成 `金融市场`），重跑 publish → 2628be8，域检查转 OK（`金融市场` 338 → 339）。
+- 已知遗留：`check_consistency.py` 唯一 FAIL = **Notion「预言条数」不一致 30 人**（上期 27 → +3；脚本仍只打印 6 组：Darryl Anka 4/5、James Gilliland 14/16、Julia Mossbridge 6/7、Ray Kurzweil 10/11、Deborah Graham 10/11、Lyn Buchanan 6/8）；未跑 `sync_notion_full`（禁令）。
+- 本轮 3 条全部落在「12 月中下旬窗口」：两位占星师指向同一个 12-18 太阳-木星三分相（本周唯一主要天象），Bo Polny 是 12-13 期限落空后把兑现点后挪到圣诞（其既往「挪日期不纠错」模式），星级继续 pending。
+
+### 待办
+
+- **Notion「预言条数」漂移第 9 期、27 → 30 人**：一次 `add_person_to_notion.py --update` 可消红，仍未把该步固化进发布清单。
+- **`check_consistency.py` 计数口径 bug 第 9 期未修**：自报 30 人只打印 6 组 → 修前只能当**上界**读。
+- **domain 白名单与 person_type 不同步**：`金融玄学/术数预测` 是合法 person_type（11 人）但不在 `DOMAIN_OK` 9 类里 → 新条目若沿用同类 domain 会再被打红；要么补 DOMAIN_OK + Notion multi_select，要么在采集侧固定映射（本轮临时把 1 条改成 `金融市场`）。待拍板。
+- **零新增判定已连续 5 个窗口**（hit/miss/judged 51/71/122 逐字不动、未判 2246）：12-13 量化的「≥569 条已到期未判」仍未推进、`joseph_mcmoneagle` judged 仍 0 → 仍待确认「2/7 应验判定」是只判当日新到期、还是应回扫全部过期项。
+- **切片未补完**：idx 71–73 / 75 四人（Max Tegmark / Betsey Lewis / Yudkowsky / Rudy Baldwin）留待下一轮，指针停在 71。
+- **keepawake 电池**：连续第 2 期 `Battery Power`（83% → **66%**，20:00 remaining）→ 仍待决定「长期插电常驻」或给 LaunchAgent 加电量阈值。
+- **临时文件纪律**：本轮日增未新增 bak/pick 类文件（tracked 仍 20 个）；`git rm --cached` + glob 型 ignore 仍待拍板。
+- **dossey / targ 在世状态**（12-10 起第 7 期无回复）：SSOT 仍 `alive=True`（targ judged 1 / 3★、dossey judged 0 / 1★），两人每天占轮转名额。
+- 承接（本轮均无法核）：`joseph_mcmoneagle` 覆盖缺口；Silvia Suryodaya（idx 1）/ Elizabeth April（idx 2）/ Rosicrucian（idx 4）「预算耗尽下轮补」；Dent「黄金 1000 美元」summary 措辞 + `quote_en`。
+
+### 关键历史教训
+
+- **用户临时要的「本地↔GitHub 一致性扫描」会顺手推进本项目 SSOT**：日增 job 在 publish 之后把 `.rotation_idx` 又写成 71（未提交），工作树长期悬着 `M data/.rotation_idx`；16:58 用户一句「有没有还没推到 GitHub 的」→ 助手补提交为 `0c480fb`（作者 `Chao <curarpikt00@gmail.com>`，与日增 job 的 `Chao Jin <hunterhunter00@gmail.com>` 不同）→ 判「本项目有无未提交改动」不能只看日增 commit 清单，`git status` 那一行是日增第二遍写入的残留。
+- **`person_type` 白名单 ≠ `domain` 白名单**：新条目沿用人物归类当 domain（`金融玄学/术数预测`）会被 `check_consistency.py` 打红，而本轮是**首遍 publish 已提交后才发现**（只能再跑一遍、多出一个 commit）。采集侧写 `inc_*.json` 时就应只取 `DOMAIN_OK` 9 类。
+- **切片没走完时指针要回退到「未查的第一人」，不能按 +10 走**：首遍 publish 把指针提交成 66+6=72，第二遍改成 71，最终 71 才是真值（已查 idx 66–70、74；71–73、75 未查）→ 归档只认**磁盘现值**并核对日增自报的 idx 列表，不要把 +10 当默认步长。
+- **（延续）电源状态必须与百分比同现读**：12-15 83% → 12-16 66%，两期都是 `Battery Power`；keepawake 仍生效（断言 104h、窗口内 `Sleep/DarkWake` 0 命中）但插电与否只看当次 `pmset -g batt`。
