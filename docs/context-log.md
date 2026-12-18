@@ -2305,3 +2305,61 @@
 - **`person_type` 白名单 ≠ `domain` 白名单**：新条目沿用人物归类当 domain（`金融玄学/术数预测`）会被 `check_consistency.py` 打红，而本轮是**首遍 publish 已提交后才发现**（只能再跑一遍、多出一个 commit）。采集侧写 `inc_*.json` 时就应只取 `DOMAIN_OK` 9 类。
 - **切片没走完时指针要回退到「未查的第一人」，不能按 +10 走**：首遍 publish 把指针提交成 66+6=72，第二遍改成 71，最终 71 才是真值（已查 idx 66–70、74；71–73、75 未查）→ 归档只认**磁盘现值**并核对日增自报的 idx 列表，不要把 +10 当默认步长。
 - **（延续）电源状态必须与百分比同现读**：12-15 83% → 12-16 66%，两期都是 `Battery Power`；keepawake 仍生效（断言 104h、窗口内 `Sleep/DarkWake` 0 命中）但插电与否只看当次 `pmset -g batt`。
+
+
+---
+
+## 2026-12-17
+
+> 窗口 = 2026-12-17 02:05 → 2026-12-18 02:05 JST。证据：`state.db` 只读实查（`immutable=1`：窗口 992 条消息 = user 18 / assistant 468 / tool 506；活跃会话 11 个 = cron 9 + telegram 2）、`cron/executions.db`（拷 `~/.hermes/cache/scratch/ex_fc_1218.db`，窗口 46 条 execution）、`cron/jobs.json`、12-17 日增会话 `local-890ce66b…`（13:20:42–13:24:24）tool 原文、`scripts/check_totals.py` 与 `check_consistency.py` 归档期实跑、`git show --stat a6677bf`、本地两 `index.html` 与公网 urllib 带 `?cb=1218a` 实时 md5、`backfill_full.json` 聚合、`pmset -g log / g batt / g assertions / launchctl`、目录 `stat`。
+
+### 决策
+
+- 本项目窗口内**零用户事务**：11 个活跃会话中 9 个 `source='cron'`，2 个 telegram 全属他项目 —— `20261002_083744_dc43dcf5`（19:31–20:06，微信 URL「这个skill装一下」= qwskill 安装 + 归档 Generalrule，AtN 域）、`20260914_111221_fe1ddb85`（23:08–23:46，COMEX 白银租赁利率）。本项目专有串在非 cron 侧只有 1 条命中且是噪声（19:32:00 的 `hermes` CLI usage 文本里出现 "Forecast"），灵媒 / 遥视 / 出体 / 预言看板 / silvia / bashar / anko / Alma **全部 0 命中** → 无新决策、无纠正、无口径变更。
+- 12-10 起挂起的两项请示（`larry_dossey` / `russell_targ` 在世→已故；bak/sel 类临时文件 `git rm --cached`）本窗口仍无回复 → 未执行；SSOT 中两人 `alive` 仍 `True`。
+- 上一期归档 job 自身在 **02:08:10** 用 `skill_manage` patch 了 `forecast-checker-operations/SKILL.md`（28,739 → **29,750 B**，+1,011 B），新增的是「`person_type` 与 `DOMAIN_OK` 两套枚举不同步」那条教训（落点 SKILL.md 第 123 行）→ skill mtime 由 12-13 13:24 变为 **12-17 02:08:10**；`references/current-state-2026-12.md` 仍 12-07 00:39:27、`AGENTS.md` 仍 **2026-11-28 19:59:09**（8,797 B）。
+
+### 事实配置（DB ID / API 端点 / 关键表）
+
+- SSOT **104 人 / 2374 条**（`check_totals.py` 实测 `104 2374`；窗口起点 104/2368 → **+6 条 / +0 人**），`_last_updated 2026-12-17`。
+- 判定与评分**完全未动**：hit **51** / miss **71** / judged **122**、unclear 131、pending 2121（未判合计 2252）、有判定者 **42 人**、`rating_provisional` **86 人**、星级 5★2 / 4★4 / 3★25 / 2★45 / 1★27 / 0★1、`alive` True 91 / False 9 / None 4 —— 与 12-12～12-16 逐字相同 ⇒ **连续第 6 个窗口零新增判定**。
+- 到期量化（归档期实算）：`target_date ≤ 2026-12-17` 的预言 **696 条 / 60 人**，其中 **663 条仍 pending**（已判的 33 条 = hit 11 / miss 4 / unclear 18）；全库 judged 仅 122 ⇒ 至少 663 条已到期未判（12-13 记为 691 条 / ≥569 未判）。
+- 游标 `data/.rotation_idx` **71 → 81**（本轮第 72–81 位；首遍 publish 即写成 81，**本轮无「指针回退/补提交」**）；`data/.backfill_idx` 仍 **29**；`data/daily_targets.json` `_count` **95 人**（`_generated_from=notion`，Notion DB 104 行）。
+- 产物 md5 **`ea861a0eca26699c16fd5b4d98f72a2c`**（11,367,569 B）：本地根 `index.html` == `dashboard/index.html` == 公网 `curarpikt0000.github.io/Forecast-Checker/index.html`（归档期 urllib `?cb=1218a` 实抓 **MATCH**，页面含 2374）。
+- 提交**一次**：`a6677bf chore: daily forecast update 2026-12-17`（13:22:14，6 文件 +1493 −1357）：`dashboard/index.html` 56、`index.html` 56、`data/backfill_full.json` 2672、`data/.rotation_idx` 2、`data/daily_targets.json` 9、`docs/context-log.md` **+55 行**（= 12-16 分区，由 12-17 02:08:02 归档写入、次日 13:22 日增一并提交）。`origin/main` == 本地 HEAD，工作树干净；**未再出现 12-16 那种「指针补提交」第二个 commit**。
+- `backfill_full.json` 的 2672 行 diff **非数据丢失**：id 集合无增删、仅 4 人条数变化，`people` 数组有 **5 个位置重排**（首处 index 19 `wuchangyefengshuiwu` → `max_tegmark`）→ 与 12-14 同族。
+- 临时文件库存：`git ls-files data` 中 bak/sel/pick/today/ctx 类仍 **20 个**（本轮**未新增**，`a6677bf` 未带入任何 bak/pick 类文件）；`data/.batch_daily.bak*` 最新仍是 12-15。
+- job 读数（`jobs.json` **71 total / 44 enabled**，与上期同）：日增 `d52b5772ca65` enabled / `20 13 * * *` / last ok `2026-12-17T13:24:24` / `repeat.completed=20` / `last_dispatch` `on_time` lateness 42.7s；归档 `cc58f813f15c` enabled / `5 2 * * *` / last ok `2026-12-17T02:08:18` / completed 19 / 本档 `dispatched 2026-12-18T02:05:42.558`（lateness 42.6s，`on_time`）；回填 `f20b4fda9df7`（repeat 4/4）与 `a3e7eb3887b3`（repeat 40/40）均 `enabled=False`、`paused_at` 空 = 按设计跑满自停。
+- 执行读数：窗口内 **46 条 execution = 45 completed / 1 running（本档）/ 0 failed / 0 unknown**；归档 12-17 `02:05:42 → 02:08:18`（2.6 min，delivery `suppressed`）；日增 12-17 `13:20:42 → 13:24:24`（3.7 min，delivery `delivered`）。`executions` 全表 1001 行、`MIN(claimed_at)=2026-11-23T12:40:40+08:00`（滚动窗口，非历史起点）。`cron_incidents` 总 147、未闭环仍 **5 项**、窗口内新增 0（latest first_seen 12-08），逐行：`1b0f5d5a7042` detected timeout 10-03 / `3902fd67169f` detected timeout 10-03 / `334572d3e1a7` alerted timeout 10-03 / `f20b4fda9df7` alerted agent ×2（12-02）。
+- ✅ **归档期 `check_consistency.py` 实跑全绿**（六节全 OK：SSOT 104/2374、无 `ANONYMIZED_` 残留、枚举白名单、本地两 `index.html` 各 104 卡 / 2374 条、Notion 行数 104 且名单双向一致、**预言条数逐人一致**、公网 104 卡 / 2374 条 == SSOT）。**12-10 起挂账的「Notion 预言条数漂移」（上期 30 人）本期清零** —— 日增 job 13:2x 跑了一次 `add_person_to_notion.py --update`（输出 `新建 0 行 / 更新 104 行 / 跳过 0；Notion 现共 104 行`）。
+- keepawake 第 16 夜：`launchctl` `ai.hermes.keepawake` **PID 917（status 0）**；`pmset -g assertions` pid 明细三条断言（`PreventUserIdleSystemSleep` / `PreventSystemSleep` / `PreventDiskIdle`）asserting forever 已 **128:51:31**（上期 104:51:53）；`pmset -g log` 覆盖 **12-11 02:11:43 → 12-18 02:06:34**（14,931 行），窗口内 1,571 行**全是** `Assertions`(1557) + `Notification`(14)，`Entering Sleep / DarkWake / Wake from` **命中 0**；末条真实电源事件仍 `2026-12-12 17:13:09 powerd Start` + `17:24 MAGICWAKE`。
+- ⚠️ **电量续跌**：`Now drawing from 'Battery Power'`、**59% discharging（17:56 remaining）**（12-16 为 66%）→ 连续第 3 期未插电，两期累计 −24 点。
+
+### 进展
+
+- **12-17 13:20 日增跑完**（切片 idx 71–80 / 第 72–81 位，10 人；上期未及的 Max Tegmark / Betsey Lewis / Yudkowsky / Rudy Baldwin 4 人已含在本切片）：**新增 6 条 / 4 人**，指针 71 → 81，`batch_daily` entries 47 / `added predictions: 6`。
+  - **Max Tegmark**（美/瑞典，预言先知）×2，total 34 → 36：①预测下一步会出现无人类参与、完全由 AI 运营的犯罪集团（能入侵电脑、聘律师、雇凶），成形后极难逆转 —— 语境是回应 Altman「奇点已近」（源 `ocafezinho.com/2026-12-07/...`）；②否定把超级智能关进「虚拟盒子」，认为行不通且伦理可疑，主张改走 AI 与人类价值对齐并警告这类解法可能要数十年（源 `spoken.md` 播客页）。均 `date=2026-12`、target 未明。
+  - **Eliezer Yudkowsky**（美，预言先知）×1，total 29 → 30：质疑 Anthropic 暂停下一轮预训练六周 —— 公开已知的对齐技术不作用于预训练，故只有两种解释（只为防窃取，或其预训练期对齐已自证不足）；源 `lesswrong.com/posts/bvZHuGPcPM9cqRAs/on-dario-s-second-pacing-the-frontier-essay`。
+  - **Ben Goertzel**（美，模型预测者）×1，total 43 → 44：人类级 AGI 两到五年内到来（**target 2027-2031**），并称其 Omega 智能体已能读论文、自行改代码、按测试套件自测，放手即可自我升级至奇点；源 `tonyphoang.com` 访谈 #115（12-09）。
+  - **Susan Miller**（美，占星预言）×2，total 38 → 40：①12 月月运（12-08 射手 17° 新月点亮事业宫、土星 12-10 与海王 12-12 恢复顺行，节奏快于 10–11 月）；②天蝎 12 月运（12-04 金星入天蝎、**12-18 宜开口加薪**）。target 2026-12，源 `astrologyzone.com`。
+  - 零新增 6 人及理由：Betsey Lewis / 六爻狼眼看世界 / Rudy Baldwin / Şenay Devi / David Icke / 易經交易攻守道（正文读不到、只有标题无实质、搜到旧稿）→ 播报计数自洽（4 有料 + 6 无料 = 10）。
+- `publish2.sh` 7 步全过：merge `detail 挂载 451 条成功, 0 条未匹配` / `合并完成 104 人, 2374 条预言 | 日期 2026-12-17` / `有预言 103 | 无新内容 1 | 有 bio 100`，末行 `OK 2026-12-17 13:22 人 104 2374`、remote `a6677bf`。
+- 首遍 `check_consistency.py`（13:22 档）报 **2 FAIL**：① Notion 预言条数不一致 **34 人**（上期 30 → +4，脚本仍只打印 6 组：Darryl Anka 4/5、James Gilliland 14/16、Julia Mossbridge 6/7、Ray Kurzweil 10/11、Deborah Graham 10/11、Lyn Buchanan 6/8）② 公网 104 卡 / **2368** 条（GitHub Pages 延迟）→ 日增 job 现场跑 `add_person_to_notion.py --update`（更新 104 行）并重跑一致性 → **全绿**、md5 双端一致（`ea861a0e…`）。归档期独立复跑亦全绿（非引用其自报）。
+- 本轮 6 条集中在两条线：AI 安全/AGI 时间表（Tegmark ×2、Yudkowsky、Goertzel 的 2027–2031）与 Susan Miller 12 月月运（两条都指向 12/18 前后）。
+
+### 待办
+
+- **Notion 条数漂移本期虽清零，但「把 `--update` 固化进发布清单 / `publish2.sh`」仍未做（第 10 期）** —— 本期是日增 agent 现场手动补跑的，流水线本身仍不更新 Notion 条数。
+- **`check_consistency.py` 计数口径 bug 仍未修**（自报 34 人只打印 6 组）→ 修前「漂移几人」只能当**上界**读（本期已由 `--update` 消红）。
+- **零新增判定连续 6 个窗口**（hit/miss/judged 51/71/122 逐字不动）；到期未判 **663 条 / 60 人**（`target_date ≤ 12-17` 的 696 条里）→ 「2/7 应验判定」是只判当日新到期还是应回扫全部过期项，仍待确认。
+- **keepawake 电池**：连续第 3 期 `Battery Power`，66% → **59%（17:56 remaining）** → 仍待决定「长期插电常驻」或给 LaunchAgent 加电量阈值。
+- **dossey / targ 在世状态**（12-10 起第 8 期无回复）：SSOT 仍 `alive=True`，两人每天占轮转名额；授权后只用 `add_person_to_notion.py --update` 改这两行。
+- **临时文件纪律**：`git rm --cached` + **glob 型** ignore 仍待拍板（tracked 仍 20 个，本轮未新增）。
+- 承接（本轮均无法核）：`joseph_mcmoneagle` 覆盖缺口；Silvia Suryodaya（idx 1）/ Elizabeth April（idx 2）/ Rosicrucian（idx 4）待下一圈或手动补；Dent「黄金 1000 美元」summary 措辞 + `quote_en`。
+
+### 关键历史教训
+
+- **归档 job 也会自己 patch 项目 skill**：12-17 02:08:10 的 `skill_manage` 落在上一期归档会话里（28,739 → 29,750 B），把 12-16 记的「`person_type` 与 `domain` 白名单不同步」写进了 SKILL.md → 见到 skill mtime 变化要点名改了哪一条，别当异常，也别在归档里重复记同一条待办为「未处理」。
+- **「漂移清零」不等于「流程已固化」**：本期 Notion 条数漂移从 34 人 → 0，是靠日增 agent 在会话里补跑一次 `add_person_to_notion.py --update`（新建 0 / 更新 104 / 跳过 0）；`publish2.sh` 7 步里仍无该步 ⇒ 待办必须写成「流水线未改」，不能因为当次全绿就划掉。
+- **`backfill_full.json` 行数大 diff 的第三种读法**：本期 2672 行 diff 只对应 4 人 +6 条，`people` 数组 5 个位置重排（首处 index 19）→ 判据固定用「id 集合 + 逐人条数」两读，不看 `--stat` 行数（承 12-14）。
+- **12-17 未复现「指针补提交」**：`a6677bf` 已把 `.rotation_idx` 81 一并提交、工作树干净、`origin == HEAD` → 12-16 那次 `0c480fb` 是用户在会话里要求的一致性扫描产物，不是常态。
