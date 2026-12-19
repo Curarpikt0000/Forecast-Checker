@@ -174,7 +174,18 @@ def card(s):
     icon, color = PTYPE_META.get(s.get("person_type", ""), (ICO_DEFAULT, DEFAULT_COLOR))
     preds = s.get("predictions", [])
     doms = [d for d in s.get("primary_domains", []) if d]
-    status = "历史复核" if not preds else ("在世" if s.get("alive") else "已故")
+    _alive = s.get("alive")
+    if not preds:
+        status = "历史复核"
+    elif _alive is True:
+        status = "在世"
+    elif _alive is False:
+        status = "已故"
+    else:
+        status = "状态待考"
+    alive_cls = "alive" if _alive is True else ("deceased" if _alive is False else "unknown")
+    hist_badge = ('<span class="phist" title="已故人物 · 历史档案，不再产生新预言">历史档案</span>'
+                  if _alive is False and preds else "")
     yrs = f' · {esc(s.get("years", ""))}' if s.get("years") else ""
     bio = s.get("bio", "")
     bio_long = (s.get("bio_long") or "").strip()
@@ -294,11 +305,11 @@ def card(s):
             body = ctimes + f'<div class="preds">{"".join(rows)}</div>'
     else:
         body = f'<div class="pred nostatus">{esc(s.get("note", "历史复核·无新内容"))}</div>'
-    return f'''<div class="card" id="{_PANCHOR.get(s.get("display_name", ""), "")}" data-rating="{rating}" data-prov="{1 if prov else 0}" data-preds="{len(preds)}" data-name="{esc(s.get("display_name", ""))}">
+    return f'''<div class="card" id="{_PANCHOR.get(s.get("display_name", ""), "")}" data-rating="{rating}" data-prov="{1 if prov else 0}" data-preds="{len(preds)}" data-name="{esc(s.get("display_name", ""))}" data-alive="{alive_cls}">
       <div class="card-hd"><span class="picon" style="color:{tcol(color)}">{icon}</span>
         <span class="pname">{esc(s.get("display_name", ""))}</span>{rating_html}
         <span class="pregion">{esc(s.get("region", ""))}{yrs}</span>
-        <span class="pstatus st-{status}">{status}</span></div>
+        <span class="pstatus st-{status}">{status}</span>{hist_badge}</div>
       <div class="ptype" style="color:{tcol(color)}">{esc(s.get("person_type", ""))} · {len(preds)} 条预言</div>
       {bio_html}
       <div class="doms">{dom_badges}</div>{body}
@@ -851,6 +862,8 @@ def sortctrl_js():
 
   function passes(c){
     if(curFilt === "all") return true;
+    if(curFilt === "alive") return c.dataset.alive === "alive";
+    if(curFilt === "hist") return c.dataset.alive === "deceased";
     if(curFilt === "confirmed") return num(c, "prov") === 0;
     if(curFilt === "4plus") return num(c, "rating") >= 4;
     if(curFilt === "3plus") return num(c, "rating") >= 3;
@@ -1263,6 +1276,9 @@ a.nl-txt:hover{{color:#88c0d0;border-bottom-color:#88c0d0}}
 .pstatus{{font-size:11px;padding:1px 7px;border-radius:4px;margin-left:auto}}
 .st-在世{{background:#a3be8c33;color:#a3be8c}}
 .st-已故{{background:#8892a633;color:#8892a6}}
+.st-状态待考{{background:#b48ead33;color:#b48ead}}
+.phist{{font-size:10px;padding:1px 6px;border-radius:3px;margin-left:4px;background:#8892a61f;color:#8892a6;
+  border:1px dashed #8892a666;letter-spacing:.4px;white-space:nowrap}}
 .st-历史复核{{background:#ebcb8b33;color:#ebcb8b}}
 .ptype{{font-size:12px;margin-bottom:6px}}
 .pbio{{font-size:12.5px;color:var(--muted);background:var(--card2);border-radius:6px;padding:6px 9px;margin-bottom:8px;line-height:1.5}}
@@ -1431,6 +1447,8 @@ h2.panel-hd,h2.group-hd{{line-height:1.4}}
   </div>
   <div class="ctrl-grp"><span class="ctrl-lbl">筛选</span>
     <button class="cbtn on" data-filt="all">全部</button>
+    <button class="cbtn" data-filt="alive">仅在世（在更）</button>
+    <button class="cbtn" data-filt="hist">仅历史档案（已故）</button>
     <button class="cbtn" data-filt="confirmed">仅正式评分</button>
     <button class="cbtn" data-filt="4plus">4★ 及以上</button>
     <button class="cbtn" data-filt="3plus">3★ 及以上</button>
