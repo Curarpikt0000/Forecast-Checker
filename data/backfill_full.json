@@ -1,9 +1,9 @@
 {
  "_comment": "【自动生成，勿手工编辑】本文件由 scripts/merge_backfill.py 从 data/ 下的源文件按白名单重建。新增数据必须建源文件并挂进脚本白名单（_NEW_PEOPLE_FILES 或 batch 列表），直接编辑本文件会在下次运行时被静默覆盖。真实可追溯每条锚source_url, 绝不编造。",
  "_generated_by": "scripts/merge_backfill.py",
- "_last_updated": "2026-12-18",
+ "_last_updated": "2026-12-19",
  "_total_people": 104,
- "_total_predictions": 2391,
+ "_total_predictions": 2396,
  "_topic_domains": [
   "金融经济",
   "地缘军事",
@@ -1752,6 +1752,19 @@
      "collected_on": "2026-12-04",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "12月NAHB房建信心指数跌至24（近15年最低）、42%建筑商降价7%，称「住房市场正对我们发出警告」；经济信心模型2027年6月为重要转折点，需重点盯债券市场",
+     "detail": "Armstrong Economics 2026年12月17日文章：12月 NAHB/富国住房市场指数由一年前的39降至24，为近15年最低，潜在买家流量仅16；42%的建筑商在降价、平均降幅7%（2022年12月以来最大），64%提供销售激励。他指 Zillow 预计2027年成屋成交仅约350万套、至少2011年以来最少，但房价仍涨1.3%，原因是换房链条被旧按揭锁死、供给收缩，形成「量缩价升」且名义涨价但实际购买力下降。他把这称为「住房市场在就2027年向我们发出警告」，并说经济信心模型在2027年6月出现重大转折、多个市场在这一时段汇聚，需特别注意债券市场——认为政府无论如何都要继续借债，长期利率可能在经济收缩中照样上行。模型另指向2028年经济困难加剧、2029年重大转折、主权债务危机延续到2032年。引语为原文英文。",
+     "date": "2026-12",
+     "target_date": "2027-06",
+     "domain": "金融经济",
+     "source_url": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/the-housing-market-is-warning-us-about-2027/",
+     "quote": "正如我在世界经济会议上所说，经济信心模型在2027年6月有一个重大转折点，多个市场将汇聚于那个时段。我会特别关注债券市场。",
+     "quote_en": "As I discussed at the World Economic Conference, we have a significant turning point on the Economic Confidence Model in June 2027, with a number of markets converging on that period. I would pay particular attention to the bond markets.",
+     "collected_on": "2026-12-19",
+     "target_year": 2027,
+     "verified": "pending"
     }
    ],
    "hit": 0,
@@ -1759,12 +1772,12 @@
    "hit_rate": 0.0,
    "rating": 2,
    "judged": 1,
-   "pending": 155,
-   "total_predictions": 156,
+   "pending": 156,
+   "total_predictions": 157,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": 0.7778,
-   "rating_tooltip": "已判定 1 条：命中 0 / 落空 1，命中率 0%，全库排名前 78%；另有 155 条未到期或待判定·样本不足，暂定分"
+   "rating_tooltip": "已判定 1 条：命中 0 / 落空 1，命中率 0%，全库排名前 78%；另有 156 条未到期或待判定·样本不足，暂定分"
   },
   {
    "id": "peter_schiff",
@@ -4944,6 +4957,19 @@
      "collected_on": "2026-12-09",
      "target_year": 2028,
      "verified": "pending"
+    },
+    {
+     "summary": "12月7日广播：圣诞与光明节之交「先知性转换」正临到美国、以色列与欧洲，以色列即将换人掌权并触发整个中东的「换防」，要盯沙特与约旦",
+     "detail": "Charisma「Prophetic Revival」2026年12月10日报道她12月7日 Ark of Grace Ministries 广播「A Prophetic Turning Point」的内容：「有一股先知性转换正临到美国、以色列与欧洲，且正在加速」，她认为光明节、圣诞与新年的时间重叠并非巧合。她重提自己5月8日领受的那段话——「以色列即将换手，当号角吹响时，中东将触发一场换防」，并把这一点连到以色列总理内塔尼亚胡与艾森科特（Gadi Eisenkot）之间被报道的政治发展，警告「这将在整个中东触发换防」，特别点名沙特阿拉伯与约旦是要观察的国家。她同时把美国当下的属灵气候比作《但以理书》所记，指向宗教自由方面加剧的挑战，全程呼吁悔改、分辨与更深奉献。引语为该站刊出的英文原句。",
+     "date": "2026-12",
+     "target_date": "2027",
+     "domain": "地缘军事",
+     "source_url": "https://mycharisma.com/propheticrevival/amanda-grace-something-prophetic-is-unfolding-this-christmas-and-hanukkah/",
+     "quote": "有一股先知性转换正临到美国、以色列与欧洲，正在加速；以色列即将换手，当号角吹响时中东将触发一场换防。",
+     "quote_en": "There is this prophetic shift over the nation of America, over the nation of Israel, and over the nation of Europe that is happening.",
+     "collected_on": "2026-12-19",
+     "target_year": 2027,
+     "verified": "pending"
     }
    ],
    "bio": "灵性/先知性研究者",
@@ -4952,12 +4978,12 @@
    "hit_rate": 1.0,
    "rating": 5,
    "judged": 4,
-   "pending": 77,
-   "total_predictions": 81,
+   "pending": 78,
+   "total_predictions": 82,
    "wilson_lb": 0.5101,
    "rating_provisional": false,
    "rating_pct": 0.0556,
-   "rating_tooltip": "已判定 4 条：命中 4 / 落空 0，命中率 100%，全库排名前 6%；另有 77 条未到期或待判定"
+   "rating_tooltip": "已判定 4 条：命中 4 / 落空 0，命中率 100%，全库排名前 6%；另有 78 条未到期或待判定"
   },
   {
    "id": "craig_hamilton_parker",
@@ -6731,6 +6757,32 @@
      "collected_on": "2026-12-09",
      "target_year": 2026,
      "verified": "pending"
+    },
+    {
+     "summary": "2027年由塔罗「隐者」牌主导，是「气候之年」「地震之年」「全面火山与地缘政治变局」之年；教宗良十四世将辞职或重病（点名3月21日或4月21日），古巴发生强震级政治事件",
+     "detail": "墨西哥《Milenio》2026年12月17日报道她在 YouTube 视频里公布的2027年预测：全年主导牌是隐者（el ermitaño），「隐者牌在告诉我，这将是一个气候之年」，并把2027称为「地震之年、全面火山之年，以及所有层面的地缘政治变局」。政治板块她说会有两位重要人物倒下，其中一位是世界级政治人物、因一场袭击落马；关于教宗良十四世她给出两种情形——辞职或重病，并点名3月21日或4月21日；关于古巴，她说「古巴会发生一件非常强烈的事」，涉及该政权某人物被释放或被捕。星座上她指白羊为2027年主导星座（商业、政治、经济领导力），另提摩羯、双鱼、金牛较稳，并把推演与中国的火羊年挂钩。体育板块她看好水牛城比尔队夺超级碗。本则依据墨西哥媒体对原视频的转述，未取得逐字稿。",
+     "date": "2026-12",
+     "target_date": "2027",
+     "domain": "自然灾害",
+     "source_url": "https://www.milenio.com/virales/mhoni-vidente-predicciones-2027-sismos-volcanes",
+     "quote": "隐者牌在告诉我，这将是一个气候之年……2027将是地震之年、全面火山之年，也是所有层面的地缘政治变局之年。",
+     "quote_en": "",
+     "collected_on": "2026-12-19",
+     "target_year": 2027,
+     "verified": "pending"
+    },
+    {
+     "summary": "2027年摩羯与白羊双主角、双鱼金牛处女蒙福（摩羯幸运数字11、30、77）；警告AI与6G带来数字诈骗、身份盗用激增，并称「启示录式周期」自2027展开、2031年5月为下一关键节点",
+     "detail": "Colombia.com 2026年12月17日报道她在 El Heraldo de México 的《Tu Suerte con Mhoni Vidente》节目中的说法：12月21日摩羯季开始将开启一段延续到2027年的有利期，摩羯「在生意与工作上带来双倍快运，是全面的领导力」，并给出幸运数字11、30、77与红、深蓝两色；另一主导星座为白羊，双鱼、金牛、处女将获「宇宙特别祝福」。科技板块她把人工智能的发展与可能到来的6G网络联系在一起，警告数字诈骗与身份盗用会增多，提醒留意银行与职场安全。她又称一个「启示录式周期」自2027年开始、2031年5月是另一个关键节点，呼吁「保持祈祷与警醒」。文中所引为节目中的西班牙语原句。",
+     "date": "2026-12",
+     "target_date": "2027",
+     "domain": "灵性个人",
+     "source_url": "https://www.colombia.com/horoscopo/signos/mhoni-vidente-revela-los-signos-del-zodiaco-afortunados-en-2027-617124",
+     "quote": "摩羯座在生意与工作上带来双倍快运，是全面的领导力；我们必须准备好、保持祈祷，留意接下来发生的事。",
+     "quote_en": "",
+     "collected_on": "2026-12-19",
+     "target_year": 2027,
+     "verified": "pending"
     }
    ],
    "hit": 0,
@@ -6738,12 +6790,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 75,
-   "total_predictions": 75,
+   "pending": 77,
+   "total_predictions": 77,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（75 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（77 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "raymondamerriman",
@@ -24410,6 +24462,19 @@
      "collected_on": "2026-12-02",
      "target_year": 2027,
      "verified": "pending"
+    },
+    {
+     "summary": "12月9日称银河联邦与Ashtar指挥部已同意让主要国家联盟从「暗黑舰队」手中接管太阳系管理；暗黑舰队突袭月球、南极、谷神星、火星旧据点被联合地球太空司令部击退，并称有「阴影条约」与可追溯至1561年的时间战争",
+     "detail": "Salla 2026年12月9日于 exopolitics.org 发布的公告：他当天推出视频评论《地球向星际文明不可阻挡的转型》，称已有决定作出——在 Draco、Orion 帝国等「倒退型银河文明」的干扰下，允许人类公开接管太阳系的管理权；「银河联邦与 Ashtar 指挥部这类正向银河组织已同意，让一个主要国家联盟从倒退型外星人及其人类盟友 Nachtwaffen/Dark Fleet 手中接管这项管理」。他还称近期 Dark Fleet 曾突袭试图夺回月球、南极、绿山（Green Mountain）、谷神星与火星的旧据点，被 United Earth Space Command 处置；并称一项名为「阴影条约」（Treaty of Shadows）的银河协议，有三位联络人各自独立报告自己出席。他把这场未宣战的太空战争框定为一场可回溯到1561年的「时间战争」，并称已找到该历史节点的可信证人。他预告12月13日网络研讨会给出2027年预测。以上均出自其本人公告，无第三方核实。",
+     "date": "2026-12",
+     "target_date": "2027",
+     "domain": "地缘军事",
+     "source_url": "https://exopolitics.org/4-days-to-whats-coming-in-2027-webinar/",
+     "quote": "银河联邦与 Ashtar 指挥部等正向银河组织已同意，让一个主要国家联盟从倒退型外星人及其人类盟友 Nachtwaffen/Dark Fleet 手中接管这项管理。",
+     "quote_en": "Positive galactic organizations such as the Galactic Federation and Ashtar Command have agreed to allow an alliance of major nations to take over this management from the regressive ETs and their human allies—the Nachtwaffen/Dark Fleet.",
+     "collected_on": "2026-12-19",
+     "target_year": 2027,
+     "verified": "pending"
     }
    ],
    "hit": 0,
@@ -24417,12 +24482,12 @@
    "hit_rate": null,
    "rating": 2,
    "judged": 0,
-   "pending": 15,
-   "total_predictions": 15,
+   "pending": 16,
+   "total_predictions": 16,
    "wilson_lb": 0.0,
    "rating_provisional": true,
    "rating_pct": null,
-   "rating_tooltip": "未评级（15 条预言尚无到期判定）·当前星级仅反映数据量"
+   "rating_tooltip": "未评级（16 条预言尚无到期判定）·当前星级仅反映数据量"
   },
   {
    "id": "maria_shaw",

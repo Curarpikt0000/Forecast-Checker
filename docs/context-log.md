@@ -2363,3 +2363,62 @@
 - **「漂移清零」不等于「流程已固化」**：本期 Notion 条数漂移从 34 人 → 0，是靠日增 agent 在会话里补跑一次 `add_person_to_notion.py --update`（新建 0 / 更新 104 / 跳过 0）；`publish2.sh` 7 步里仍无该步 ⇒ 待办必须写成「流水线未改」，不能因为当次全绿就划掉。
 - **`backfill_full.json` 行数大 diff 的第三种读法**：本期 2672 行 diff 只对应 4 人 +6 条，`people` 数组 5 个位置重排（首处 index 19）→ 判据固定用「id 集合 + 逐人条数」两读，不看 `--stat` 行数（承 12-14）。
 - **12-17 未复现「指针补提交」**：`a6677bf` 已把 `.rotation_idx` 81 一并提交、工作树干净、`origin == HEAD` → 12-16 那次 `0c480fb` 是用户在会话里要求的一致性扫描产物，不是常态。
+
+
+---
+
+## 2026-12-18
+
+> 窗口 = 2026-12-18 02:05 → 2026-12-19 02:05 JST。证据：`state.db` 只读实查（`immutable=1`：窗口 657 条消息 = user 13 / assistant 292 / tool 352，重复入库 0；触碰会话 12 个 = cron 10 + telegram 2）、`cron/executions.db`（拷 `~/.hermes/cache/scratch/ex_fc_1219.db`，窗口 46 条 execution）、`cron/jobs.json`、`scripts/check_totals.py` 与 `check_consistency.py` 归档期实跑、12-18 日增会话 `local-caf37790…`（13:20:42–13:25:36）tool 原文、`git show --stat bbd8867`、本地两 `index.html` 与公网 urllib 带 `?cb=1219a` 实时 md5、`backfill_full.json` 聚合、`pmset -g log` / `g batt` / `g assertions` / `launchctl`、目录 `stat`。
+
+### 决策
+
+- 本项目窗口内**零用户事务**：12 个触碰会话中 10 个 `source='cron'`，2 个 telegram 全属他项目 —— `20261006_153440_ea95e766`（AtN：22:51 YouTube `WWPFrekqeBk`「算一下 2058 年每亿台币价值并对比现在」，23:12「目前的一枚美元和 2058 年一枚美元是多少」）、`20260914_111221_fe1ddb85`（Eco&Vol：22:58「中国抛售美债的斜率是不是在增加，做过去 10 年卖出斜率的图」）。非 cron 的 user 消息 4 条 = 真实输入 **3 条** + 1 条后台进程回执（`[IMPORTANT: Background process proc_0576bb50f12c completed normally …]`）。本项目专有串（Forecast / forecast-checker / 灵媒 / 预言家 / 遥视 / 出体 / 预言看板 / silvia / bashar / anko / Alma / backfill / publish2.sh）在非 cron 消息上**命中 0**（唯一 3 条 `build_dashboard` 命中落在 Eco&Vol 会话的 tool 输出里）→ 无新决策、无纠正、无口径变更。
+- 12-10 起挂起的两项请示（`larry_dossey` / `russell_targ` 在世→已故；bak/sel 类临时文件 `git rm --cached`）本窗口仍无回复 → 未执行，SSOT 两人 `alive` 仍 `True`。
+- 无 skill patch：`forecast-checker-operations/SKILL.md` mtime 仍 **12-17 02:08:10**（29,750 B）；`AGENTS.md` mtime 仍 **2026-11-28 19:59:09**（8,797 B）。
+
+### 事实配置（DB ID / API 端点 / 关键表）
+
+- SSOT **104 人 / 2391 条**（`check_totals.py` 实测 `104 2391`；窗口起点 104/2374 → **+17 条 / +0 人**），`_last_updated 2026-12-18`；`collected_on=2026-12-18` 实测 **17 条**。
+- 判定与评分**完全未动**：hit **51** / miss **71** / judged **122**、unclear 131、pending **2138**、`rating_provisional` **86 人**、星级 5★2 / 4★4 / 3★25 / 2★45 / 1★27 / 0★1、`alive` True 91 / False 9 / None 4 —— 与 12-12～12-17 逐字相同 ⇒ **连续第 7 个窗口零新增判定**。
+- 到期量化（归档期实算）：`target_date ≤ 2026-12-18` 的预言 **701 条**（12-17 记 696），其中 **668 条仍 pending**（12-17 为 663）→ 已到期未判继续增长。
+- 游标 `data/.rotation_idx` **81 → 91**（本轮第 82–91 位）；`data/.backfill_idx` 仍 **29**；`data/daily_targets.json` **95 人**（`_count=95`、`_generated_from=notion`）。
+- 产物 md5 **`49130b66a358bb83e7bd51b16f0954cc`**（11,540,540 B）：本地根 `index.html` == `dashboard/index.html` == 公网 `curarpikt0000.github.io/Forecast-Checker/index.html`（归档期 urllib `?cb=1219a` 实抓 **MATCH**，HTTP 200）。
+- 提交**一次**：`bbd8867 chore: daily forecast update 2026-12-18`（13:23:13，7 文件 / +2066 −1044）：两 `index.html` 各 92 行、`data/backfill_full.json` 1477、**`data/.picked_today.json` 1375**、`data/.rotation_idx`、`data/daily_targets.json` 14、`docs/context-log.md` **+58 行**（= 12-17 分区，由 12-18 02:07 归档写入、当日 13:23 日增一并提交）；`origin/main` == 本地 HEAD（`rev-list --left-right --count` = `0 0`），工作树干净；**未再出现 12-16 那种「指针补提交」第二 commit**。
+- 临时文件库存：`git ls-files data` 中 bak/sel/pick/ctx 类仍 **20 个**（**没有新增文件**，但 `.picked_today.json` 内容被重写 1375 行并随提交入库 —— 该文件自 `ff0845e`（11-29）起就已 track，故计数不增）；`git check-ignore` 对 `.picked_today.json` / `.pick_10_today.json` / `.batch_daily.bak.20261215` 均 **rc=1（未被忽略）**；`data/batch_daily.json` 命中 `.gitignore:45`（设计如此）。
+- job 读数（`jobs.json` **71 total / 44 enabled**，与上期同）：日增 `d52b5772ca65` enabled / `20 13 * * *` / last ok `2026-12-18T13:25:36` / `repeat.completed=21` / `on_time`（lateness 42.7s）/ `next=2026-12-19T13:20`；归档 `cc58f813f15c` enabled / `5 2 * * *` / last ok `2026-12-18T02:07:48` / completed 20 / 本档 `dispatched 2026-12-19T02:05:42.749`（lateness 42.7s，`on_time`）；回填 `f20b4fda9df7`（repeat 4/4）与 `a3e7eb3887b3`（repeat 40/40）均 `enabled=False`、`paused_at` 空 = 按设计跑满自停。
+- 执行读数：窗口内 **46 条 execution = 45 completed / 1 running（本档）/ 0 failed / 0 unknown**；归档 12-18 `02:05:42 → 02:07:48`（**2.1 min**，delivery `suppressed`）；日增 12-18 `13:20:42 → 13:25:36`（**4.9 min**，delivery `delivered`）。`executions` 全表 1001 行、`MIN(claimed_at)=2026-11-24T23:15`（滚动窗口，非历史起点）。`cron_incidents` 总 147、未闭环仍 **5 项**、窗口内新增 0（逐行：`1b0f5d5a7042` detected timeout 10-03 / `3902fd67169f` detected timeout 10-03 / `334572d3e1a7` alerted timeout 10-03 / `f20b4fda9df7` alerted agent ×2 12-02）。
+- keepawake 第 17 夜：`launchctl` `ai.hermes.keepawake` **PID 917（status 0）**；`pmset -g assertions` **pid 明细行**三条断言（`PreventUserIdleSystemSleep` / `PreventSystemSleep` / `PreventDiskIdle`）asserting forever 已 **152:51:22**（上期 128:51:31）；`pmset -g log` 覆盖 **12-12 02:08:21 → 12-19 02:06:28**（15,093 行；12-18 共 1,847 行、12-19 46 行，类型仅 Assertions 1882 / Notification 10），`Entering Sleep / DarkWake / Wake from / Maintenance Sleep` **命中 0**；末条真实电源事件仍 `2026-12-12 17:24 MAGICWAKE en0` → 零睡眠夜。
+- ⚠️ **电源白天插过电后又拔回**：12-18 `10:43:48 Using Batt(Charge 33)` → **`10:47:43 Using AC(Charge 33)`** → 充到 95 → **`21:03:57 Using Batt(Charge 95)`** → 归档时 `pmset -g batt` = **Battery Power、61%；discharging；20:00 remaining**（12-17 归档 59% → 夜间降至 33% → 白天人工插电充满 → 再放电）。
+
+### 进展
+
+- **12-18 13:20 日增跑完**（切片 idx 81–90 / 第 82–91 位，10 人）：**新增 17 条 / 9 人**，指针 81 → 91，`collected_on=2026-12-18` 实测 17 条。
+  - **Craig Hamilton-Parker**（英，灵媒通灵）×3，total 75 → 78：①2027 年中共党代会前后习近平对权力掌控开始松动、并可能有不会对外公开的健康问题（🎯2027，`youtube.com/watch?v=Xqkn2jqZih4`）；②印度经济将超越中国、西藏最终获得自由、2030 年从印度开启全球灵性觉醒（🎯2030，同源，据视频章节标注）；③英伟达与 AI 泡沫引发的科技业大洗牌最可能落在 2027 年末、加密同期易遭重挫（🎯2027-12，`youtube.com/watch?v=WaRF6m-MkKk`）。
+  - **Terry Nazon**（美，占星预言）×2，total 46 → 48：12/14 金星刑白羊土星带来现金吃紧与关系破裂、16 日金星走出逆行阴影；另点名黄仁勋「可能再次被解职或只被轻拍手心」、称兜售给所有人的 AI 说法将瓦解或被收缰（🎯2026-12，`terrynazon.com/weekly_libra.php` / `weekly_aquarius.php`）。
+  - **Jiang Xueqin 江学勤**（加/中，模型预测者）×2，total 46 → 48：①2027 新国会就职后民主党将用委员会权力传唤黄仁勋、对英伟达开刀；②**同页同时**预言到 2027 年底黄仁勋仍坐稳 CEO「极可能赢到底」（🎯2027-12，`professorjianginsights.com/predictions`）—— 同一人正反两条并收。
+  - **Harry Dent**（美，模型预测者）×2，total 47 → 49：①泡沫至少 50% 概率已在 10/6 见顶，若新年跌势不够陡就改看「再创新高后才爆」（🎯2027-01，`thinkadvisor.com` 12-14）；②黄金白银已加入泡沫，金价要回落到 1600 甚至 1050 美元才是「一生一遇」买点、标普 -90% / 纳指 -95%（🎯2027-01，`exa.ai` 播客页）。
+  - **Raymond A. Merriman**（金融玄学·术数）×3，total 66 → 69：12/21 冬至入境盘（国会与反对派处处与总统作对、1 月火星转逆令军事行动升级风险高）；月亮金牛末度合天王星预警经济金融市场突发冲击或 18 年周期终结；比特币约 4 万美元低点尚待确认 / 原油仍处射手月季节性低点窗口（🎯2027-01，`mmacycles.com` 12-14 周报）。
+  - **Nir Ben Artzi**（以，预言先知）×2，total 53 → 55：新政府「刚上台的这个政府很快就会垮台」；12/18 警告「不知道打击会从哪来」、学校须配保安（🎯未明）。
+  - **Jimena La Torre** ×1（total 53 → 54，12/13–19 周运）、**Sundeep Kochar** ×1（60 → 62，12/17 日运）、**Stephan A. Schwartz** ×1（37 → 38，12/17 编者按主张特朗普与万斯都应被弹劾罢免）—— 后两条 target 2026-12 / 未明。
+  - 零新增 1 人：**Kushal Kumar**（本月只有「旧预测被验证」的复盘稿）→ 播报计数自洽（9 有料 + 1 无料 = 10）。**播报把「开始」与「结果」并成同一条消息**（13:25:35，3,994 字符）。
+- 日增自评：Terry Nazon 与 Jiang Xueqin 同日就英伟达/黄仁勋唱反调（一个说可能再被解职、一个说 2027 年底仍是 CEO），AI 龙头成为本轮最密集靶心；Dent 继 11 月底设「年底为自我证伪期限」后**第二次把窗口后挪**；Merriman 本期 REVIEW 由分析师 Pouyan Zolfagharnia 执笔、只有末段长线段是本人，detail 已标归属。
+- `publish2.sh` 全过：末行 `OK 2026-12-18 13:22 人 104 2391`、remote `bbd8867`。**首遍 `check_consistency.py`（13:23:23）报 2 FAIL**：① Notion「预言条数」不一致 **9 人**（江学勤 46/48、Stephan Schwartz 37/38、Jimena 53/54、Harry Dent 47/49、Terry Nazon 46/48、Craig Hamilton-Parker 75/78，脚本仍只打印 6 组）② 公网 104/2374（Pages 延迟）→ 日增 job 当场跑 `add_person_to_notion.py --update`（`新建 0 行 / 更新 104 行 / 跳过 0；Notion 现共 104 行`），13:25:15 复跑 **全绿** + md5 `MATCH`。
+- 归档期独立复跑：`check_consistency.py` **六节全绿**（SSOT 104/2391、脱敏无 `ANONYMIZED_`、枚举白名单、本地两 `index.html` 各 104 卡 / 2391 条、Notion 行数 104 且名单双向一致 + **条数逐人一致**、公网 104 卡 / 2391 条 == SSOT）、`check_totals.py` = `104 2391`、公网 md5 == 本地。
+
+### 待办
+
+- **Notion 条数漂移本期又清零（9 → 0），但「把 `--update` 固化进发布清单 / `publish2.sh`」仍未做（第 11 期）** —— 连续第 2 期（12-17、12-18）都是日增 agent 现场补跑。
+- **`check_consistency.py` 计数口径 bug 仍未修**（自报 9 人只打印 6 组）→ 修前「漂移几人」只能当**上界**读。
+- **零新增判定连续 7 个窗口**（hit/miss/judged 51/71/122 逐字不动）；到期未判 **668 条**（`target_date ≤ 12-18` 的 701 条里）→ 「2/7 应验判定」只判当日新到期还是应回扫全部过期项，仍待确认。
+- **keepawake 电池**：白天人工插电充至 95%（10:47 AC → 21:03 Batt），归档时 **61% discharging** → 仍待决定「长期插电常驻」或给 LaunchAgent 加电量阈值。
+- **dossey / targ 在世状态**（12-10 起第 9 期无回复）：SSOT 仍 `alive=True`，两人每天占轮转名额。
+- **临时文件纪律**：`git rm --cached` + **glob 型** ignore 仍待拍板（tracked 仍 20 个；本期 `.picked_today.json` 内容被重写并再次随提交入库）。
+- 承接（本轮均无法核）：`joseph_mcmoneagle` 覆盖缺口；Silvia Suryodaya（idx 1）/ Elizabeth April（idx 2）/ Rosicrucian（idx 4）待下一圈；Dent「黄金 1000 美元」summary 措辞 + `quote_en`（本期 Dent 新条又出现 1050/1600 价位，待改口径与新增两条需一并核对）。
+
+### 关键历史教训
+
+- **「Notion 漂移清零」不等于流水线修好（第 2 期实证）**：12-17、12-18 连续两期都是日增 agent 在会话里补跑 `add_person_to_notion.py --update`，publish 流程本身仍不含该步 → 待办固定写「流水线未改」，不能因当次全绿划掉。
+- **「临时文件计数不增」不能证明「没带进临时文件」**：`.picked_today.json` 自 `ff0845e`（11-29）起已 track，本期被重写 1375 行随 `bbd8867` 入库而 `git ls-files` 计数不变 → 判据要看 `git show --stat` 里该文件有没有行数变化，不只看文件个数。
+- **电量读数一天内可多次反转（第三次实证）**：12-17 归档 59% discharging → 夜里 33% → 12-18 10:47 插电 AC → 21:03 拔电 95% → 归档 61% → keepawake 待办只能现读 `pmset -g batt`，并须把 `Using AC(Charge N)` / `Using Batt(Charge N)` 的转换时刻一起抄。
+- **零睡眠夜判据仍是「Sleep/DarkWake/Wake 命中 0 + 末条电源事件时刻 + pid 明细断言」**（承 12-10～12-17）：本期 15,093 行 pmset 中 12-18/12-19 的 1,893 行全是 Assertions 与 Notification，不构成睡眠证据。
